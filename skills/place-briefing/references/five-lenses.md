@@ -36,5 +36,5 @@ Look for: water, farmland and forest loss, flooding and fire, waste and pollutio
 How has tourism shaped this place? Who earns from it, who bears its costs, and what do residents say about it? What do hosts ask of visitors?
 Look for: official rules, fees, and permits; the customs of homes, streets, and sacred places, with the reason for each; photography; community-run and locally owned options; places and times to stay away. End with two or three ways a visitor can give back, such as a cleanup run by a local group, under the heading "Ways to give back".
 
-## Lenses to explore
-The reader has not heard of lenses. Explain that each section was a way of looking at the same land, and that a place comes alive where two or more meet. Give one example from this place, following one thing, such as a river, a crop, or a road, through several sections. Then introduce the threads as questions they can carry with them.
+## Threads to explore
+Say in a sentence or two that threads connect what the reader has just read, and that each is a question to carry with them. Then give each thread its question and one place to begin. Do not use the word "lens" in the brief.

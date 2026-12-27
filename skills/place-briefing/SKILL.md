@@ -73,7 +73,7 @@ Use the headings in assets/trip-template/brief.md, in this order:
 2. Orienting yourself: where the place sits, its main bioregions, and where each lies, with a terrain map and a region map you draw.
 3. The five lenses, one section each. Tell each as a story, compare the regions, and compare city with village. End each with "Where to witness". In threats, say who is responding and how it is going.
 4. Being a good guest: how tourism affects this place, what hosts ask and why, and what the traveler can do.
-5. Lenses to explore: what a lens is, one example of several meeting here, and the threads.
+5. Threads to explore: a sentence or two on what threads are, then each thread's question and one place to begin.
 
 Weave maps, images, and links into the text where they explain a point. Do not add separate sections for them.
 
@@ -109,4 +109,4 @@ List works that make the place come alive before or during the trip. Link each t
 
 ## Hand off
 
-Offer one next step: go deeper on a lens or thread, or start planning with trip-planner.
+Offer one next step: go deeper on a section or thread, or start planning with trip-planner.

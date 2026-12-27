@@ -153,17 +153,15 @@ Tourism pays for many Balinese livelihoods. It also raises the price of land, fi
 - **Help a reef.** [Livingseas](https://livingseasfoundation.org/), a dive center at Padangbai in the east, takes snorkelers and divers to help restore coral.
 - **Pick up as you walk.** Carry a bag, and fill it with trash from a beach or trail.
 
-## Lenses to explore
+## Threads to explore
 
-Each section above is a lens, a way of looking at the same island. A place becomes most interesting where two or three of them meet. Take a single rice terrace north of Ubud. Its soil is volcanic ash, its water began as rain on a highland forest, and its canal is managed by farmers who give thanks at a shrine beside it. The field next door may be about to become a villa with a pool.
+Threads connect what you have read so far. Each is a question to carry with you, and you can follow as few or as many as you like.
 
-These threads follow connections like that one. Each is a question to carry with you, and you can keep as few or as many as you like.
-
-- **Who shares the water?** When water reaches a field or a tap, who decided that it would, and who goes without? Follow it from the temple above Lake Batur to the rice terraces north of Ubud.
-- **Living with the volcano.** What does a mountain give and take, and how do people make room for both? Begin on the caldera rim, beside a village that has already moved once.
-- **Gardens of the dry east.** What grows where water is short, and what keeps it growing? Walk through a salak garden with someone who tends it.
-- **Old villages, on their own terms.** Who decides what a place is called and what visitors may see? Meet weavers in Tenganan and take a village guide to Trunyan.
-- **Where the shore went.** What was taken from the sea to build the places where visitors stay? Look for the answer on the narrowing beaches of the south, or behind the stone barriers at Candidasa.
-- **The city behind the postcard.** Who keeps the island running, and what does their city absorb? Spend a morning in Denpasar at the market and along the river.
-- **After the flood.** What is being repaired, by whom, and what has stalled? Look at the rivers in Denpasar and the new buildings around Ubud.
-- **Being a good guest.** What does this place gain and lose because you came, and what do your hosts ask of you? Every stop will give you a different answer.
+- **Who shares the water?** Who decides that water reaches a field or a tap, and who goes without? Follow it from the temple above Lake Batur to the rice terraces north of Ubud.
+- **Living with the volcano.** How do people make room for what a mountain gives and takes? Begin on the caldera rim.
+- **Gardens of the dry east.** What keeps a garden growing where water is short? Walk through a salak garden with a grower.
+- **Old villages, on their own terms.** Who decides what a place is called and what visitors may see? Meet weavers in Tenganan, and take a village guide to Trunyan.
+- **Where the shore went.** What was taken from the sea to build places for visitors? Look behind the stone barriers at Candidasa.
+- **The city behind the postcard.** Who keeps the island running? Spend a morning in Denpasar, at the market and along the river.
+- **After the flood.** What is being repaired, by whom, and what has stalled? Look at the rivers in Denpasar.
+- **Being a good guest.** What does this place gain and lose because you came? Every stop will give you a different answer.
