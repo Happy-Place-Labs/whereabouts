@@ -166,14 +166,29 @@ class ItineraryTest(TripCase):
         self.assertIn("A &amp; B, CC BY", page)
         self.assertNotIn("javascript:", page)
 
-    def test_layout_follows_structure(self):
-        self.change("places", "tirta-empul", date="", start_time="")
-        for firmness, title in (("open", "Things to do"), ("anchored", "If you feel like it"),
-                                ("scheduled", "Spare options")):
+    def test_each_stop_has_both_views(self):
+        for firmness, first in (("open", "Things to do"), ("anchored", "Schedule"),
+                                ("scheduled", "Schedule")):
             with self.subTest(firmness=firmness):
                 self.change("stops", "ubud", firmness=firmness)
                 ubud = self.page().split('<h2 id="ubud">')[1].split("<h2")[0]
-                self.assertIn(f"<h3>{title}</h3>", ubud)
+                self.assertIn(f'id="view-ubud-a" checked><label for="view-ubud-a">{first}<', ubud)
+                self.assertIn('<label for="view-ubud-b">', ubud)
+                self.assertEqual(ubud.count("Tirta Empul</a>") or ubud.count("Tirta Empul<"), 2)
+
+    def test_things_to_do_sorted_by_category(self):
+        self.change("places", "tirta-empul", category="other")
+        ubud = self.page().split('<h2 id="ubud">')[1].split("<h2")[0]
+        menu = ubud.split('<table class="menu">')[1].split("</table>")[0]
+        shown = [cell.split("<")[0].lower() for cell in menu.split("<tr><td>")[1:]]
+        self.assertEqual(shown, sorted(shown, key=check_trip.CATEGORIES.index))
+        self.assertEqual(shown[-1], "other")
+
+    def test_undated_places_follow_the_schedule(self):
+        self.change("stops", "ubud", firmness="scheduled")
+        self.change("places", "tirta-empul", date="", start_time="")
+        ubud = self.page().split('<h2 id="ubud">')[1].split("<h2")[0]
+        self.assertIn("Tirta Empul", ubud.split("<h4>No date yet</h4>")[1].split("</ul>")[0])
 
     def test_where_next(self):
         self.assertNotIn("Where next?", self.page())

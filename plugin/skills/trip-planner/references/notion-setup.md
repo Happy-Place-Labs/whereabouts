@@ -120,11 +120,11 @@ Each stop's block shows Places, with the same three tabs for every stop. Only th
 
 | Tab | Type | Settings |
 |---|---|---|
-| Things to do | table | SHOW "Name", "About", "Date"; WRAP CELLS true; WIDTH "Name" 200, "About" 320, "Date" 190; GROUP BY "Category" HIDE EMPTY; SORT BY "Date" ASC, "Status" DESC; FILTER "Stops" = "{stop}" AND "Category" != "Lodging" AND "Status" != "Skipped" |
+| Things to do | table | SHOW "Category", "Name", "About", "Date"; WRAP CELLS true; WIDTH "Category" 110, "Name" 190, "About" 280, "Date" 190; SORT BY "Category" ASC, "Date" ASC, "Status" DESC; FILTER "Stops" = "{stop}" AND "Category" != "Lodging" AND "Status" != "Skipped" |
 | Schedule | table | SHOW "Date", "Name", "About", "Category"; WRAP CELLS true; WIDTH "Date" 190, "Name" 190, "About" 280, "Category" 100; SORT BY "Date" ASC, "Status" DESC; FILTER, the same |
 | Map | map | MAP BY "Location"; SHOW "Name", "Category"; FILTER "Stops" = "{stop}" AND "Status" != "Skipped" AND ("Category" != "Lodging" OR "Status" IN ("Planned", "Booked", "Done")) |
 
-Things to do is a menu, grouped by category. Schedule runs in order of time, with places that have no date at the end, must-dos first. The map shows the chosen lodging but not the other options. Leave the map out until at least two places have a location.
+Things to do is a menu, sorted by category. Schedule runs in order of time, with places that have no date at the end, must-dos first. The map shows the chosen lodging but not the other options. Leave the map out until at least two places have a location.
 
 Spontaneous describes the whole trip, so its stops are saved as open. After the last planned stop, add a section called "Where next?" with a block of Stops:
 
@@ -144,7 +144,7 @@ If those stops have no photos, use a table without the cover settings, because e
 
 ### Change a stop's layout
 
-Update the stop's Firmness and its text. The places stay the same. To put the other tab first, swap the two tables: give each one the other's name and settings, with CLEAR GROUP BY on the one that becomes Schedule. Do not make new tabs.
+Update the stop's Firmness and its text. The places stay the same. To put the other tab first, swap the two tables: give each one the other's name and settings. Do not make new tabs.
 
 If they start giving dates to most places at an open stop, offer once to put the schedule first.
 

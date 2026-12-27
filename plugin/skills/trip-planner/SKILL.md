@@ -133,7 +133,7 @@ For each stop, pitch six to ten, in one line each, with a mix of kinds and effor
 Then shape the stop by its firmness, and show it that way in the itinerary:
 
 - Spontaneous trips: treat the first base as open. For each place they could go next, save only a few highlights until they choose it. Then give it dates, set it to planned, and fill it like any other stop.
-- Open: lodging, plus a menu of options grouped by type or effort. No daily schedule.
+- Open: lodging, plus a menu of options sorted by category. No daily schedule.
 - Anchored: one or two fixed things on some days. The rest stays a menu.
 - Scheduled: a sequence for each day, with times, travel, and meals. Draft all the days for a stop, show them, then ask what to change.
 
@@ -146,7 +146,7 @@ In every case:
 - When companions differ, plan a shared start or end and separate middles.
 - Link a few saved media items to the stop where they fit best, such as an album for a long drive or a film for a first evening. Show them in the itinerary as suggestions, without a time.
 
-When the records are in files, they are the source for everything else, so save every decision there first. Then run scripts/check_trip.py, fix what it reports, and run scripts/build_itinerary.py. Link the traveler to the itinerary it makes, or publish it again at the same address.
+When the records are in files, they are the source for everything else, so save every decision there first. Then run scripts/check_trip.py, fix what it reports, and run scripts/build_itinerary.py. On that page, each stop has two tabs, Things to do and Schedule, and the stop's firmness decides which one shows first. Link the traveler to the itinerary it makes, or publish it again at the same address.
 
 ## 7. Check on a map
 
@@ -164,7 +164,7 @@ The trip will change many times. On each change:
 1. If goals, dates, or needs changed, update the profile.
 2. Update the existing records. Do not create a second copy of a place. Mark dropped places skipped rather than deleting them.
 3. Check what the change affects: nights, route, bookings, and linked days.
-4. Update the itinerary from the records: in Notion, the views follow the records, so refresh the text and "Still to decide"; for files, run scripts/build_itinerary.py for files.
+4. Update the itinerary from the records: in Notion, the views follow the records, so refresh the text and "Still to decide"; for files, run scripts/build_itinerary.py.
 5. Say briefly what changed and what is now open or unconfirmed.
 
 If they edited the itinerary themselves, follow "Keep it in sync" in references/trip-repository.md before making other changes.

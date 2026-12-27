@@ -22,7 +22,14 @@ h1{line-height:1.2}h2{border-top:2px solid #ddd;padding-top:1rem;margin-top:2rem
 table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:.3rem;border-bottom:1px solid #ddd}
 img{max-width:100%;border-radius:.4rem}
 .meta{color:#555;font-size:.9rem}a{color:#0b57a4}
-@media print{body{max-width:none;padding:0}h2{break-after:avoid}li{break-inside:avoid}}
+.tabs>input{position:absolute;opacity:0}
+.tabs>label{display:inline-block;padding:.4rem .8rem;border-bottom:3px solid transparent;cursor:pointer;color:#555}
+.tabs>input:checked+label{border-color:#0b57a4;color:#1d1d1d;font-weight:600}
+.tabs>input:focus-visible+label{outline:2px solid #0b57a4}
+.tabs>div{display:none;border-top:1px solid #ddd}
+.tabs>.a:checked~.view-a,.tabs>.b:checked~.view-b{display:block}
+.menu td{vertical-align:top}.menu td:first-child{width:6.5rem;color:#555}
+@media print{.tabs>label{display:none}body{max-width:none;padding:0}h2{break-after:avoid}li{break-inside:avoid}}
 """
 
 
@@ -79,12 +86,14 @@ def route_link(places):
     return link(url, "Route for the day")
 
 
-def place_item(place, private):
+def place_body(place, private, dated=False):
     details = [place["effort"], f"{place['duration_min']} min" if place["duration_min"] else "",
                place["status"] if place["status"] in ("booked", "done") else "",
                f"checked {place['checked_on']}" if place["checked_on"] else ""]
     photo = picture(place)
-    lead = f"<strong>{text(place['start_time'])}</strong> " if place["start_time"] else ""
+    when = [day_label(place["date"]) if dated else "", place["start_time"]]
+    when = " ".join(filter(None, when))
+    lead = f"<strong>{text(when)}</strong> " if when else ""
     lines = [lead + link(place["link"], place["name"])]
     meta = " · ".join(filter(None, [text(" · ".join(filter(None, details))), map_links(place)]))
     if place["about"]:
@@ -100,7 +109,11 @@ def place_item(place, private):
         lines.append(f"<div>To confirm: {text(place['to_confirm'])}</div>")
     if private and place["notes"]:
         lines.append(f"<div>{text(place['notes'])}</div>")
-    return f"<li>{''.join(lines)}</li>"
+    return "".join(lines)
+
+
+def place_item(place, private):
+    return f"<li>{place_body(place, private)}</li>"
 
 
 def day_order(place):
@@ -112,8 +125,46 @@ def section(title, items, level="h3"):
     return f"<{level}>{text(title)}</{level}><ul>{''.join(items)}</ul>" if items else ""
 
 
-# what the undated places are called, by how structured the stop is
-MENU_TITLES = {"anchored": "If you feel like it", "scheduled": "Spare options"}
+def must_do_first(place):
+    return place["status"] not in ("planned", "booked", "done")
+
+
+def menu_view(places, private):
+    """Everything at the stop, sorted by category."""
+    order = check_trip.CATEGORIES
+    rows = sorted(places, key=lambda p: (
+        order.index(p["category"]) if p["category"] in order else len(order),
+        not p["date"], day_order(p), must_do_first(p)))
+    return "<table class=\"menu\"><tr><th>Category</th><th>Place</th></tr>" + "".join(
+        f"<tr><td>{text(p['category'].capitalize())}</td>"
+        f"<td>{place_body(p, private, dated=True)}</td></tr>" for p in rows) + "</table>"
+
+
+def schedule_view(places, lodging, private):
+    """Dated places by day and time, then the ones without a date."""
+    dated = sorted((p for p in places if p["date"]), key=day_order)
+    out = []
+    for day in sorted({p["date"] for p in dated}):
+        todays = [p for p in dated if p["date"] == day]
+        out.append(section(day_label(day), [place_item(p, private) for p in todays], "h4"))
+        route = route_link(([lodging] if lodging else []) + todays)
+        if route:
+            out.append(f"<p>{route}</p>")
+    undated = sorted((p for p in places if not p["date"]), key=must_do_first)
+    out.append(section("No date yet", [place_item(p, private) for p in undated], "h4"))
+    return "".join(out)
+
+
+def tabs(stop_id, views):
+    """Two views of the same places. The first one shows when the page opens."""
+    name = escape(f"view-{stop_id}")
+    controls = "".join(
+        f'<input type="radio" class="{key}" name="{name}" id="{name}-{key}"{" checked" if key == "a" else ""}>'
+        f'<label for="{name}-{key}">{text(title)}</label>'
+        for key, (title, _) in zip("ab", views))
+    panels = "".join(f'<div class="view-{key}">{content}</div>'
+                     for key, (_, content) in zip("ab", views))
+    return f'<div class="tabs">{controls}{panels}</div>'
 
 
 def next_stop(stop):
@@ -150,31 +201,17 @@ def stop_section(stop, tables, private):
         f"<li><strong>{text(t['title'].rstrip('.?!'))}.</strong> {text(t['question'])}</li>"
         for t in tables["threads"] if t["id"] in thread_ids and t["status"] != "paused"]))
 
-    fixed = sorted((p for p in here if p["date"]), key=day_order)
-    if stop["firmness"] == "scheduled":
-        for day in sorted({p["date"] for p in fixed}):
-            todays = [p for p in fixed if p["date"] == day]
-            out.append(section(day_label(day), [place_item(p, private) for p in todays]))
-            route = route_link(([lodging] if lodging else []) + todays)
-            if route:
-                out.append(f"<p>{route}</p>")
-    else:
-        out.append(section("Fixed plans", [
-            f"<li>{text(day_label(p['date']))}<ul>{place_item(p, private)}</ul></li>"
-            for p in fixed]))
-
-    menu = sorted((p for p in here if not p["date"]),
-                  key=lambda p: p["status"] not in ("planned", "booked"))
-    if menu:
-        out.append(f"<h3>{MENU_TITLES.get(stop['firmness'], 'Things to do')}</h3>")
-    for effort, title in (("easy", "Easy"), ("moderate", "Moderate"),
-                          ("strenuous", "Strenuous"), ("", "Other options")):
-        out.append(section(title, [place_item(p, private) for p in menu if p["effort"] == effort], "h4"))
-
-    out.append(section("To read, watch, or hear", [
+    media = section("To read, watch, or hear", [
         f"<li>{link(m['link'], m['title'])}, {text(m['creator'])}. {text(m['why'])}</li>"
         for m in tables["media"]
-        if stop["id"] in split(m["stop_ids"]) and m["status"] != "skipped"]))
+        if stop["id"] in split(m["stop_ids"]) and m["status"] != "skipped"])
+    out.append(media)
+    if here:
+        views = [("Things to do", menu_view(here, private)),
+                 ("Schedule", schedule_view(here, lodging, private))]
+        if stop["firmness"] in ("anchored", "scheduled"):
+            views.reverse()
+        out.append(tabs(stop["id"], views))
     return "".join(out)
 
 

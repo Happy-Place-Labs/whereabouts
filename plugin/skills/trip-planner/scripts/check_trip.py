@@ -30,13 +30,15 @@ def words(text):
     return set(text.split())
 
 
+# in the order the itinerary sorts them
+CATEGORIES = ("lodging nature recreation culture food learning wellness shopping "
+              "entertainment event transport other").split()
 RECORD_STATUS = words("idea shortlisted planned booked done skipped")
 
 # table -> column -> allowed values
 ALLOWED = {
     "places": {
-        "category": words("lodging nature recreation culture food learning wellness shopping "
-                          "entertainment event transport other"),
+        "category": set(CATEGORIES),
         "status": RECORD_STATUS,
         "effort": words("easy moderate strenuous"),
     },
