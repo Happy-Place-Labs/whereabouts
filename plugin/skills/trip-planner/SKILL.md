@@ -93,7 +93,7 @@ Build routes only from the stops they chose. A route tests what fits: the nights
 5. Add only what would change the choice, such as a holiday that fills the coast. Put other travel times, food, and advice in the trip's records, and mention them when they matter.
 6. Ask which route they want, as a question. In each option, give the route's name, its stops in order, and its main trade-off. Include "Mix or change these".
 
-Save the chosen route: set its stops to planned, with their order, dates, and nights, and link each place to the stop it is visited from. Keep the stops they liked but could not fit as shortlisted.
+Save the chosen route: set its stops to planned, with their order, dates, and nights, and link each place to the stop it is visited from. Keep the stops they liked but could not fit as shortlisted. In Notion, show the chosen stops as a list by date from now on, and keep the gallery for choosing.
 
 If they want the trip spontaneous, do not propose full routes. From the stops they chose, suggest the best one to start with, and save it as planned with its dates. Keep the others as ideas without dates. For each, say how long it takes to get there from the first base and from the others, with times you have looked up. Say plainly if beds, buses, or permits sell out on their dates, name what is worth booking ahead, and leave the choice to them. Remind them of any fixed return, and which places are close enough to it for a last night.
 

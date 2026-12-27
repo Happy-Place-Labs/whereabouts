@@ -62,7 +62,15 @@ A place is anything that can be a pin. A stop is where they sleep. A stop with t
 - In Stops and Places, keep each image in a files property named "Photo", and its credit in a text property named "Photo credit". Create both, and a select property named "Region" in Stops, when you create the tables.
 - Use only the fields listed above. If an older trip lacks one, such as Photo or Region, add it with the name given here, and do not add others.
 - Add views of Places: an overview map, a map filtered to each stop, a list by stop, a list by status, and a list of items to confirm. Add a list by stop to Media too.
-- On the Itinerary page, give each stop a section with short text and its filtered map and list. Link place names to their records.
+- Group stops by region while the traveler is choosing, and sort them by date once a route is chosen. Give Stops a list view named "By date", and Places one named "Day by day":
+
+   Stops: SHOW "Name", "Arrive", "Depart", "Lodging", "Status"; SORT BY "Arrive" ASC; FILTER "Status" IN ("planned", "booked", "done")
+
+   Places: SHOW "Name", "Date", "Start time", "Stops", "Status"; SORT BY "Date" ASC, "Start time" ASC; FILTER "Date" IS NOT EMPTY AND "Status" != "skipped"
+
+- Write start times with two digits for the hour, such as 09:00, so that they sort correctly.
+- Put the "By date" list at the top of the Itinerary page, so the whole trip can be seen at a glance. Notion adds a new view at the end of a page, so add this one before the sections, or move it up. Leave out "Day by day" if the trip has no dated places.
+- On the Itinerary page, give each stop a section, in date order, with short text and its filtered map and list. Link place names to their records.
 - After creating a filtered view, open or query it to check that it shows only that stop's places.
 - If a tool cannot set something, such as pin colors, tell the traveler how to do it by hand.
 - Before running a script, write a temporary copy of the records in the file format. Discard it afterward.
