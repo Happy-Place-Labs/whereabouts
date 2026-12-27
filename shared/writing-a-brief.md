@@ -1,0 +1,58 @@
+# Writing a brief
+
+Write for a curious friend who has never been there and does not know the names. They should be able to picture the place, follow how it came to be, and know where to stand to see it. If a paragraph would be true of ten other places, it is not finished.
+
+## Rules
+
+1. **Write full sentences and tell what happened.** Say what came first, what it caused and what remains. Do not write notes with labels, such as "Water:" or "See it:", or lists of facts run together with semicolons.
+2. **Set the map before using names.** Introduce the main regions in the orientation section. After that, place every village, river or mountain within one of them the first time it appears: "Sibetan, a village on the slopes below Mount Agung in the east".
+3. **Explain unfamiliar words where they first appear.** Give the local word, then what it means in the same sentence.
+4. **Be specific.** Use names, dates, numbers, species and distances. Replace "many plants" with the plants. Turn a large number into something they can picture.
+5. **Say what it means for them.** "The rains usually end in April, so in May the paths are drier" is more useful than "Seasons matter".
+6. **Draw distinctions within the place.** Compare coast and highlands, wet side and dry side, city and village, or one community and another. Few things are true of a whole region.
+7. **State ordinary facts plainly.** Look up season, climate and customs, and include them. If something is unsettled, say what is known and offer to look further. Save warnings for safety, access, and claims that sources dispute. Do not describe your research process.
+8. **Keep subjects apart.** Give each threat its own paragraph. Join two topics only when you explain how one leads to the other.
+9. **Link the source on the words it supports**, as in "the inner caldera collapsed [about 20,000 years ago](url)". Do not use numbered notes or a list of sources at the end.
+10. **Avoid lines that sound wise and say little**, such as "Water is the spine", and vague praise such as "rich", "vibrant" or "unique".
+
+## Maps, images and video
+
+Place each one beside the point it explains. There is no separate media section in the brief.
+
+- Start with a map that shows the whole place and its landforms, in the orientation section. Look at it before you use it, and tell the reader what to notice.
+- Add an image when seeing helps: a landform, a building, a plant, an object. Three to six is usually enough. A short video can show a process or a craft.
+- Write a caption that says what they are looking at and why it matters, then credit the maker and license with a link.
+- Embed a file only if its license allows it. Otherwise link to it in the sentence. Check that every link opens.
+
+## Where to witness
+
+End each lens section with two to four places, under the heading "Where to witness". Give each a sentence or two: where it is, what to look for, and anything to know before going.
+
+## Before and after
+
+The place here is Cape Cod in the northeastern United States. Copy the approach, not the content.
+
+**Before**
+
+> Glacial landform; sandy soils. Water: sole-source aquifer, vulnerable. Kettle ponds are ecologically important. The Wampanoag have a long history here. See it: ponds, Mashpee.
+
+This gives labels instead of sentences, assumes the reader knows what a kettle pond is, places a living people in the past, and offers no reason to go to Mashpee.
+
+**After**
+
+> Cape Cod is a pile of sand and gravel left behind by ice. During the last ice age a sheet of ice from the north stopped here, and as it melted it dropped the ground-up rock it had carried. Blocks of ice buried in the gravel melted later, and the ground sank over them. Those hollows are the round ponds, called kettle ponds, that you will pass on almost any road.
+>
+> The same loose sand decides where the water comes from. Rain sinks straight through it and collects underground, and that store supplies nearly all of the Cape's drinking water. Whatever people put into the ground, including waste from household septic tanks, can travel to the ponds and bays as well.
+>
+> The Wampanoag have lived with these ponds and bays for thousands of years and still do. The Mashpee Wampanoag Tribe is based in Mashpee, a town on the southern side of the Cape, where the ponds drain toward the sea.
+>
+> **Where to witness**
+>
+> - **A kettle pond in Nickerson State Park**, on the inner arm of the Cape. Notice that no stream runs in or out: the surface of the pond is the top of the groundwater.
+> - **Mashpee**, on the southern side. Look for the museum the tribe runs, and check its opening days first.
+
+A finished brief would also link each claim to its source.
+
+## Before you send it
+
+Read it once as someone who has never heard of the place. Fix any sentence that would make them ask "where is that?", "what is that?" or "so what?". Then check that no line reads like a note to yourself.

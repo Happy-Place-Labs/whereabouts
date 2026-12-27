@@ -14,6 +14,7 @@ ALL = ("place-briefing", "trip-planner", "field-companion")
 # shared path -> (folder inside the skill, skills that use it)
 TARGETS = {
     "five-lenses.md": ("references", ("place-briefing",)),
+    "writing-a-brief.md": ("references", ("place-briefing",)),
     "trip-repository.md": ("references", ALL),
     "tools-and-fallbacks.md": ("references", ALL),
     "maps.md": ("references", ("trip-planner",)),

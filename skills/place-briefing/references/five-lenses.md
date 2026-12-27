@@ -1,37 +1,36 @@
 # Five lenses
 
-Ask these questions of any place. They come from "Where You At: Travel Edition".
+Ask these questions of any place. They come from "Where You At: Travel Edition". Answer them in the voice described in writing-a-brief.md.
+
+## Orientation first
+Before the lenses, help the reader find their way. Where does this place sit among its neighbors, seas and mountains? What are its main regions, and how do they differ?
+Look for: four to seven broad bioregions, drawn from landform, water and vegetation rather than from administrative lines. Give each a plain name, its rough position, its character and one or two towns they will hear about. Say where the cities are.
+Use these regions to situate every place named later.
 
 ## Biophysical history
 What geological and ecological processes shaped this place? What is the climate like?
-Look for: landforms, volcanoes, glaciers, soils, coasts, the watershed from source to mouth, seasons.
-Carry into the trip: a viewpoint, a rock face, a river followed up or down.
+Look for: how the land formed, in order, and the shape that left; volcanoes, glaciers, soils, coasts; the watershed from source to mouth; the seasons, and what they will be like during the visit.
 
 ## Ecology
 What are the keystone species? Primary plant associations? Examples of edible plants?
-Look for: who depends on whom, what is in season during the visit, what grows in markets and gardens.
-Carry into the trip: a walk with a local naturalist, a market, a dish and where it grew.
+Look for: the plant communities of each region, with named native species; what is protected, where and how well; what has been lost; and what is farmed, gathered or sold in markets. Cover both the cultivated and the conserved land. Say what is happening in the season of the visit.
 Never suggest foraging or eating a wild plant without a qualified local guide.
 
 ## Social history
 What peoples were and/or are indigenous to this place? What practices did they use to tend the land? How did land use change over time?
-Look for: living communities and their own accounts, land tenure, colonization, migration, labor, language and place names.
-Carry into the trip: community-run places, museums led by the people they describe, books by local authors.
+Look for: the earliest known people and beliefs; each wave of settlement and what it changed; how this place differs from the country around it; colonization, violence, migration and labor; living communities and their own accounts; and how culture has responded to tourism, including where people have resisted or set limits.
 
 ## Infrastructure
 Where does your water come from? How is your power generated? Where does your garbage go? What impacts have this infrastructure had?
-Look for: the systems a visitor will use there, and what tourism adds to them. Include the towns and cities: who lives there and why they came, housing, transport and traffic, drainage, and how the city draws on and affects the land around it.
-Carry into the trip: a reservoir, irrigation works, a refill point, a market, a bus route, a neighborhood river, a choice of lodging.
+Look for: how each system works from source to visitor, and who built or controls it. Compare regions, and compare city with village: who lives in the towns and why they came, how people get around, and who goes without. Say what tourism adds.
 
 ## Threats and responses
 What are the major threats to ecological and social integrity? Who is working to address them?
-Look for: for each major threat, the response: named local groups, community and government action, what has improved, what has stalled, and what they ask of visitors. A threat without a response is unfinished research; if you find none, say so.
-Carry into the trip: a visit they invite, a purchase, a donation, a place to stay away from.
+Look for: water, farmland and forest loss, flooding and fire, waste and pollution, coasts and climate change, and pressure on housing, work or culture. Cover those that apply and say how serious each is, including any the reader may expect that matter less here. For each, name who is responding, what has improved and what has stalled. If you find no response, say so.
 
-## Tourism and being a good guest
-Ask this across all five lenses. How has tourism shaped this place? Who earns from it, who bears its costs, and what do residents say about it? What do hosts ask of visitors?
-Look for: visitor numbers and pressure on water, land, housing and waste; official rules, fees and permits; etiquette and dress at homes and sacred places; photography consent; community-run or locally owned options; places and times to stay away.
-Carry into the trip: something to pay for, someone to ask, a custom to follow, a thing to refrain from.
+## Being a good guest
+How has tourism shaped this place? Who earns from it, who bears its costs, and what do residents say about it? What do hosts ask of visitors?
+Look for: official rules, fees and permits; the customs of homes, streets and sacred places, with the reason for each; photography; community-run and locally owned options; places and times to stay away.
 
-## Connecting the lenses
-Ask what flows between them. Water often links all five: rock stores it, forests hold it, people share it, pipes move it, and someone is short of it. If water is not the spine of this place, find what is.
+## Lenses to explore on the trip
+The reader has not heard of lenses. Explain that each section was a way of looking at the same land, and that a place comes alive where two or more meet. Give one example from this place, following one thing, such as a river, a crop or a road, through several sections. Then introduce the threads as questions they can carry with them.

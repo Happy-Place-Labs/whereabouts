@@ -39,8 +39,8 @@ State no fact you have not checked. Then begin without waiting for an answer, wi
 
 Choose the depth:
 
-- Full, by default: 1,000 to 1,600 words, five to eight threads, 8 to 15 media items.
-- Short, when they are in a hurry, already traveling or came with a practical request: about 250 words, three threads, three to five media items, and a line or two on being a good guest. Then answer their request in the same reply, and offer to deepen the brief later.
+- Full, by default: 2,500 to 4,000 words, five to eight threads, 8 to 15 media items.
+- Short, when they are in a hurry, already traveling or came with a practical request: about 250 words, three threads, three to five media items. Keep the orientation and a line or two on being a good guest. Then answer their request in the same reply, and offer to deepen the brief later.
 
 Create the trip repository. In the profile, save only what they have told you; trip-planner completes it.
 
@@ -57,22 +57,23 @@ Read references/five-lenses.md. Work at the scale of the watershed or landform f
 - Look up anything you would state as a fact. Prefer local, Indigenous, scientific and government sources over travel listicles.
 - Record a source for each claim, and the date checked for anything that changes.
 - Name peoples specifically, and in the present tense where they are present. Where accounts conflict, say so and say whose account it is.
-- Find two to four maps, images or videos that explain terrain, water or history. Link and credit each. Embed one only if its license allows it.
+- Open the pages you rely on. A search summary is a lead, not a source.
+- Look up the season of the visit in each region: weather, water, what is growing and what is open.
+- Find a map of the whole place that shows its landforms, and images or a video that help explain a point.
 
 ## 5. Write the brief
 
-Open with three sentences that say what makes this place itself. Then cover the five lenses. For each, say:
+Read references/writing-a-brief.md before you write, and check your draft against it before you share it.
 
-- what matters most, in plain language
-- how it connects to at least one other lens
-- where a visitor can see or feel it
+Use the headings in assets/trip-template/brief.md, in this order:
 
-Then add two short sections that draw the lenses together:
+1. Three sentences on what makes this place itself.
+2. Finding your way around: where the place sits, its main bioregions and where each lies, with a map.
+3. The five lenses, one section each. Tell each as a story, compare the regions, and compare city with village. End each with "Where to witness". In threats, say who is responding and how it is going.
+4. Being a good guest: how tourism affects this place, what hosts ask and why, and what the traveler can do.
+5. Lenses to explore on your trip: what a lens is, one example of several meeting here, and the threads.
 
-- Towns and cities: what urban life is like where they will arrive, stay or pass through, its pressures, and where to meet it. Do not treat a place as only its landscape and heritage.
-- Being a good guest: how tourism affects this place, what hosts ask of visitors, and what the traveler can do or refrain from.
-
-For each major threat, say who is responding and how it is going. Close with sources and what remains uncertain. Do not pad a lens with thin evidence; say what you could not find.
+Weave maps, images and links into the text where they explain a point. Do not add separate sections for them.
 
 ## 6. Draw out threads
 
@@ -83,6 +84,8 @@ A good thread crosses at least two lenses and can be followed in more than one p
 - Right relation: who to pay, learn from or ask, and what to leave alone
 
 Check the set as a whole before offering it. It should include at least one thread on town or city life, one on a threat and the response to it, and one on the traveler's relationship to the place as a guest. Keep tourism in view in the others too.
+
+In the brief, introduce each thread by its question, with a sentence on where they might meet it. Write encounters and right relations as full sentences too.
 
 Ask which threads they want to keep. Save those as active and the rest as proposed.
 

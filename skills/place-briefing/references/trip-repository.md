@@ -17,7 +17,7 @@ Each trip has one home. Everything else is a copy.
 
 - Itinerary: what the traveler reads. Built from the records.
 - Profile: purpose, dates and arrival, people, needs (private), pace and firmness, threads and route, open questions, decisions.
-- Brief: the five lenses, with sources and dates checked.
+- Brief: an orientation, the five lenses and the threads, with sources linked in the text and the date checked.
 - Records: places, stops, threads, media.
 - Journal: dated entries in the traveler's own words.
 

@@ -2,6 +2,8 @@
 
 ## What makes this place itself
 
+## Finding your way around
+
 ## Biophysical history
 
 ## Ecology
@@ -12,10 +14,6 @@
 
 ## Threats and responses
 
-## Towns and cities
-
 ## Being a good guest
 
-## Sources
-
-## What remains uncertain
+## Lenses to explore on your trip
