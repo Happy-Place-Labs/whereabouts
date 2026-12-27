@@ -1,6 +1,6 @@
 # Bali: a brief
 
-Prepared for a trip on 3–10 May 2027. Researched 27 December 2026.
+Written for a visit in early May 2027. Researched 27 December 2026.
 
 ## What makes this place itself
 
@@ -20,10 +20,8 @@ It helps to think of the island as six regions:
 - **The southern slopes** fall gently from the highlands toward the sea. This is the main rice country, cut by deep river valleys. Ubud sits in the middle of it, and Tabanan is to the west.
 - **The southern lowlands** hold the capital, Denpasar, the airport, and the beach towns of Kuta and Sanur. This is the most urban part of the island.
 - **The limestone south** is the Bukit, a dry, rocky peninsula that hangs below the airport, together with the island of Nusa Penida offshore.
-- **The east** is the regency, or district, of Karangasem, which wraps around the southern and eastern foot of Mount Agung. Its southern slopes are green with gardens and its outer coast is very dry. Candidasa is on its south shore.
+- **The east** is the regency, or district, of Karangasem, which wraps around the southern and eastern foot of Mount Agung. Its southern slopes are green with gardens and its outer coast is very dry.
 - **The north and west** are the least visited. A narrow, dry coast runs along the north past the old port of Singaraja, and the western end is mountainous, forested, and partly a national park.
-
-Your three bases cross three of these regions: Ubud on the southern slopes, Lake Batur in the highlands, and Candidasa in the east.
 
 ## Biophysical history
 
@@ -43,13 +41,13 @@ Bali's position also decided which animals reached it. When ice ages lowered the
 
 *The pale grey areas were land when the sea was lower. Bali was the last stop on the Asian side. [Map by Kanguole](https://commons.wikimedia.org/wiki/File:Map_of_Sunda_and_Sahul.svg), CC BY-SA 4.0.*
 
-The year has two main seasons. The [rains run from about October to April](https://en.wikipedia.org/wiki/Bali) and are heaviest from December to March. You will arrive in early May, as the dry season begins. Expect warm days near [29°C in Ubud](https://bali.com/weather/weather-by-month/weather-may/), some showers, and rivers and fields still green from the rains. The caldera rim is high enough to be cool after dark, so bring a warm layer.
+The year has two main seasons. The [rains run from about October to April](https://en.wikipedia.org/wiki/Bali) and are heaviest from December to March. In early May the dry season is just beginning. Expect warm days near [29°C in Ubud](https://bali.com/weather/weather-by-month/weather-may/), some showers, and rivers and fields still green from the rains. The caldera rim is high enough to be cool after dark, so bring a warm layer.
 
 **Where to witness**
 
 - **The caldera rim at Kintamani**, in the highlands. You can see the outer wall, the younger cone, the lake, and the black lava in one view. Mornings are usually clearer.
 - **The lava fields below Mount Batur**, on the caldera floor. A local guide can show you where plants are returning to bare rock.
-- **The cliffs at Uluwatu**, on the Bukit. They are off your route, but close to the airport if you have spare hours on your last day.
+- **The cliffs at Uluwatu**, on the Bukit. Look at the pale rock where the surf cuts into it, and remember that it grew under the sea.
 
 ## Ecology
 
@@ -61,7 +59,7 @@ The dry northwest looks like another country. [West Bali National Park](https://
 
 ![Dry grass hills in West Bali National Park](https://commons.wikimedia.org/wiki/Special:FilePath/Bukit_Savana.jpg?width=1200)
 
-*Savanna in West Bali National Park in late May. The park is outside your route, but it shows how dry the island is once you leave the southern slopes. [Photo by Ni Nyoman Ira Santi Wedari](https://commons.wikimedia.org/wiki/File:Bukit_Savana.jpg), CC BY-SA 4.0.*
+*Savanna in West Bali National Park in late May. It shows how dry the island can be once you leave the southern slopes. [Photo by Ni Nyoman Ira Santi Wedari](https://commons.wikimedia.org/wiki/File:Bukit_Savana.jpg), CC BY-SA 4.0.*
 
 On the southern slopes, rice fields work as wetlands made by people. Neighboring farmers agree when to flood, plant, and rest their fields. When a whole valley rests together, [insects and rats lose their food and their numbers fall](https://www.degruyterbrill.com/document/doi/10.1515/9781400827633/html). In the east, farmers around the village of Sibetan, on the lower slopes of Mount Agung, grow [salak in a forest garden](https://sfcs.fao.org/giahs/giahs-around-the-world/indonesia-salak-agroforestry-system/en). Salak is a palm fruit with brown, scaly skin, often called snake fruit. It grows in the shade of bananas and coconuts, and the layers of roots and leaves help the hillside keep its water.
 
@@ -70,8 +68,9 @@ Early May is a comfortable time to walk in all of these places. Planting and har
 **Where to witness**
 
 - **The salak gardens of Sibetan**, in the east. Go with a grower, who can show you the different varieties and let you taste them.
-- **Bali Botanic Garden at Bedugul**, in the highlands. It is an easy introduction to mountain plants and stands beside native forest. It would need a half-day detour from Ubud.
+- **Bali Botanic Garden at Bedugul**, in the highlands. It is an easy introduction to mountain plants and stands beside native forest.
 - **The terraces of the Pakerisan valley**, on the southern slopes north of Ubud. Look for dragonflies, ducks, and small shrines at the edges of the water.
+- **West Bali National Park**, in the northwest. Walk from dry savanna to mangroves with a park guide, and ask how the release of Bali starlings is going.
 
 ## Social history
 
@@ -95,9 +94,10 @@ The Balinese did not simply accept this. In 1971 local leaders set out a policy 
 
 **Where to witness**
 
-- **Tenganan Pegringsingan**, a village in the hills behind Candidasa. It has its own rules about marriage and residence, and its weavers make *geringsing*, a cloth whose lengthwise and crosswise threads are both patterned with dye before weaving begins. Buying from a weaver is the best way to learn how it is done.
+- **Tenganan Pegringsingan**, a village in the hills near the south coast of the east. It has its own rules about marriage and residence, and its weavers make *geringsing*, a cloth whose lengthwise and crosswise threads are both patterned with dye before weaving begins. Buying from a weaver is the best way to learn how it is done.
 - **The Bali Museum and Puputan Square**, side by side in central Denpasar. The museum holds the stone coffins, and the square marks where the court of Badung died in 1906.
 - **Tirta Empul**, a temple north of Ubud built around a spring [in 962](https://en.wikipedia.org/wiki/Tirta_Empul). Balinese families come to purify themselves in the water. Watch quietly, and ask before joining.
+- **Singaraja**, on the north coast. This port was the [Dutch capital of Bali](https://en.wikipedia.org/wiki/Singaraja) and the place where most visitors landed before tourism moved south. Its Gedong Kirtya library keeps manuscripts written on palm leaves.
 
 ## Infrastructure
 
@@ -107,7 +107,7 @@ The Balinese did not simply accept this. In 1971 local leaders set out a policy 
 
 **Waste** from Denpasar and the southern resorts has gone for decades to Suwung, a landfill beside the mangroves near Sanur. The province ordered it to [stop taking food and garden waste in April 2026](https://denpasar.kompas.com/read/2026/04/01/185934678/tpa-suwung-tak-lagi-terima-sampah-organik-hari-ini?page=all) and to close that August. The national environment minister [said in June that it would not close](https://www.cnnindonesia.com/nasional/20260609142624-20-1367093/menlh-tegaskan-tak-akan-ada-penutupan-tpa-di-indonesia), so its future was still disputed in the latest reports. Homes and hotels are now expected to sort and compost much more. In rural villages, collection is often thinner and people may burn or dump what they cannot use.
 
-**City and village** life are closely tied. Denpasar grew from a market town and its name means "north of the market". The city has [about 670,000 people, and its wider urban area about 2.2 million](https://en.wikipedia.org/wiki/Denpasar), roughly half of everyone on the island. Many came for work from Balinese villages, Java, and Lombok, and they build the hotels, sell the food, and drive the cars that visitors rely on. Many Balinese who work in the south still go home for ceremonies in the village where their family temple is. There are no trains, and three main roads cross the mountains. A city bus network, [Trans Metro Dewata](https://en.wikipedia.org/wiki/Trans_Metro_Dewata), covers the Denpasar area, but most people travel by motorbike. Elsewhere on your route you will need a driver.
+**City and village** life are closely tied. Denpasar grew from a market town and its name means "north of the market". The city has [about 670,000 people, and its wider urban area about 2.2 million](https://en.wikipedia.org/wiki/Denpasar), roughly half of everyone on the island. Many came for work from Balinese villages, Java, and Lombok, and they build the hotels, sell the food, and drive the cars that visitors rely on. Many Balinese who work in the south still go home for ceremonies in the village where their family temple is. There are no trains, and three main roads cross the mountains. A city bus network, [Trans Metro Dewata](https://en.wikipedia.org/wiki/Trans_Metro_Dewata), covers the Denpasar area, but most people travel by motorbike. Elsewhere on the island, many visitors hire a driver.
 
 ![Front of Badung Market in Denpasar](https://commons.wikimedia.org/wiki/Special:FilePath/Badung_Market_2019.jpg?width=1200)
 
@@ -117,7 +117,7 @@ The Balinese did not simply accept this. In 1971 local leaders set out a policy 
 
 - **Badung Market, Denpasar**, in the southern lowlands. Go early in the morning and ask sellers where the vegetables were grown. The Badung River runs beside it.
 - **A canal division in the terraces north of Ubud**. Look for a notched beam or low wall that splits one stream into measured shares.
-- **Your guesthouse**. Ask where its water comes from and what happens to its food scraps. The answers will differ between Ubud, Lake Batur, and Candidasa.
+- **Wherever you stay**. Ask where its water comes from and what happens to its food scraps. The answers will differ between the city, the highlands, and the dry coasts.
 
 ## Threats and responses
 
@@ -139,7 +139,7 @@ Plastic is the most visible form of pollution, and you may see it on beaches, es
 
 ### Coast, sea level, and climate change
 
-The sea is a serious long-term risk, although building has done more of the damage so far. Between 2016 and 2021 Bali's sandy shores [wore back by an average of 1.2 metres a year](https://news.mongabay.com/2024/06/balis-rapid-coastal-erosion-threatens-islands-ecosystems-communities-study/), mostly in the south. Researchers point to waves and to coastal construction, and warn that rising seas will add to both. An earlier study rated 22 percent of the coast as very highly vulnerable. Candidasa shows how this happens. In the 1970s and 1980s its reef was [dug up to make cement for new hotels](https://en.wikipedia.org/wiki/Candi_Dasa), and without the reef the waves took the beach. The stone barriers built to bring it back have had mixed results. Climate change also threatens the highlands and east through longer dry spells, and it warms the water around the reefs.
+The sea is a serious long-term risk, although building has done more of the damage so far. Between 2016 and 2021 Bali's sandy shores [wore back by an average of 1.2 metres a year](https://news.mongabay.com/2024/06/balis-rapid-coastal-erosion-threatens-islands-ecosystems-communities-study/), mostly in the south. Researchers point to waves and to coastal construction, and warn that rising seas will add to both. An earlier study rated 22 percent of the coast as very highly vulnerable. Candidasa, a beach town on the south shore of the east, shows how this happens. In the 1970s and 1980s its reef was [dug up to make cement for new hotels](https://en.wikipedia.org/wiki/Candi_Dasa), and without the reef the waves took the beach. The stone barriers built to bring it back have had mixed results. Climate change also threatens the highlands and east through longer dry spells, and it warms the water around the reefs.
 
 **Where to witness**
 
@@ -177,7 +177,7 @@ These threads follow connections like that one. Each is a question to carry with
 - **Living with the volcano.** What does a mountain give and take, and how do people make room for both? Begin on the caldera rim, beside a village that has already moved once.
 - **Gardens of the dry east.** What grows where water is short, and what keeps it growing? Walk through a salak garden with someone who tends it.
 - **Old villages, on their own terms.** Who decides what a place is called and what visitors may see? Meet weavers in Tenganan and take a village guide to Trunyan.
-- **Where the shore went.** What was taken from the sea to build the places where visitors stay? Look for the answer along the waterfront in Candidasa.
+- **Where the shore went.** What was taken from the sea to build the places where visitors stay? Look for the answer on the narrowing beaches of the south, or behind the stone barriers at Candidasa.
 - **The city behind the postcard.** Who keeps the island running, and what does their city absorb? Spend a morning in Denpasar at the market and along the river.
 - **After the flood.** What is being repaired, by whom, and what has stalled? Look at the rivers in Denpasar and the new buildings around Ubud.
 - **Being a good guest.** What does this place gain and lose because you came, and what do your hosts ask of you? Every stop will give you a different answer.

@@ -16,7 +16,7 @@ If there is no brief, continue to step 2.
 If there is one, do not welcome them or write another. Choose what fits:
 
 - They ask a follow-up question about the place: answer from the brief. If it does not cover the question, research it, answer, and add what you learned to the right lens with its source.
-- They want to deepen, correct, or extend the brief, or the trip has added a region: research only that part and update the brief in place. Offer a new thread or media item if one emerges.
+- They want to deepen, correct, or extend the brief, or the trip has added a region the brief does not cover: research only that part and update the brief in place. Offer a new thread or media item if one emerges.
 - They want something else: continue with trip-planner or field-companion.
 
 Update the brief without asking when you are adding sourced facts, and say in one line what you added. Ask first before removing or rewriting something they have relied on. Leave out passing questions that do not help anyone understand the place.
@@ -52,7 +52,7 @@ Check which tools are connected and use them. See references/tools-and-fallbacks
 
 ## 4. Research
 
-Read references/five-lenses.md. Work at the scale of the watershed or landform first, then the places they may stay.
+Read references/five-lenses.md. Work at the scale of the watershed or landform, and cover every main region.
 
 - Look up anything you would state as a fact. Prefer local, Indigenous, scientific, and government sources over travel listicles.
 - Record a source for each claim, and the date checked for anything that changes.
@@ -62,6 +62,8 @@ Read references/five-lenses.md. Work at the scale of the watershed or landform f
 - Find a map of the whole place that shows its landforms, and images or a video that help explain a point.
 
 ## 5. Write the brief
+
+Write about the place, not the route. The brief usually comes before any bases are chosen, and it should still hold if the route changes. Use the season if you know it, and choose places to witness from across the regions. Leave out bases, detours, and travel days, even if you know them. Those belong in the itinerary.
 
 Read references/writing-a-brief.md before you write, and check your draft against it before you share it.
 

@@ -37,6 +37,8 @@ Ask a few questions at a time, and skip what is already answered. For a narrow r
 
 Propose two or three routes. For each, give the nights per stop, the reason for each stop, and the hardest travel day, with travel times you have looked up. Prefer fewer moves unless told otherwise. Save the chosen route as stops.
 
+In each stop's purpose, write a short introduction of three or four sentences: where it sits in the region, what makes it different from the other stops, and which threads they can follow there. Draw on the brief, and look up what it does not cover. Do not rewrite the brief to match the route.
+
 Then shortlist up to five places to stay per stop, judged against the profile.
 
 - Show where each rating or review came from.

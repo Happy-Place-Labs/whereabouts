@@ -1,4 +1,4 @@
 id,order,name,arrive,depart,lat,lng,lodging_id,firmness,purpose,status,notes
-ubud,1,Ubud,2027-05-03,2027-05-05,-8.51702,115.25505,sample-lodging-ubud,anchored,Water temples of the Pakerisan and a way in.,planned,
-lake-batur,2,Lake Batur,2027-05-05,2027-05-07,-8.28588,115.36859,sample-lodging-lake-batur,scheduled,The crater lake and the volcano.,planned,
-candidasa,3,Candidasa,2027-05-07,2027-05-10,-8.50970,115.57159,sample-lodging-candidasa,open,The dry east and the coast.,planned,
+ubud,1,Ubud,2027-05-03,2027-05-05,-8.51702,115.25505,sample-lodging-ubud,anchored,"Ubud sits among rice terraces on the southern slopes, where rivers from the highlands run through deep valleys. It is a gentle place to begin, close to the spring at Tirta Empul and the old terraces of the Pakerisan. New villas now stand beside working fields, so you will also see what is changing.",planned,
+lake-batur,2,Lake Batur,2027-05-05,2027-05-07,-8.28588,115.36859,sample-lodging-lake-batur,scheduled,"Here you sleep inside the caldera, beside the lake whose goddess is honored as the source of the water you followed from Ubud. The younger volcano rises across the road, with black lava at its foot. Nights are cool.",planned,
+candidasa,3,Candidasa,2027-05-07,2027-05-10,-8.50970,115.57159,sample-lodging-candidasa,open,"Candidasa is a small beach town below the hills of the east. Its reef was dug up to build hotels, and stone barriers now hold what sand is left. The weavers of Tenganan and the salak gardens of Sibetan are in the hills behind it.",planned,
