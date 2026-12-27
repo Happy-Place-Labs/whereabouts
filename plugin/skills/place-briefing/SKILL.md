@@ -50,9 +50,13 @@ State no fact you have not checked. Then begin without waiting for an answer, wi
 
 There is one kind of brief: 2,000 to 2,700 words, five to eight threads, and 8 to 15 media items. Do not write a shortened one. If they have no time for it, answer what they asked and offer the brief for later.
 
-Create the trip repository. In the profile, save only what they have told you; trip-planner completes it.
+If the trip's home is a page they can open while you work, such as Notion, do these in order:
 
-If its home is a page they can open while you work, set up the brief with its headings now, and a line at the top saying that it is being written. Send them the link in one sentence, so they can watch it fill in. Then research.
+1. Create only the trip page and the brief, with the brief's headings and a line at the top saying that it is being written.
+2. Stop using tools and send them a message with the link, before any research. Without it, they cannot know there is anything to watch. Example: "Your brief is here: [Oaxaca brief](link). Open it now to read each section as I write it. The text comes first, then threads, books and films, pictures, and a map."
+3. Create the rest of the trip repository after the text of the brief is saved.
+
+Otherwise, create the whole trip repository now. In the profile, save only what they have told you; trip-planner completes it.
 
 Check which tools are connected and use them. See references/tools-and-fallbacks.md.
 
@@ -70,7 +74,7 @@ Read references/five-lenses.md for what to find out in each section. Work at the
 - Run searches and open pages several at a time where you can.
 - Open the pages you rely on. A search summary is a lead, not a source.
 - Look up how the year turns in each region: weather, water, what is growing, what is open, and when it is crowded.
-- Find a map of the whole place that shows its landforms, boundary data for a region map, and images or a video that help explain a point.
+- Leave maps, images, and media until the text is saved. If you come across a good one, keep its link and move on.
 
 ## 5. Write the brief
 
@@ -80,12 +84,12 @@ Read references/writing-a-brief.md before you write. It sets the voice, the leng
 
 Build it in passes, and save each one as soon as it is ready, so there is always something to read:
 
-1. The text, one section at a time.
-2. The threads and media from steps 6 and 7.
-3. The terrain map and images.
-4. The region map you draw. Then remove the line that says the brief is being written.
+1. The text, one section at a time. Research a section, write it, and save it before you research the next. Save the first within a few searches.
+2. The threads from step 6, then the media from step 7.
+3. The terrain map and images. Find a map of the whole place that shows its landforms, and images or a video that help explain a point.
+4. The region map you draw, from boundary data. Then remove the line that says the brief is being written.
 
-If you can run helpers in parallel, start three once you know the main regions: one to find the terrain map and images, one to draw the region map, and one to find works for the media list. Give each the region names, the relevant instructions, and what to return. They return their work to you, and only you edit the brief. If you cannot, do the passes in order.
+If you can run helpers in parallel, start three once the text and threads are saved, not before: one to find the terrain map and images, one to draw the region map, and one to find works for the media list. Give each the region names, the threads, the relevant instructions, and what to return. They return their work to you, and only you edit the brief. If you cannot, do the passes in order.
 
 Use the headings in assets/trip-template/brief.md, in this order:
 

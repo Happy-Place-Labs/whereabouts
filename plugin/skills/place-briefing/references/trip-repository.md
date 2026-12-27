@@ -11,7 +11,7 @@ Each trip has one home. Everything else is a copy.
    b. a connected folder or project you can write files to
    c. a page in this app that can save data
    d. files they download and bring back next time
-4. Create everything in one pass. A temporary workspace is not a home; if that is all you have, use option d and say so.
+4. Create everything in one pass, unless place-briefing says to share the brief first. A temporary workspace is not a home; if that is all you have, use option d and say so.
 
 ## What it holds
 
