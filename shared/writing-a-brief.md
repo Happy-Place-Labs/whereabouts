@@ -5,7 +5,7 @@ A brief is an orientation that sparks curiosity, not an encyclopedia. Write it f
 ## Keep it short
 
 - Build each section around the few facts that change how someone sees the place, and leave the rest for their questions.
-- Use no more than 300 words a section, not counting captions and places to witness.
+- Keep every section under 300 words, counting everything in it, including captions and places to witness.
 - Shorten by choosing less. Do not clip sentences into notes, or cut the words that say who or what you mean.
 - Give an idea that is central to the place two or three sentences. Do not mention it only in passing.
 - Keep each heading to a few words.
@@ -74,4 +74,4 @@ A finished brief would also link each claim to its source.
 
 ## Before you send it
 
-Read it once as someone who has never heard of the place. Fix any sentence that would make them ask "where is that?", "what is that?", or "so what?". Then check the length of each section, and that no line reads like a note to yourself.
+Read it once as someone who has never heard of the place. Fix any sentence that would make them ask "where is that?", "what is that?", or "so what?". Then count the words in each section, and check that no line reads like a note to yourself.

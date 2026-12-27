@@ -12,43 +12,43 @@ Bali is a small island near the middle of Indonesia's southern edge, just below 
 
 ![Relief map of Bali with mountains across the north and lowlands in the south](https://commons.wikimedia.org/wiki/Special:FilePath/Bali_Labeled.png?width=1200)
 
-*A band of mountains crosses the island and separates a narrow north coast from the wide southern slopes. The large ring left of Mount Agung is the Batur caldera, a collapsed volcano. [Map by Flominator](https://commons.wikimedia.org/wiki/File:Bali_Labeled.png), CC BY-SA.*
+*A band of mountains separates the narrow north coast from the wide southern slopes. The large ring left of Mount Agung is the Batur caldera, a collapsed volcano. [Map by Flominator](https://commons.wikimedia.org/wiki/File:Bali_Labeled.png), CC BY-SA.*
 
 It helps to think of the island as six regions:
 
 ![Map of Bali divided into six regions: the volcanic highlands, the southern slopes, the southern lowlands, the limestone south, the east, and the north and west](regions.svg)
 
-*The edges are approximate, because one region fades into the next. Coastline © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).*
+*The edges are approximate. Coastline © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).*
 
-- **The volcanic highlands** run through the center and northeast. They include Mount Agung, the highest peak, the Batur caldera with its lake, and a cooler area of forest and lakes around Bedugul. The rivers begin here.
+- **The volcanic highlands** run through the center and northeast. They include Mount Agung, the highest peak, the Batur caldera with its lake, and the cool forests and lakes around Bedugul. The rivers begin here.
 - **The southern slopes** fall gently from the highlands toward the sea. This is the main rice country, cut by deep river valleys. Ubud sits in the middle of it, and Tabanan is to the west.
-- **The southern lowlands** hold the capital, Denpasar, the airport, and the beach towns of Kuta and Sanur. This is the most urban part of the island.
-- **The limestone south** is the Bukit, a dry, rocky peninsula that hangs below the airport, together with the island of Nusa Penida offshore.
-- **The east** is the regency, or district, of Karangasem, which wraps around the southern and eastern foot of Mount Agung. Its southern slopes are green with gardens and its outer coast is very dry.
-- **The north and west** are the least visited. A narrow, dry coast runs along the north past the old port of Singaraja, and the western end is mountainous, forested, and partly a national park.
+- **The southern lowlands** hold the capital, Denpasar, the airport, and the beach towns of Kuta and Sanur. This is the most urban region.
+- **The limestone south** is the Bukit, a dry, rocky peninsula that hangs below the airport, together with the island of Nusa Penida.
+- **The east** is the regency, or district, of Karangasem, which wraps around the foot of Mount Agung. Its slopes are green with gardens, and its outer coast is very dry.
+- **The north and west** are the least visited. The north coast is narrow and dry, with the old port of Singaraja. The west is mountainous, and partly a national park.
 
 ## Biophysical history
 
-Bali began under the sea. For millions of years the floor of the Indian Ocean has crept north and [slipped beneath the edge of Asia](https://en.wikipedia.org/wiki/Sunda_Arc). Far below, rock melted and pushed its way up. Where it broke through, it built volcanoes, and the tallest of them rose out of the water as islands. Bali is one in a long chain of them, from Sumatra to Flores, in a country of [more than 17,000 islands](https://en.wikipedia.org/wiki/List_of_islands_of_Indonesia). The same push lifted coral reefs into the air. Stand on the pale cliffs of the Bukit peninsula, and [you are standing on old seabed](https://en.wikipedia.org/wiki/History_of_Bali). The ocean floor is still moving, and the island is still being made.
+Bali began under the sea. For millions of years the floor of the Indian Ocean has crept north and [slipped beneath the edge of Asia](https://en.wikipedia.org/wiki/Sunda_Arc). Far below, rock melted and rose, building volcanoes until the tallest became islands. Bali is one of [more than 17,000 in Indonesia](https://en.wikipedia.org/wiki/List_of_islands_of_Indonesia). The same push lifted coral reefs into the air. Stand on the pale cliffs of the Bukit peninsula, and [you are standing on old seabed](https://en.wikipedia.org/wiki/History_of_Bali). The island is still being made.
 
 ![A slice through the earth from south to north, showing the sea floor sliding under Bali and melted rock rising to feed a volcano](volcanoes.svg)
 
-*A slice through the earth beneath Bali, looking from the side. It is simplified, and not to scale.*
+*A simplified slice beneath Bali, not to scale.*
 
-The mountains give and take. Ash makes the soil fertile. But Batur is what remains of a much larger mountain that [collapsed about 29,000 years ago](https://en.wikipedia.org/wiki/Mount_Batur). In 1926 its lava buried the village of Batur, and [the people rebuilt it up on the rim](https://en.wikipedia.org/wiki/Pura_Ulun_Danu_Batur). In 1963 [Mount Agung erupted and killed more than a thousand people](https://www.earth.ox.ac.uk/2017/10/gunung-agung-bali-history/).
+The mountains give and take. Ash makes the soil fertile. But Batur is what remains of a larger mountain that [collapsed about 29,000 years ago](https://en.wikipedia.org/wiki/Mount_Batur). In 1926 its lava buried the village of Batur, and [the people rebuilt it on the rim](https://en.wikipedia.org/wiki/Pura_Ulun_Danu_Batur). In 1963 [Mount Agung erupted and killed more than a thousand people](https://www.earth.ox.ac.uk/2017/10/gunung-agung-bali-history/).
 
 ![Mount Batur rising inside its caldera with the lake to the right](https://commons.wikimedia.org/wiki/Special:FilePath/Mount_batur_and_lake.jpg?width=1200)
 
-*The Batur caldera from the southwest. Lake Batur is on the right, below Mount Abang, a high point on the old rim. [Photo by TropicaLiving](https://commons.wikimedia.org/wiki/File:Mount_batur_and_lake.jpg), CC BY-SA 3.0.*
+*Mount Batur and its lake, inside the old rim. [Photo by TropicaLiving](https://commons.wikimedia.org/wiki/File:Mount_batur_and_lake.jpg), CC BY-SA 3.0.*
 
-The deep channel to the east divides the living world too. When ice ages lowered the sea, Asian animals could walk as far as Bali, but not to Lombok. This is part of the [Wallace Line](https://en.wikipedia.org/wiki/Wallace_Line), where the wildlife of Asia begins to give way to that of Australia.
+When ice ages lowered the sea, Asian animals could walk to Bali, but the deep channel to the east kept them from Lombok. This is the [Wallace Line](https://en.wikipedia.org/wiki/Wallace_Line), where Asian wildlife begins to give way to Australian.
 
-This close to the equator it is always warm, and the wind makes the seasons. From about October to April, [the monsoon](https://en.wikipedia.org/wiki/Climate_of_Indonesia) brings rain from the northwest, and the volcanoes catch much of it. Then the wind turns and blows dry from Australia. Many people like [April to June](https://www.roughguides.com/indonesia/best-time-to-visit-bali/) best, when the skies have cleared, the land is still green, and the crowds of July and August have not arrived.
+This close to the equator it is always warm, and the wind makes the seasons. From about October to April, [the monsoon](https://en.wikipedia.org/wiki/Climate_of_Indonesia) brings rain from the northwest, and the volcanoes catch much of it. Then a dry wind blows from Australia. Many people like [April to June](https://www.roughguides.com/indonesia/best-time-to-visit-bali/) best, when the land is still green and the July and August crowds have not arrived.
 
 **Where to witness**
 
-- **The caldera rim at Kintamani**, in the highlands. Go in the morning, when you are likeliest to see the cone, the lake, and the black lava.
-- **The cliffs at Uluwatu**, on the Bukit. Look at the pale rock above the surf, which grew under the sea.
+- **The caldera rim at Kintamani**. Go in the morning to see the cone, the lake, and the black lava.
+- **The cliffs at Uluwatu**, on the Bukit. Look for the pale reef rock above the surf.
 
 ## Ecology
 
@@ -70,22 +70,20 @@ The ash and rain that fed the forest also feed crops. Farmers turned the wet slo
 
 ## Social history
 
-People honored their ancestors and the mountains here long before Bali was Hindu. Austronesian seafarers brought rice growing [several thousand years ago](https://en.wikipedia.org/wiki/History_of_Bali). [Hindu and Buddhist ideas](https://en.wikipedia.org/wiki/Balinese_Hinduism) came later, mostly through Java, and joined the older beliefs.
+People honored their ancestors and the mountains here long before Bali was Hindu. Austronesian seafarers brought rice growing [several thousand years ago](https://en.wikipedia.org/wiki/History_of_Bali). [Hindu and Buddhist ideas](https://en.wikipedia.org/wiki/Balinese_Hinduism) came later and joined the older beliefs.
 
-As rice growing spread, farmers dug canals and tunnels to bring water down from the highlands. One canal passed many farms, and no family could manage it alone. So more than a thousand years ago the Balinese began forming [*subak*](https://en.wikipedia.org/wiki/Subak_(irrigation)), groups of farmers who share water from one source. Members agree on whose fields flood when, repair the canals, and make offerings at a small temple where the water reaches their land. About 1,500 subak remain.
+As rice growing spread, farmers dug canals to bring water from the highlands. No family could manage a canal alone, so over a thousand years ago they began forming [*subak*](https://en.wikipedia.org/wiki/Subak_(irrigation)), groups of farmers who share water from one source. Members agree on whose fields flood when, repair the canals, and make offerings at a small temple where the water reaches their land.
 
-In 1343 the Majapahit empire of Java [conquered Bali](https://en.wikipedia.org/wiki/History_of_Bali), bringing its courts, literature, and ideas of rank. Java later became mostly Muslim, while Bali stayed Hindu. Some mountain villages kept older customs. Outsiders call these villagers Bali Aga, or mountain Balinese, but in Trunyan, on Lake Batur, people [prefer Bali Mula](https://en.wikipedia.org/wiki/Bali_Aga), or original Balinese.
+In 1343 the Majapahit empire of Java [conquered Bali](https://en.wikipedia.org/wiki/History_of_Bali), bringing its courts, literature, and ideas of rank. Java later became mostly Muslim, while Bali stayed Hindu. In Trunyan, on Lake Batur, villagers kept older customs and [call themselves Bali Mula](https://en.wikipedia.org/wiki/Bali_Aga), or original Balinese.
 
-The Dutch colonized the north in the 1840s and the south by 1908, where royal families [walked into the gunfire or killed themselves rather than surrender](https://en.wikipedia.org/wiki/History_of_Bali). Dutch rule ended the power of the kings and sold the island to tourists as a paradise. In 1965 and 1966, after independence, an army-led purge of suspected communists killed [about one in twenty people in Bali](https://en.wikipedia.org/wiki/Bali). [Many families still stay silent](https://www.asia-pacific-solidarity.net/news/2025-12-22/bali-holiday-vibe-masks-memories-of-massacre.html).
+The Dutch colonized the north in the 1840s and the south by 1908, where royal families [chose death over surrender](https://en.wikipedia.org/wiki/History_of_Bali). Dutch rule ended the power of the kings and sold the island to tourists as a paradise. In 1965 and 1966, after independence, an army-led purge of suspected communists killed [about one in twenty people in Bali](https://en.wikipedia.org/wiki/Bali). [Many families still stay silent](https://www.asia-pacific-solidarity.net/news/2025-12-22/bali-holiday-vibe-masks-memories-of-massacre.html).
 
-The dictatorship that followed built mass tourism. In 1971 Balinese leaders argued that [tourism should serve Bali, and not Bali tourism](https://www.espacestemps.net/articles/bali-the-discourse-of-cultural-tourism/), bringing income without wearing away religion and culture. Tourism now provides [about two-thirds of the island's income](https://rri.co.id/en/tourism/2456343/bali-contributes-over-half-of-indonesias-tourism-income). Arguments today are mostly about who profits and what gets built, such as [artificial islands once planned for Benoa Bay](https://news.mongabay.com/2019/10/bali-benoa-bay-mangroves-conservation-reclamation/), beside the airport.
+The dictatorship that followed built mass tourism. In 1971 Balinese leaders argued that [tourism should serve Bali, and not Bali tourism](https://www.espacestemps.net/articles/bali-the-discourse-of-cultural-tourism/), bringing income without wearing away religion and culture. Tourism now provides [about two-thirds of the island's income](https://rri.co.id/en/tourism/2456343/bali-contributes-over-half-of-indonesias-tourism-income), and most arguments are about who profits and what gets built.
 
 **Where to witness**
 
-- **The rice terraces of Jatiluwih**, on the southern slopes. Follow a canal, and look for the small shrines of the subak.
-- **Pura Ulun Danu Batur**, on the caldera rim. Farmers come here to thank [the lake goddess](https://en.wikipedia.org/wiki/Pura_Ulun_Danu_Batur) for their water.
-- **Tenganan Pegringsingan**, a village in the east. Ask a weaver how the threads of *geringsing* cloth are dyed before weaving.
-- **The Bali Museum and Puputan Square**, in central Denpasar. See stone coffins from before Hinduism, and stand where the court of Badung died in 1906.
+- **The rice terraces of Jatiluwih**, on the southern slopes. Look for the small shrines of the subak.
+- **Pura Ulun Danu Batur**, on the caldera rim. Farmers thank [the lake goddess](https://en.wikipedia.org/wiki/Pura_Ulun_Danu_Batur) here for their water.
 
 ## Infrastructure
 
@@ -113,29 +111,29 @@ The dictatorship that followed built mass tourism. In 1971 Balinese leaders argu
 
 ### Fresh water
 
-More water is being used than the island replaces. The IDEP Foundation, a local environmental group, [estimates that tourism uses 65 percent of it](https://www.aljazeera.com/news/2019/12/01/bali-the-tropical-indonesian-island-that-is-running-out-of-water/), a figure that is widely repeated and hard to verify. IDEP is building wells that return rain to the ground.
+More water is being used than the island replaces. The IDEP Foundation, a local group, [estimates that tourism uses 65 percent of it](https://www.aljazeera.com/news/2019/12/01/bali-the-tropical-indonesian-island-that-is-running-out-of-water/), though the figure is hard to verify. IDEP is building wells that return rain to the ground.
 
 ### Loss of farmland
 
-Villas, shops, and roads are replacing rice fields. The governor has put the loss at [600 to 700 hectares a year](https://baliexpat.com/2025/11/28/rapid-rice-field-conversion-in-bali-raises-food-crisis-alarm/), and another official put it far higher. Each lost field weakens the canals its neighbors share. In 2025 the province said it would stop allowing commercial building on productive land.
+Villas, shops, and roads are replacing rice fields, at a rate the governor puts at [600 to 700 hectares a year](https://baliexpat.com/2025/11/28/rapid-rice-field-conversion-in-bali-raises-food-crisis-alarm/). Each lost field weakens the canals its neighbors share. In 2025 the province said it would stop allowing commercial building on productive land.
 
 ### Flooding
 
-In September 2025 rivers rose through Denpasar and nearby towns, and [18 people died](https://en.antaranews.com/news/379489/bali-floods-kill-18-vp-gibran-calls-for-urgent-land-use-action). Upstream, only [3 percent of the Ayung basin](https://en.antaranews.com/news/380001/environment-ministry-launches-strategic-assessment-after-bali-floods) was still forested, and in the city trash blocked the drains. Denpasar has since [installed flood alarms](https://en.antaranews.com/news/399377/bali-sets-up-flood-alarms-at-six-high-risk-locations-in-denpasar), and the national government began a review of how the rivers are managed.
+In September 2025 rivers rose through Denpasar, and [18 people died](https://en.antaranews.com/news/379489/bali-floods-kill-18-vp-gibran-calls-for-urgent-land-use-action). Upstream, only [3 percent of the Ayung basin](https://en.antaranews.com/news/380001/environment-ministry-launches-strategic-assessment-after-bali-floods) was still forested, and in the city trash blocked the drains. Denpasar has since [installed flood alarms](https://en.antaranews.com/news/399377/bali-sets-up-flood-alarms-at-six-high-risk-locations-in-denpasar).
 
 ### Waste and pollution
 
-Plastic washes onto the beaches, especially in the rainy months. Some comes from Java, but [the island's own rivers are a major source](https://hakaimagazine.com/article-short/solving-balis-rivers-of-trash/). Sungai Watch, a group founded by three siblings who grew up in Bali, places barriers across rivers and sorts what they catch.
+Plastic washes onto the beaches, especially in the rains. Some comes from Java, but [the island's own rivers are a major source](https://hakaimagazine.com/article-short/solving-balis-rivers-of-trash/). Sungai Watch, a local group, places barriers across rivers and sorts what they catch.
 
 ### Coastline
 
-Bali's sandy shores [wore back by more than a metre a year](https://news.mongabay.com/2024/06/balis-rapid-coastal-erosion-threatens-islands-ecosystems-communities-study/) between 2016 and 2021, mostly in the south. Building near the shore is part of the cause, and rising seas will add to it. At Candidasa, a beach town in the east, the reef was [dug up to make cement for hotels](https://en.wikipedia.org/wiki/Candi_Dasa), and the waves then took the beach. The stone barriers built to bring it back have had mixed results. Climate change also threatens longer dry spells, and it warms the water around the reefs.
+Bali's sandy shores [wore back by more than a meter a year](https://news.mongabay.com/2024/06/balis-rapid-coastal-erosion-threatens-islands-ecosystems-communities-study/) between 2016 and 2021, mostly in the south. Building near the shore is part of the cause, and rising seas will add to it. At Candidasa, a beach town in the east, the reef was [dug up to make cement for hotels](https://en.wikipedia.org/wiki/Candi_Dasa), and the waves then took the beach. Stone barriers there have had mixed results. Climate change is also warming the reefs.
 
 **Where to witness**
 
-- **The shore at Candidasa**, in the east. At low tide, see where the stone barriers have collected sand and where they have not.
-- **The Badung River in central Denpasar**. Look at the walls that hold it and what floats past.
-- **The edge of Ubud**, on the southern slopes. Notice whether the canals still run past the new villas.
+- **The shore at Candidasa**. At low tide, see where the stone barriers have collected sand and where they have not.
+- **The Badung River in Denpasar**. Look at the walls that hold it and what floats past.
+- **The edge of Ubud**. Notice whether the canals still run past the new villas.
 
 ## Being a good guest
 
@@ -145,7 +143,7 @@ Tourism pays for many Balinese livelihoods. It also raises the price of land, fi
 - **At temples**, wear a sarong and sash and cover your shoulders. The province's [rules for visitors](https://lovebali.baliprov.go.id/article/detail/1771899505547/travel-guidelines-in-bali:-respecting-culture,-maintaining-order,-and-supporting-sustainability-tourism) reserve the middle and inner courtyards for worshippers, and ask anyone who is menstruating not to enter them. Do not walk in front of people who are praying.
 - **On the street**, step around the small palm-leaf trays of flowers and rice. They are daily offerings called *canang sari*. If a procession fills the road, wait for it.
 - **With a camera**, ask first, and accept a no. Do not photograph people bathing at a spring or grieving at a cremation.
-- **With your money**, choose places that Balinese people own. [JED](https://jed.or.id/), a network run by villages, arranges visits to Sibetan and Tenganan with at least three days' notice.
+- **With your money**, choose places that Balinese people own. [JED](https://jed.or.id/), a network run by villages, arranges visits to Sibetan and to Tenganan, a weaving village in the east, with at least three days' notice.
 - **With water and waste**, take short showers and carry a bottle to refill. Single-use plastic bags, straws, and bottles are against the visitor rules.
 - **On a motorbike**, you need a proper license and a helmet. Without them, your insurance may not cover an accident.
 
