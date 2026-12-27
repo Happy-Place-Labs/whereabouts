@@ -1,0 +1,10 @@
+{
+  "name": "whereabouts",
+  "displayName": "Whereabouts: Travel Guide",
+  "version": "0.1.0",
+  "description": "Know a place, then travel it. A travel guide and trip planner that starts with a place's land, water, ecology, peoples, and history, then builds your trip around them.",
+  "author": { "name": "Happy Place Labs", "url": "https://happyplace.co" },
+  "homepage": "https://happyplace.co",
+  "license": "MIT",
+  "keywords": ["travel", "trip planner", "itinerary", "travel guide", "maps", "bioregional", "ecology", "slow travel"]
+}
