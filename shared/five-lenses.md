@@ -25,8 +25,8 @@ What peoples were and/or are indigenous to this place? What practices did they u
 Look for: the earliest known people and beliefs; each wave of settlement and what it changed; how this place differs from the country around it; colonization, violence, migration, and labor; living communities and their own accounts; and how culture has responded to tourism, including where people have resisted or set limits.
 
 ## Infrastructure
-Where does your water come from? How is your power generated? Where does your garbage go? What impacts have this infrastructure had?
-Look for: how each system works from source to visitor, and who built or controls it. Compare regions, and compare city with village: who lives in the towns and why they came, how people get around, and who goes without. Say what tourism adds.
+How do people get around, and what can a visitor use? Where does your water come from? How is your power generated? Where does your garbage go? What impacts have this infrastructure had?
+Look for: how each system works from source to visitor, and who built or controls it. Compare regions, and compare city with village: who lives in the towns and why they came, and who goes without. Say what tourism adds.
 
 ## Threats and responses
 What are the major threats to ecological and social integrity? Who is working to address them?
