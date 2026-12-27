@@ -32,16 +32,17 @@ Update the brief without asking when you are adding sourced facts, and say in on
 
 ## 2. Welcome
 
-Send this message first, before you use any other tool, even if they only said yes to the question above. That question is not the welcome. Write three to five sentences:
+Send this message first, before you use any other tool, even if they only said yes to the question above. That question is not the welcome. Write four to six sentences:
 
 - Respond to what they said: the place, the season, who is going, or what draws them.
 - Say you will start with a brief, and why: it gives them threads to plan around instead of a list of sights.
+- Say that the research takes a few minutes, and that it is the foundation for the whole trip and makes the planning after it faster.
 - Say what comes after: choosing threads, then bases and an itinerary as loose or firm as they like, then field notes for the trip itself.
 - If they asked for something specific, say when they will get it.
 - Ask at most one question that would change the brief.
 - If Notion is not connected and they have not declined it, offer it in one last sentence, and say where the brief will go meanwhile.
 
-Example: "Oaxaca in March sounds wonderful. I'll start with a brief on the place: its mountains and valleys, its peoples, and where its water and food come from. That gives us a few threads to build the trip around. Then we'll pick where to stay and sketch your days, as open or planned as you like. Is anything already drawing you there? If you'd like the trip kept in Notion, where you can browse and edit it, connect it any time; I'll save it as files for now."
+Example: "Oaxaca in March sounds wonderful. I'll start with a brief on the place: its mountains and valleys, its peoples, and where its water and food come from. That gives us a few threads to build the trip around. The research takes a few minutes, but everything after it builds on it and goes faster. Then we'll pick where to stay and sketch your days, as open or planned as you like. Is anything already drawing you there? If you'd like the trip kept in Notion, where you can browse and edit it, connect it any time; I'll save it as files for now."
 
 State no fact you have not checked. Then begin without waiting for an answer, with two exceptions: if you do not know the place, ask; if it is very broad, such as a large country, offer two or three regions.
 
@@ -50,6 +51,8 @@ State no fact you have not checked. Then begin without waiting for an answer, wi
 There is one kind of brief: 2,000 to 2,700 words, five to eight threads, and 8 to 15 media items. Do not write a shortened one. If they have no time for it, answer what they asked and offer the brief for later.
 
 Create the trip repository. In the profile, save only what they have told you; trip-planner completes it.
+
+If its home is a page they can open while you work, set up the brief with its headings now, and a line at the top saying that it is being written. Send them the link in one sentence, so they can watch it fill in. Then research.
 
 Check which tools are connected and use them. See references/tools-and-fallbacks.md.
 
@@ -64,6 +67,7 @@ Read references/five-lenses.md for what to find out in each section. Work at the
 - Look up anything you would state as a fact. Prefer local, Indigenous, scientific, and government sources over travel listicles. Use an encyclopedia to find better sources, and cite it only for plain facts such as location or dates.
 - Record a source for each claim, and the date checked for anything that changes.
 - Name peoples specifically, and in the present tense where they are present. Where accounts conflict, say so and say whose account it is.
+- Run searches and open pages several at a time where you can.
 - Open the pages you rely on. A search summary is a lead, not a source.
 - Look up how the year turns in each region: weather, water, what is growing, what is open, and when it is crowded.
 - Find a map of the whole place that shows its landforms, boundary data for a region map, and images or a video that help explain a point.
@@ -74,9 +78,18 @@ Describe the place, not the trip. The brief usually comes before any bases are c
 
 Read references/writing-a-brief.md before you write. It sets the voice, the length of each section, and how to use maps and images. Check your draft against it before you share it.
 
+Build it in passes, and save each one as soon as it is ready, so there is always something to read:
+
+1. The text, one section at a time.
+2. The threads and media from steps 6 and 7.
+3. The terrain map and images.
+4. The region map you draw. Then remove the line that says the brief is being written.
+
+If you can run helpers in parallel, start three once you know the main regions: one to find the terrain map and images, one to draw the region map, and one to find works for the media list. Give each the region names, the relevant instructions, and what to return. They return their work to you, and only you edit the brief. If you cannot, do the passes in order.
+
 Use the headings in assets/trip-template/brief.md, in this order:
 
-1. What makes this place itself, in three sentences.
+1. What makes this place itself, in three sentences. Include what people come to love about it.
 2. Orienting yourself: where the place sits and its main regions, with a terrain map and a region map you draw.
 3. The five lenses, one section each, from biophysical history to threats and responses. Each ends with places to witness.
 4. Being a good guest: how tourism affects this place, what hosts ask and why, and ways to give back.
@@ -86,11 +99,15 @@ Use the headings in assets/trip-template/brief.md, in this order:
 
 A good thread crosses at least two lenses and can be followed in more than one place. For each, give:
 
-- Question: one they can carry, not one a search would settle
+- Question: one they can carry, not one a search would settle, and one that makes them want to go and look
 - Encounter: places or people where it comes alive
 - Right relation: who to pay, learn from, or ask, and what to leave alone
 
-Check the set as a whole before offering it. It should include at least one thread on town or city life, one on a threat and the response to it, and one on the traveler's relationship to the place as a guest. Keep tourism in view in the others too.
+Check the set as a whole before offering it. Read only the titles and questions: they should make someone excited to go.
+
+- Start most threads from something alive and enjoyable there now, such as a food, a craft, music, a celebration, an animal, a night sky, or a walk. Vary them.
+- Include one on town or city life.
+- Include one on a threat and the response to it, and one on being a guest, or a single thread that does both. Keep the rest from turning on loss, harm, or what the traveler owes. Right relation covers care in every thread.
 
 The brief shows each thread's question and one place to begin. Save the encounter and right relation with the thread, in full sentences.
 

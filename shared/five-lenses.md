@@ -21,7 +21,7 @@ Never suggest foraging or eating a wild plant without a qualified local guide.
 ## Social history
 What peoples were and/or are indigenous to this place? What practices did they use to tend the land? How did land use change over time?
 Begin with the earliest known people, and follow how each change led to the next, up to the present. Explain how people organized to tend the land, and what past violence or rule still affects.
-Look for: each wave of settlement and what it changed; how this place differs from the country around it; colonization, violence, migration, and labor; living communities and their own accounts; and how culture has responded to tourism, including where people have resisted or set limits.
+Look for: each wave of settlement and what it changed; how this place differs from the country around it; colonization, violence, migration, and labor; living communities and their own accounts; what people make, cook, play, and celebrate today, and where a visitor can enjoy it; and how culture has responded to tourism, including where people have resisted or set limits.
 
 ## Infrastructure
 How do people get around? Where does your water come from? How is your power generated? Where does your garbage go? What impacts have this infrastructure had?
@@ -40,4 +40,4 @@ Look for: official rules, fees, and permits; the customs of homes, streets, and 
 
 ## Threads to explore
 What questions connect these sections?
-Say in a sentence or two that threads connect what the reader has just read, and that each is a question to carry with them. Then give each thread its question and one place to begin.
+Say in a sentence or two that threads connect what the reader has just read, and that each is a question to carry with them. Then give each thread its question and one place to begin. Most should invite the reader to enjoy and discover something, not to weigh a problem.

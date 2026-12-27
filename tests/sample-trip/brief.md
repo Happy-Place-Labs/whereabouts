@@ -10,7 +10,7 @@ Bali is a small volcanic island where rain falling on the mountains is shared, f
 
 Bali is a small island near the middle of Indonesia's southern edge, just below the equator. Java, to the west, is [so close that you can see it across the water](https://en.wikipedia.org/wiki/Bali). Lombok lies to the east, beyond a [wider and much deeper channel](https://en.wikipedia.org/wiki/Wallace_Line). You could drive from Bali's southern beaches to its north coast in about three hours, climbing over cool mountains on the way.
 
-![Relief map of Bali with mountains across the north and lowlands in the south](https://commons.wikimedia.org/wiki/Special:FilePath/Bali_Labeled.png?width=1200)
+![Relief map of Bali with mountains across the north and lowlands in the south](https://commons.wikimedia.org/wiki/Special:FilePath/Bali_Labeled.png?width=1280)
 
 *A band of mountains separates the narrow north coast from the wide southern slopes. The large ring left of Mount Agung is the Batur caldera, a collapsed volcano. [Map by Flominator](https://commons.wikimedia.org/wiki/File:Bali_Labeled.png), CC BY-SA.*
 
@@ -37,7 +37,7 @@ Bali began under the sea. For millions of years the floor of the Indian Ocean ha
 
 The mountains give and take. Ash makes the soil fertile. But Batur is what remains of a larger mountain that [collapsed about 29,000 years ago](https://en.wikipedia.org/wiki/Mount_Batur). In 1926 its lava buried the village of Batur, and [the people rebuilt it on the rim](https://en.wikipedia.org/wiki/Pura_Ulun_Danu_Batur). In 1963 [Mount Agung erupted and killed more than a thousand people](https://www.earth.ox.ac.uk/2017/10/gunung-agung-bali-history/).
 
-![Mount Batur rising inside its caldera with the lake to the right](https://commons.wikimedia.org/wiki/Special:FilePath/Mount_batur_and_lake.jpg?width=1200)
+![Mount Batur rising inside its caldera with the lake to the right](https://commons.wikimedia.org/wiki/Special:FilePath/Mount_batur_and_lake.jpg?width=1280)
 
 *Mount Batur and its lake, inside the old rim. [Photo by TropicaLiving](https://commons.wikimedia.org/wiki/File:Mount_batur_and_lake.jpg), CC BY-SA 3.0.*
 
@@ -54,7 +54,7 @@ This close to the equator it is always warm, and the wind makes the seasons. Fro
 
 The volcanoes, the rain, and the old land bridge to Asia shaped what lives here. Walk down from the peaks, and the forest changes with the water. High up, where cloud settles, there are mossy forests of [oaks, chestnut relatives, and laurels](https://en.wikipedia.org/wiki/Eastern_Java-Bali_montane_rain_forests). These forests shape the mountains in return, holding the rain and building the soil. Below them, evergreen rainforest once covered the wet southern slopes. In the dry northwest, many trees drop their leaves to survive the rainless months, and the forest opens into [savanna, mangroves, and coral reef](https://en.wikipedia.org/wiki/West_Bali_National_Park).
 
-![Dry grass hills in West Bali National Park](https://commons.wikimedia.org/wiki/Special:FilePath/Bukit_Savana.jpg?width=1200)
+![Dry grass hills in West Bali National Park](https://commons.wikimedia.org/wiki/Special:FilePath/Bukit_Savana.jpg?width=1280)
 
 *Savanna in West Bali National Park in late May. It shows how dry the island can be once you leave the southern slopes. [Photo by Ni Nyoman Ira Santi Wedari](https://commons.wikimedia.org/wiki/File:Bukit_Savana.jpg), CC BY-SA 4.0.*
 
@@ -74,7 +74,7 @@ People honored ancestors and mountains here long before Bali was Hindu. Austrone
 
 As rice growing spread, farmers dug canals to bring water from the highlands. No family could manage a canal alone, so over a thousand years ago they began forming [*subak*](https://en.wikipedia.org/wiki/Subak_(irrigation)), groups of farmers who share water from one source. Members agree on whose fields flood when, repair the canals, and make offerings at a small temple where the water reaches their land.
 
-![A dark stone altar wrapped in orange cloth, with a yellow parasol, standing in ripening rice](https://commons.wikimedia.org/wiki/Special:FilePath/Batukaru1.JPG?width=1200)
+![A dark stone altar wrapped in orange cloth, with a yellow parasol, standing in ripening rice](https://commons.wikimedia.org/wiki/Special:FilePath/Batukaru1.JPG?width=1280)
 
 *An altar in ripening rice, near Mount Batukaru. [Photo by Arabsalam](https://commons.wikimedia.org/wiki/File:Batukaru1.JPG), CC BY-SA 3.0.*
 
@@ -101,7 +101,7 @@ The dictatorship that followed built mass tourism. In 1971 Balinese leaders argu
 
 **City and village** depend on each other. [About half the island](https://en.wikipedia.org/wiki/Denpasar) lives in and around Denpasar. Many came from villages, Java, and Lombok to do the work that visitors rely on, and many Balinese still go home for temple ceremonies.
 
-![Front of Badung Market in Denpasar](https://commons.wikimedia.org/wiki/Special:FilePath/Badung_Market_2019.jpg?width=1200)
+![Front of Badung Market in Denpasar](https://commons.wikimedia.org/wiki/Special:FilePath/Badung_Market_2019.jpg?width=1280)
 
 *Badung Market in Denpasar, where food from the highlands and the coast meets. [Photo by Deva Pramana](https://commons.wikimedia.org/wiki/File:Badung_Market_2019.jpg), CC BY-SA 4.0.*
 
