@@ -60,7 +60,7 @@ The volcanoes, the rain, and the old land bridge to Asia shaped what lives here.
 
 Most of the animals are Asian, like the forests. Macaques gather around the temples, while shy black leaf monkeys keep to the trees. Tigers hunted here too, until [the last one known was shot in 1937](https://en.wikipedia.org/wiki/Bali). The [Bali starling](https://en.wikipedia.org/wiki/Bali_myna), a white bird with a blue mask, lives wild nowhere else. The cage trade nearly ended it, and captive-bred birds are now being released. Manta rays and giant sunfish swim off Nusa Penida, the island to the southeast.
 
-The ash and rain that fed the forest also feed crops. Farmers turned the wet slopes into rice terraces, and in the east they grow [salak](https://sfcs.fao.org/giahs/giahs-around-the-world/indonesia-salak-agroforestry-system/en), a palm fruit with brown, scaly skin, in the shade of taller trees. How people reshaped the island is the story of the next two sections.
+The ash and rain that fed the forest also feed crops. Farmers turned the wet slopes into rice terraces, and in the east they grow [salak](https://sfcs.fao.org/giahs/giahs-around-the-world/indonesia-salak-agroforestry-system/en), a palm fruit with brown, scaly skin, in the shade of taller trees.
 
 **Where to witness**
 
