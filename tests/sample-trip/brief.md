@@ -8,7 +8,7 @@ Bali is a small volcanic island where rain falling on the mountains is shared, f
 
 ## Orienting yourself
 
-Indonesia is a chain of islands stretched between mainland Asia and Australia. Bali sits near the middle of its southern edge, about eight degrees south of the equator. The large island of Java lies [just over three kilometres to the west](https://en.wikipedia.org/wiki/Bali), close enough to see. Lombok lies about [35 kilometres to the east](https://en.wikipedia.org/wiki/Wallace_Line), across a much deeper channel. Bali itself is about 150 kilometres wide and 110 kilometres from north to south.
+Indonesia is a chain of islands stretched between mainland Asia and Australia. Bali sits near the middle of its southern edge, just below the equator, where the days stay warm and nearly the same length all year. To the west, the large island of Java is [so close that you can see it across the water](https://en.wikipedia.org/wiki/Bali), and ferries cross the strait day and night. To the east, a [wider and much deeper channel](https://en.wikipedia.org/wiki/Wallace_Line) separates Bali from Lombok. On a clear morning on the east coast you may see Lombok's great volcano, Rinjani, standing on the horizon. Bali itself is small enough to cross from the southern beaches to the north coast in about three hours by car, but the road climbs over the mountains on the way, and the air cools as you go up.
 
 ![Relief map of Bali with mountains across the north and lowlands in the south](https://commons.wikimedia.org/wiki/Special:FilePath/Bali_Labeled.png?width=1200)
 
@@ -29,7 +29,7 @@ Your three bases cross three of these regions: Ubud on the southern slopes, Lake
 
 Bali was built where one plate of the Earth's crust slides beneath another. As the sea floor was squeezed, old coral reefs were lifted out of the water. They became [the pale limestone of the Bukit](https://en.wikipedia.org/wiki/History_of_Bali), where the cliffs at Uluwatu are made of ancient seabed. Farther north, the same collision melted rock below the surface, and it rose to form a line of volcanoes. The oldest are in the west, where the mountains are worn into ridges. The youngest, Batur and Agung, are in the east and still active.
 
-Batur was once a much larger mountain. About [29,000 years ago](https://en.wikipedia.org/wiki/Mount_Batur) a huge eruption emptied the chamber beneath it and the summit fell in, leaving a basin about 13 kilometres across. A second collapse followed inside the first. Since then a new cone has grown in the middle and Lake Batur has filled one side. When you stand on the rim, you are standing on the edge of the missing mountain.
+Batur was once a much larger mountain. About [29,000 years ago](https://en.wikipedia.org/wiki/Mount_Batur) a huge eruption emptied the chamber beneath it and the summit fell in, leaving a basin so wide that a lake, a younger volcano, and several villages now fit inside it. A second collapse followed inside the first. Since then a new cone has grown in the middle and Lake Batur has filled one side. When you stand on the rim, you are standing on the edge of the missing mountain.
 
 ![Mount Batur rising inside its caldera with the lake to the right](https://commons.wikimedia.org/wiki/Special:FilePath/Mount_batur_and_lake.jpg?width=1200)
 
