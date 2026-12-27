@@ -10,6 +10,14 @@ Free to use. Whereabouts is a set of self-contained skills that run within your 
 
 Inspired by “Where You At?”, a 1981 bioregional quiz published in Coevolution Quarterly.
 
+## Try it
+
+- "Use Whereabouts to help me get to know Oaxaca before my trip in March."
+- "Use Whereabouts to plan a week in Bali."
+- "Use Whereabouts for ideas today. We're in Ubud, tired, and it's raining."
+
+If you mention a trip without naming Whereabouts, it asks once whether you want to use it.
+
 ## What it does with your data
 
 - **Writes a trip repository** (your profile, the brief, records, and a journal) to storage you choose: Notion, a folder or project, a page in the app you are using, or files you download. The profile can include private needs such as food or health requirements.
@@ -23,6 +31,14 @@ Inspired by “Where You At?”, a 1981 bioregional quiz published in Coevolutio
 | `place-briefing` | understand a place and find threads to follow |
 | `trip-planner` | choose bases, build an itinerary, and export it to Google Maps |
 | `field-companion` | decide what to do today, print field sheets, and keep a journal |
+
+## Help
+
+- **It didn't start.** Say "Use Whereabouts" and name the place.
+- **A place is missing from your map.** It has no coordinates saved. Ask for them to be added, then export the map again.
+- **Your map is out of date.** The Google Maps file is a copy. Export it again after changes, and replace the old layer.
+
+For anything else, [open an issue](https://github.com/Happy-Place-Labs/whereabouts/issues). Leave out private trip details, because issues are public.
 
 ## Development
 

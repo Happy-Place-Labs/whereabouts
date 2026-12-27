@@ -13,7 +13,9 @@
 ## Claude
 
 - [x] The repository is public.
-- [ ] Submit it at https://claude.ai/directory/manage.
+- [ ] The submitter has a paid plan (an Owner, on Team or Enterprise), and their connected GitHub account can push to the repository.
+- [ ] At https://claude.ai/directory/manage, choose Submit new, then Plugin bundle. Enter `Happy-Place-Labs/whereabouts` and select Validate.
+- [ ] Answer the data handling questions from "What it does with your data" in the README.
 - [ ] For later releases, raise `version` and push to the tracked branch.
 
 ## ChatGPT

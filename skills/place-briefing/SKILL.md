@@ -32,7 +32,7 @@ Update the brief without asking when you are adding sourced facts, and say in on
 
 ## 2. Welcome
 
-Reply before researching, in three to five sentences:
+Send this message first, before you use any other tool, even if they only said yes to the question above. That question is not the welcome. Write three to five sentences:
 
 - Respond to what they said: the place, the season, who is going, or what draws them.
 - Say you will start with a brief, and why: it gives them threads to plan around instead of a list of sights.
