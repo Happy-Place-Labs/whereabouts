@@ -60,6 +60,8 @@ Water is the spine. Volcanic rock and a crater lake store it, temples and farmer
 - [Batur caldera](https://en.unesco.org/global-geoparks/batur) (UNESCO Global Geoparks)
 - [Salak agroforestry photo gallery](https://sfcs.fao.org/giahs/resources/photo-gallery/photo-detail/flickr-album--salak-agroforestry-system-in-karangasem--bali/en) (FAO)
 
+Map coordinates in this trip are © OpenStreetMap contributors (ODbL).
+
 ## Sources
 
 1. UNESCO, Cultural Landscape of Bali Province. https://whc.unesco.org/en/list/1194/
