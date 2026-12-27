@@ -129,13 +129,15 @@ Save them all as proposed. When the traveler chooses some in step 8, mark those 
 
 ## 7. Gather media
 
-List works that make the place come alive before or during the trip. Link each to a thread or place, and say in one line why it belongs and when to take it up. Follow any tastes they have mentioned.
+List works that make the place come alive before or during the trip. This is what they will watch on the sofa or play in the car, not a reading list for a class. Link each to a thread or place, and say in one line why it belongs and when to take it up. Follow any tastes they have mentioned.
 
 - Mix the angles: factual works that explain the land and its history, and creative and mythic ones that carry its imagination. Make at least a third creative or mythic where such works exist.
-- Mix kinds and lengths, such as a novel, a film, an album, and a short article.
-- Favor makers from the place, including works in translation.
+- Make at least half easy and fun: a popular film or series, a food show, a comedy, a family film, or music they will want to play. Put these first.
+- Mix kinds and lengths. Always include music and something to watch, and no more than two articles. Leave out academic papers.
+- Make about half by people from the place, including works in translation. For the rest, look wider: well-known works filmed or set there, and favorites from the surrounding region or country. Say what the connection is, and do not pass off a neighbor's work as local.
+- Choose works they can enjoy in the language they are writing in, or another they have said they know: written in it, translated, dubbed, or subtitled. Music needs no translation. Say in the same line when something has subtitles. If you cannot confirm a translation or subtitles, choose something else.
 - Present myth as the living or historical story it is. Do not blend it into scientific claims, or treat a modern adaptation as the original.
-- Confirm that each work exists and check its creator. Link to a library, publisher, or official page.
+- Confirm that each work exists and check its creator. Link to where they can watch, hear, borrow, or buy it, not to a page that only mentions it.
 
 ## 8. Share it
 
