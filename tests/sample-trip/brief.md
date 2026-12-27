@@ -125,7 +125,7 @@ In September 2025 rivers rose through Denpasar and nearby towns, and [18 people 
 
 Plastic washes onto the beaches, especially in the rainy months. Some comes from Java, but [the island's own rivers are a major source](https://hakaimagazine.com/article-short/solving-balis-rivers-of-trash/). Sungai Watch, a group founded by three siblings who grew up in Bali, places barriers across rivers and sorts what they catch.
 
-### Coast, sea level, and climate change
+### Coastline
 
 Bali's sandy shores [wore back by more than a metre a year](https://news.mongabay.com/2024/06/balis-rapid-coastal-erosion-threatens-islands-ecosystems-communities-study/) between 2016 and 2021, mostly in the south. Building near the shore is part of the cause, and rising seas will add to it. At Candidasa, a beach town in the east, the reef was [dug up to make cement for hotels](https://en.wikipedia.org/wiki/Candi_Dasa), and the waves then took the beach. The stone barriers built to bring it back have had mixed results. Climate change also threatens longer dry spells, and it warms the water around the reefs.
 
