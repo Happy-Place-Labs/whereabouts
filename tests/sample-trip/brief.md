@@ -29,7 +29,7 @@ It helps to think of the island as six regions:
 
 ## Biophysical history
 
-Bali began under the sea. For millions of years the floor of the Indian Ocean has crept north and [slipped beneath the edge of Asia](https://en.wikipedia.org/wiki/Sunda_Arc). Far below, rock melted and pushed its way up. Where it broke through, it built volcanoes, and the tallest of them rose out of the water as islands. Bali is one in a long chain of them, from Sumatra to Flores, in a country of [more than 17,000 islands](https://en.wikipedia.org/wiki/List_of_islands_of_Indonesia). The same push lifted coral reefs into the air. Stand on the pale cliffs of the Bukit, the dry peninsula at Bali's southern tip, and [you are standing on old seabed](https://en.wikipedia.org/wiki/History_of_Bali). The ocean floor is still moving, and the island is still being made.
+Bali began under the sea. For millions of years the floor of the Indian Ocean has crept north and [slipped beneath the edge of Asia](https://en.wikipedia.org/wiki/Sunda_Arc). Far below, rock melted and pushed its way up. Where it broke through, it built volcanoes, and the tallest of them rose out of the water as islands. Bali is one in a long chain of them, from Sumatra to Flores, in a country of [more than 17,000 islands](https://en.wikipedia.org/wiki/List_of_islands_of_Indonesia). The same push lifted coral reefs into the air. Stand on the pale cliffs of the Bukit peninsula, and [you are standing on old seabed](https://en.wikipedia.org/wiki/History_of_Bali). The ocean floor is still moving, and the island is still being made.
 
 ![A slice through the earth from south to north, showing the sea floor sliding under Bali and melted rock rising to feed a volcano](volcanoes.svg)
 

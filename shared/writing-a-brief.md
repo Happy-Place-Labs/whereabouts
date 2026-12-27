@@ -7,7 +7,7 @@ A brief is an orientation that sparks curiosity, not an encyclopedia. Tell each 
 ## Rules
 
 1. **Write full sentences and tell what happened.** Say what came first, what it caused, and what remains. Do not write notes with labels, such as "Water:" or "See it:", or lists of facts run together with semicolons.
-2. **Set the map before using names.** Introduce the main regions in the orientation section. After that, place every village, river, or mountain within one of them the first time it appears: "Sibetan, a village on the slopes below Mount Agung in the east". When a name returns in a later section, add a few words to remind them where it is. Put every region and landform you name often on the region map.
+2. **Set the map before using names.** Introduce the main regions in the orientation section. After that, place every village, river, or mountain within one of them the first time it appears: "Sibetan, a village on the slopes below Mount Agung in the east". When a name returns in a later section, add a word or two to remind them what it is, such as "the Bukit peninsula". Put every region and landform you name often on the region map.
 3. **Explain unfamiliar words where they first appear.** Give the local word, then what it means in the same sentence.
 4. **Be specific.** Use names, dates, and species. Replace "many plants" with the plants.
 5. **Give scale through the senses.** Say what someone could see, hear, or feel, or how long it takes to cross: "so close that you can see it across the water", not "three kilometres away". Keep a measurement only when the number itself matters, such as how fast a shore is wearing back, and avoid several in a row.
