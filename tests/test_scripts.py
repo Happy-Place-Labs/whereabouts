@@ -10,6 +10,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "plugin" / "skills" / "trip-planner" / "scripts"))
+import build_gallery  # noqa: E402
 import build_itinerary  # noqa: E402
 import check_trip  # noqa: E402
 import export_kml  # noqa: E402
@@ -165,6 +166,23 @@ class ItineraryTest(TripCase):
         self.assertIn("A &amp; B, CC BY", page)
         self.assertNotIn("javascript:", page)
 
+    def test_gallery(self):
+        (self.trip / "photos").mkdir()
+        (self.trip / "photos" / "a.jpg").write_bytes(b"photo")
+        self.change("stops", "ubud", status="idea", region="Hills & rice", image="photos/a.jpg",
+                    image_credit="A, CC BY")
+        self.change("stops", "candidasa", status="skipped")
+        page = build_gallery.build(self.trip).read_text(encoding="utf-8")
+        self.assertIn('src="data:image/jpeg;base64,cGhvdG8="', page)
+        self.assertIn("<h2>Hills &amp; rice</h2>", page)
+        self.assertIn("Photo: A, CC BY", page)
+        self.assertNotIn("<h3>Candidasa", page)
+
+    def test_gallery_reads_photos_only_from_the_trip(self):
+        (self.trip.parent / "secret.jpg").write_bytes(b"secret")
+        for value in ("../secret.jpg", "javascript:alert(1)", "trip.md"):
+            self.assertEqual(build_gallery.photo_source(self.trip, value), "")
+
     def test_stops_that_did_not_fit_are_left_out(self):
         self.change("stops", "ubud", status="planned")
         self.change("stops", "candidasa", status="shortlisted", arrive="", depart="")
@@ -173,7 +191,7 @@ class ItineraryTest(TripCase):
     def test_older_trips_without_photo_columns(self):
         path = self.trip / "stops.csv"
         with path.open(newline="", encoding="utf-8") as handle:
-            rows = [row[:-2] for row in csv.reader(handle)]
+            rows = [row[:-3] for row in csv.reader(handle)]
         with path.open("w", newline="", encoding="utf-8") as handle:
             csv.writer(handle).writerows(rows)
         self.assertEqual(check_trip.check(self.trip)[0], [])

@@ -20,7 +20,7 @@ Find the trip repository, or set one up. See references/trip-repository.md. Read
 - There is no brief, and they want an itinerary or places to stay: run place-briefing now, before you ask about hotels or anything else. A place name is enough to begin. Include its welcome and first questions, and share the finished brief with its second round. When they answer, return to their request here.
 - There is no brief, and they have a specific question, such as which of two routes is quicker: answer it, without creating a trip. Then offer a brief in one sentence.
 - There is a brief but no stops: continue to step 2.
-- There are stops already: go to the step that fits the request. For any change, use step 8.
+- There are stops already: go to the step that fits the request. For any change, use step 8. If they want to choose stops again partway through, go to step 3: keep what is saved, and pitch the stops they already have along with new ones.
 
 Check which tools are connected and use them. If any are missing and have not been offered, offer them once, after they answer the questions in step 2 and before you pitch stops, so that the rest of the plan can use them. Explain what each would do for this trip before you show a card to connect them. See references/tools-and-fallbacks.md.
 
@@ -59,14 +59,22 @@ Pitch each one in about 60 words, with a photo:
 
 Choose photos that show what it is like to be there, not only its most famous sight. See references/images.md for keeping a copy and giving credit. If you can run helpers in parallel, have them find the photos while you research the stops.
 
-Save each pitch as a stop with the status idea, with the pitch as its purpose and its photo and coordinates. In Notion, show them as a gallery and link to it. Show the photos in the conversation too, if this app can, each with its pitch. If it cannot, say that the photos are in the gallery, and link to it before the questions.
+Save each pitch as a stop with the status idea: the pitch as its purpose, with its region, coordinates, photo, and photo credit. A card with a photo and no pitch is not finished. Then show the stops in one place, using the first of these that works:
+
+1. **Notion:** a gallery of photo cards. Follow "Make the gallery" in references/trip-repository.md.
+2. **A page in this app, or a file:** save the records and photos in the trip folder, run scripts/build_gallery.py, and publish or share the page it makes. If you cannot run scripts, make a page with the same cards.
+3. **The conversation:** one stop at a time, with its name, its photo or a link to photos, and its pitch.
+
+Send photos only with the name and pitch of the stop they show. Do not send a group of photos on its own, and do not show the results of an image search in place of a pitch.
+
+In the message, link to the gallery or page, and name each stop with a few words on what it is, so that they can still choose if the photos do not load. The gallery is for looking, and the conversation is for deciding: do not add checkboxes, votes, or other fields for choosing. If they mark choices there anyway, read them, and confirm them here.
 
 Then ask two questions, each allowing several answers, with the same stops in both:
 
 - Where would you love to stay?
 - Which would you like to see without staying?
 
-Anything they leave out is a no for now. The pitches are in the message or the gallery, so an option needs only the stop's name and a few words.
+Anything they leave out is a no for now. The pitches are in the gallery, page, or message, so an option needs only the stop's name and a few words. If there are more stops than one question can hold, split them by region.
 
 - **Stay:** set the stop to shortlisted.
 - **See:** save it as a place with the status shortlisted, and set the stop to skipped, so that it can become a day trip or a break on a drive.

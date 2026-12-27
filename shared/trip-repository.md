@@ -24,7 +24,7 @@ Each trip has one home. Everything else is a copy.
 ## Fields
 
 places: id, name, category, lat, lng, address, status, stop_ids, thread_ids, date, start_time, day_order, duration_min, effort, to_confirm, link, source, checked_on, notes, image, image_credit
-stops: id, order, name, arrive, depart, lat, lng, lodging_id, firmness, purpose, status, notes, image, image_credit
+stops: id, order, name, arrive, depart, lat, lng, lodging_id, firmness, purpose, status, notes, region, image, image_credit
 threads: id, title, about, question, lenses, origin, status, encounter, relation, sources
 media: id, title, creator, year, kind, angle, thread_ids, place_ids, stop_ids, why, when, status, link, checked_on
 
@@ -56,20 +56,30 @@ A place is anything that can be a pin. A stop is where they sleep. A stop with t
   - Threads: Title, About, Question, Where to find it, Being a good guest, Status, Places, Media
   - Media: Title, Kind, Why, When, Link, Creator, Threads, Status
   - Places: Name, Category, Stops, Status, Notes, Date, Start time, Link, Threads, To confirm
-  - Stops: Name, Purpose, Arrive, Depart, Lodging, Status, Photo credit
+  - Stops: Name, Region, Purpose, Arrive, Depart, Lodging, Status, Photo credit
   - Journal: Title, Date, Stops, Places, Threads
 - In Threads, name the encounter field "Where to find it" and the relation field "Being a good guest".
-- In Stops and Places, keep each image in a files property named "Photo", as an uploaded copy, and its credit in "Photo credit".
-- Give Stops a gallery view named "Choose stops": Photo as the cover, large cards, then Name, Purpose, and Status, with the text wrapped. Leave out stops with the status skipped. If the Photo property cannot take an upload, put the image at the top of the stop's page and use the page content as the cover.
+- In Stops and Places, keep each image in a files property named "Photo", and its credit in a text property named "Photo credit". Create both, and a select property named "Region" in Stops, when you create the tables.
+- Use only the fields listed above. If an older trip lacks one, such as Photo or Region, add it with the name given here, and do not add others.
 - Add views of Places: an overview map, a map filtered to each stop, a list by stop, a list by status, and a list of items to confirm. Add a list by stop to Media too.
 - On the Itinerary page, give each stop a section with short text and its filtered map and list. Link place names to their records.
 - After creating a filtered view, open or query it to check that it shows only that stop's places.
 - If a tool cannot set something, such as pin colors, tell the traveler how to do it by hand.
 - Before running a script, write a temporary copy of the records in the file format. Discard it afterward.
 
+### Make the gallery
+
+1. Upload each photo to Notion from its direct address, or from a file. Uploads expire within about an hour, so attach each one soon after.
+2. Attach it to the stop's Photo property as a file upload, using the upload's id. A web address or a link to a page will not show as a cover.
+3. Create one gallery view of Stops named "Choose stops". Show Name and Purpose, use Photo as the cover, make the cards large, wrap the text, group by Region, and leave out skipped stops. In Notion's view settings:
+
+   SHOW "Name", "Purpose"; COVER "Photo" ASPECT cover; CARD SIZE large; WRAP PROPERTIES true; GROUP BY "Region" HIDE EMPTY; FILTER "Status" != "skipped"
+
+4. Query the view, and check that every stop has a photo, a pitch, and a region before you share the link. If a photo is missing after two tries, share the gallery without it and link to photos in the stop's notes.
+
 ## In files
 
-Give each trip its own folder, named for the place, and copy assets/trip-template/ into it. Keep every file name as it is, because the scripts look for them. Records are CSV files with the field names above as headers. Separate several values in a cell with semicolons. Write dates as YYYY-MM-DD. The traveler reads itinerary.html, not the CSV files.
+Give each trip its own folder, named for the place, and copy assets/trip-template/ into it. Keep every file name as it is, because the scripts look for them. Records are CSV files with the field names above as headers. Separate several values in a cell with semicolons. Write dates as YYYY-MM-DD. Save photos in a folder named photos, and put their paths in the image field. The traveler reads itinerary.html, and stops.html while choosing stops, not the CSV files.
 
 ## Keep it in sync
 
