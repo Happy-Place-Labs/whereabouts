@@ -42,4 +42,5 @@
 <text x="28" y="470" font-size="24" font-weight="500" text-anchor="start" fill="#4b6472" font-style="italic">← Java</text>
 <text x="1530" y="300" font-size="24" font-weight="500" text-anchor="end" fill="#4b6472" font-style="italic">Lombok →</text>
 <text x="28" y="985" font-size="18" font-weight="400" text-anchor="start" fill="#4b6472">Region edges are approximate. Coastline © OpenStreetMap contributors.</text>
+<text x="889" y="928" font-size="21" font-weight="500" text-anchor="middle" fill="#22303a">The Bukit</text>
 </svg>
