@@ -3,7 +3,7 @@
 Ask these questions of any place. They come from "Where You At: Travel Edition". Answer them in the voice described in writing-a-brief.md.
 
 ## Orientation first
-Before the lenses, help the reader find their way. Where does this place sit among its neighbors, seas, and mountains? What are its main regions, and how do they differ?
+Before the lenses, help the reader get oriented. This section is about where things are, not how to travel between them. Where does this place sit among its neighbors, seas, and mountains? What are its main regions, and how do they differ?
 Look for: four to seven broad bioregions, drawn from landform, water, and vegetation rather than from administrative lines. Give each a plain name, its rough position, its character, and one or two towns they will hear about. Say where the cities are.
 Use these regions to situate every place named later.
 

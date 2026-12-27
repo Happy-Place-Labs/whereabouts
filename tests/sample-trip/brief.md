@@ -6,7 +6,7 @@ Prepared for a trip on 3–10 May 2027. Researched 27 December 2026.
 
 Bali is a small volcanic island where rain falling on the mountains is shared, field by field, all the way down to the sea. For about a thousand years farmers have organized that sharing through temples, so a rice terrace here is a farm, a waterworks, and a place of worship at once. The island now receives about [seven million foreign visitors a year](https://en.wikipedia.org/wiki/Bali), who depend on the same water, land, and roads.
 
-## Finding your way around
+## Orienting yourself
 
 Indonesia is a chain of islands stretched between mainland Asia and Australia. Bali sits near the middle of its southern edge, about eight degrees south of the equator. The large island of Java lies [just over three kilometres to the west](https://en.wikipedia.org/wiki/Bali), close enough to see. Lombok lies about [35 kilometres to the east](https://en.wikipedia.org/wiki/Wallace_Line), across a much deeper channel. Bali itself is about 150 kilometres wide and 110 kilometres from north to south.
 

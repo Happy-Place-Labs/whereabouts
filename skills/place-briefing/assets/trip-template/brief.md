@@ -2,7 +2,7 @@
 
 ## What makes this place itself
 
-## Finding your way around
+## Orienting yourself
 
 ## Biophysical history
 
