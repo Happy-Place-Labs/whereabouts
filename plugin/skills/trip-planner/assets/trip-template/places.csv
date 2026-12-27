@@ -1,1 +1,1 @@
-id,name,category,lat,lng,address,status,stop_ids,thread_ids,date,start_time,day_order,duration_min,effort,to_confirm,link,source,checked_on,notes
+id,name,category,lat,lng,address,status,stop_ids,thread_ids,date,start_time,day_order,duration_min,effort,to_confirm,link,source,checked_on,notes,image,image_credit

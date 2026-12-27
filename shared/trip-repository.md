@@ -23,8 +23,8 @@ Each trip has one home. Everything else is a copy.
 
 ## Fields
 
-places: id, name, category, lat, lng, address, status, stop_ids, thread_ids, date, start_time, day_order, duration_min, effort, to_confirm, link, source, checked_on, notes
-stops: id, order, name, arrive, depart, lat, lng, lodging_id, firmness, purpose, status, notes
+places: id, name, category, lat, lng, address, status, stop_ids, thread_ids, date, start_time, day_order, duration_min, effort, to_confirm, link, source, checked_on, notes, image, image_credit
+stops: id, order, name, arrive, depart, lat, lng, lodging_id, firmness, purpose, status, notes, image, image_credit
 threads: id, title, about, question, lenses, origin, status, encounter, relation, sources
 media: id, title, creator, year, kind, angle, thread_ids, place_ids, stop_ids, why, when, status, link, checked_on
 
@@ -42,7 +42,7 @@ media angle: factual, creative, mythic
 media when: before, during, after
 media status: suggested, saved, started, finished, skipped
 
-A place is anything that can be a pin. A stop is where they sleep. A stop with the status idea and no dates is somewhere they might go next. A thread is a theme that links places. One place can belong to several stops and threads. Set booked only on the traveler's word or a confirmation.
+A place is anything that can be a pin. A stop is where they sleep. A stop with the status idea and no dates is somewhere they might stay. An image is a web address or a file in the trip folder, and image_credit names its maker and license. A thread is a theme that links places. One place can belong to several stops and threads. Set booked only on the traveler's word or a confirmation.
 
 ## In Notion
 
@@ -56,9 +56,11 @@ A place is anything that can be a pin. A stop is where they sleep. A stop with t
   - Threads: Title, About, Question, Where to find it, Being a good guest, Status, Places, Media
   - Media: Title, Kind, Why, When, Link, Creator, Threads, Status
   - Places: Name, Category, Stops, Status, Notes, Date, Start time, Link, Threads, To confirm
-  - Stops: Name, Arrive, Depart, Purpose, Lodging, Status
+  - Stops: Name, Purpose, Arrive, Depart, Lodging, Status, Photo credit
   - Journal: Title, Date, Stops, Places, Threads
 - In Threads, name the encounter field "Where to find it" and the relation field "Being a good guest".
+- In Stops and Places, keep each image in a files property named "Photo", as an uploaded copy, and its credit in "Photo credit".
+- Give Stops a gallery view named "Choose stops": Photo as the cover, large cards, then Name, Purpose, and Status, with the text wrapped. Leave out stops with the status skipped. If the Photo property cannot take an upload, put the image at the top of the stop's page and use the page content as the cover.
 - Add views of Places: an overview map, a map filtered to each stop, a list by stop, a list by status, and a list of items to confirm. Add a list by stop to Media too.
 - On the Itinerary page, give each stop a section with short text and its filtered map and list. Link place names to their records.
 - After creating a filtered view, open or query it to check that it shows only that stop's places.

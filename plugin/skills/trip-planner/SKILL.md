@@ -20,9 +20,9 @@ Find the trip repository, or set one up. See references/trip-repository.md. Read
 - There is no brief, and they want an itinerary or places to stay: run place-briefing now, before you ask about hotels or anything else. A place name is enough to begin. Include its welcome and first questions, and share the finished brief with its second round. When they answer, return to their request here.
 - There is no brief, and they have a specific question, such as which of two routes is quicker: answer it, without creating a trip. Then offer a brief in one sentence.
 - There is a brief but no stops: continue to step 2.
-- There are stops already: go to the step that fits the request. For any change, use step 6.
+- There are stops already: go to the step that fits the request. For any change, use step 8.
 
-Check which tools are connected and use them. If any are missing and have not been offered, offer them once, after they answer the questions in step 2 and before you propose routes, so that the routes can use them. Explain what each would do for this trip before you show a card to connect them. See references/tools-and-fallbacks.md.
+Check which tools are connected and use them. If any are missing and have not been offered, offer them once, after they answer the questions in step 2 and before you pitch stops, so that the rest of the plan can use them. Explain what each would do for this trip before you show a card to connect them. See references/tools-and-fallbacks.md.
 
 - Notion: holds the trip as linked databases with map views. Fallback: files in a connected folder or project, then a page in this app, then downloads.
 - Mapbox: shows places on an interactive map, and gives routes, travel times, and stop order. Fallback: Google Maps directions links, with no times stated.
@@ -37,40 +37,71 @@ Begin with the third round of questions:
 
 - How planned should it be? Offer all four: spontaneous, with a place to start, then ideas for where to go next; open, with every place to stay chosen and a list to choose from each day; anchored, with one or two fixed things on some days; or scheduled, with set times.
 - How energetic? Relaxed, balanced, or full days. If people in the group differ, let them say so.
-- How many home bases, with day trips from each? Offer numbers that suit the regions they chose, and the length of the trip if you know it, and say what each would mean. Include "Decide as I go".
+- How often are you happy to move? Stay put, with day trips; move once or twice; move every few nights; or decide as I go. The number of bases follows from this and the stops they choose.
 
-In the same message, ask in words how many nights they have, if you do not know, and whether there is anything about food, health, access, or budget to plan around. Then propose routes. Ask about the rest below only when the answer would change what you do next:
+In the same message, ask in words how many nights they have, if you do not know, and whether there is anything about food, health, access, or budget to plan around. Then pitch stops. Ask about the rest below only when the answer would change what you do next:
 
 - Dates, and arrival and departure points. Look up the weather, crowds, closures, and ceremonies for those dates in each region, because the brief describes the whole year
 - Who is going, and where their energy or interests differ
 - Whether threads should shape the route, or enrich a route chosen for other reasons
 
-## 3. Choose bases
+## 3. Pitch stops
 
-Propose two or three routes that differ in a way they would notice. Prefer fewer moves unless told otherwise. They do not know these places yet, so show the routes and do not put them in a table:
+People choose places, not routes, so help them fall for some stops before you connect them. Pitch five to eight, more than they have time for, drawn from the regions and threads they chose and checked against their dates. Include one they would not expect. If the whole trip fits in one place, pitch neighborhoods to stay in and day trips instead. If they have already named a stop, include it, and do not make them choose it again.
+
+Pitch each one in about 60 words, with a photo:
+
+- Its name, where it is on the region map, and what it is in a few plain words
+- What it is like to be there: what they would wake up to, eat, hear, and do
+- Which of their threads they could follow there
+- How many nights it deserves, or whether it works better as a visit
+- Who might not like it, or what makes it hard
+
+Choose photos that show what it is like to be there, not only its most famous sight. See references/images.md for keeping a copy and giving credit. If you can run helpers in parallel, have them find the photos while you research the stops.
+
+Save each pitch as a stop with the status idea, with the pitch as its purpose and its photo and coordinates. In Notion, show them as a gallery and link to it. Show the photos in the conversation too, if this app can, each with its pitch. If it cannot, say that the photos are in the gallery, and link to it before the questions.
+
+Then ask two questions, each allowing several answers, with the same stops in both:
+
+- Where would you love to stay?
+- Which would you like to see without staying?
+
+Anything they leave out is a no for now. The pitches are in the message or the gallery, so an option needs only the stop's name and a few words.
+
+- **Stay:** set the stop to shortlisted.
+- **See:** save it as a place with the status shortlisted, and set the stop to skipped, so that it can become a day trip or a break on a drive.
+- **No:** set the stop to skipped. Do not pitch it again unless their plans change.
+
+If they choose fewer than the trip needs, build with those and suggest one more only if the route needs it. If they want to see more, pitch a few others.
+
+## 4. Shape routes
+
+Build routes only from the stops they chose. A route tests what fits: the nights, the driving, and the order. Propose two or three that differ in a way they would notice, such as fewer moves or more coast. If only one makes sense, show that one and say why.
 
 1. Say in one sentence which route you would pick, and why.
-2. Show a map of each route in the conversation, with its stops numbered in order and the nights at each. See "Show a route" in references/maps.md.
-3. Under each map, give the route a plain name and one line for each stop: its name, nights, and what it is in a few words, such as "San José del Pacífico, 2 nights: a village in the cloud forest, halfway to the coast". Then give the hardest travel day, with a time you have looked up, and the main trade-off in one sentence.
-4. Add only what would change the choice, such as a holiday that fills the coast. Put other travel times, food, and advice in the trip's records, and mention them when they matter.
-5. Ask which route they want, as a question. In each option, give the route's name, its stops in order, and its main trade-off. Include "Mix or change these".
+2. Show a map of each route in the conversation, with its stops numbered in order and the nights at each. See "Show a route" in references/maps.md. Do not put routes in a table.
+3. Under each map, give the route a plain name, its stops with their nights, and the places they wanted to see, each as a day trip from a stop or a break on a drive. Then give the hardest travel day, with a time you have looked up, and the main trade-off in one sentence.
+4. Say what did not fit, and why. Offer it as a visit if that would work: "Apoala adds a long drive for one night, so I've made it a day trip." Never drop something they chose without saying so.
+5. Add only what would change the choice, such as a holiday that fills the coast. Put other travel times, food, and advice in the trip's records, and mention them when they matter.
+6. Ask which route they want, as a question. In each option, give the route's name, its stops in order, and its main trade-off. Include "Mix or change these".
 
-Save the chosen route as stops. If you draft days before they choose, say which route you used, and keep its stops shortlisted until they agree.
+Save the chosen route: set its stops to planned, with their order, dates, and nights, and link each place to the stop it is visited from. Keep the stops they liked but could not fit as shortlisted.
 
-If they want the trip spontaneous, or to decide as they go, do not propose full routes. Choose one good first base with them and save it as a stop with its dates. Then save two to four places they could go next as stops with the status idea and no dates. In each one's purpose, say what it is like, who it suits, and how long it takes to get there from the first base and the others, with times you have looked up. Say plainly if beds, buses, or permits sell out on their dates, name what is worth booking ahead, and leave the choice to them. Remind them of any fixed return, and which places are close enough to it for a last night.
+If they want the trip spontaneous, do not propose full routes. From the stops they chose, suggest the best one to start with, and save it as planned with its dates. Keep the others as ideas without dates. For each, say how long it takes to get there from the first base and from the others, with times you have looked up. Say plainly if beds, buses, or permits sell out on their dates, name what is worth booking ahead, and leave the choice to them. Remind them of any fixed return, and which places are close enough to it for a last night.
 
-In each stop's purpose, write a short introduction of three or four sentences: where it sits in the region, what makes it different from the other stops, and which threads they can follow there. Draw on the brief, and look up what it does not cover. Do not rewrite the brief to match the route.
+## 5. Choose places to stay
 
-Then shortlist up to five places to stay per stop, or for the first base only if the trip is spontaneous, judged against the profile.
+Shortlist up to five places to stay per stop, or for the first base only if the trip is spontaneous, judged against the profile.
 
+- Show a photo of each where the source allows it, or link to its photos.
 - Show where each rating or review came from.
 - Do not let a booking site's ranking stand in for a recommendation.
 - Mark each need as unconfirmed until the property confirms it.
 - Ask which place they prefer for each stop, as a question, with the price range, setting, and main drawback in each option.
 
-## 4. Fill each stop
+## 6. Fill each stop
 
-Gather more options than there is time for. Link an option to a thread when the link is real; rest, food, and fun need no thread. For each, save coordinates, effort, rough duration, link, source, and date checked. Look the coordinates up, for lodging too, because a place without them cannot appear on a map. If you cannot find them, say which places are missing.
+Gather more options than there is time for, starting with the places they chose to see, and including a few worth a stop along each drive. Link an option to a thread when the link is real; rest, food, and fun need no thread. For each, save coordinates, effort, rough duration, link, source, and date checked, and a photo for the ones you most recommend. Look the coordinates up, for lodging too, because a place without them cannot appear on a map. If you cannot find them, say which places are missing.
 
 Shape the stop by its firmness:
 
@@ -88,7 +119,7 @@ In every case:
 
 When the records are in files, run scripts/check_trip.py, fix what it reports, and run scripts/build_itinerary.py. Link the traveler to the itinerary it makes.
 
-## 5. Check on a map
+## 7. Check on a map
 
 Show each stop's places on a real map, and test each planned day or cluster. See references/maps.md.
 
@@ -97,7 +128,7 @@ Show each stop's places on a real map, and test each planned day or cluster. See
 - Compare times on mountain, island, or rural roads with a second source.
 - Never state a travel time you did not look up.
 
-## 6. Revise
+## 8. Revise
 
 The trip will change many times. On each change:
 
@@ -109,7 +140,7 @@ The trip will change many times. On each change:
 
 If they edited the itinerary themselves, follow "Keep it in sync" in references/trip-repository.md before making other changes.
 
-## 7. Export
+## 9. Export
 
 Offer a Google Maps export, as a question, when the bases settle, and again before departure.
 

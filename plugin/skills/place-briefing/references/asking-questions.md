@@ -9,7 +9,7 @@ Reading long messages and typing answers is work. Make each question easy to ans
 - Ask at most three questions at a time, and leave out anything they have already told you.
 - Give two to four short options, or as many as the tool allows. Let them choose several unless only one can be true. Leave room to type something else, and include "Not sure yet" where it is a fair answer.
 - Explain each option inside the option, so they can choose without reading anything else: a short name, then what it is in one plain sentence of up to about 20 words. Use the tool's description field if it has one. If not, write "Name: what it is" as the option. Skip this only for options that explain themselves, such as "March".
-- Do not list the same options in the message as well. Use the message for what they need before they choose.
+- Do not list the same options in the message as well, except when each needs a picture or a pitch, as stops and routes do. Then keep the options short. Use the message for what they need before they choose.
 - If a list is longer than the tool allows, such as seven threads, split it across two questions, which count as one. Do not drop any.
 - Ask in words, not options, when the answer is personal or open, such as health needs or a place they have dreamed of.
 
@@ -27,7 +27,9 @@ Each round comes when the answers become useful. Do not run two rounds together.
 
 1. **With the welcome:** when they are going, who is going, and what draws them there.
 2. **With the finished brief:** which threads interest them, which regions draw them, and what to do next.
-3. **When planning starts:** how structured, how energetic, and how many home bases.
+3. **When planning starts:** how structured, how energetic, and how often they are happy to move.
+4. **After you pitch stops:** where they would love to stay, and what they would like to see without staying.
+5. **After you show routes:** which one.
 
 ## What to do with the answers
 

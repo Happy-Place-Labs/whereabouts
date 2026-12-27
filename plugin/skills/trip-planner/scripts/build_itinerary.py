@@ -20,6 +20,7 @@ CSS = """
 body{font:16px/1.5 system-ui,sans-serif;max-width:44rem;margin:0 auto;padding:1rem;color:#1d1d1d}
 h1{line-height:1.2}h2{border-top:2px solid #ddd;padding-top:1rem;margin-top:2rem}
 table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:.3rem;border-bottom:1px solid #ddd}
+img{max-width:100%;border-radius:.4rem}
 .meta{color:#555;font-size:.9rem}a{color:#0b57a4}
 @media print{body{max-width:none;padding:0}h2{break-after:avoid}li{break-inside:avoid}}
 """
@@ -43,6 +44,15 @@ def link(url, label):
     if not re.match(r"https?://", url or ""):
         return text(label)
     return f'<a href="{escape(url)}">{text(label)}</a>'
+
+
+def picture(row):
+    """A web address, or a file inside the trip folder."""
+    source = row["image"]
+    if not re.match(r"https?://", source) and not re.fullmatch(r"[\w][\w./ -]*", source):
+        return ""
+    credit = f'<div class="meta">{text(row["image_credit"])}</div>' if row["image_credit"] else ""
+    return f'<img src="{escape(source)}" alt="{escape(row["name"])}">{credit}'
 
 
 def coords(row):
@@ -73,11 +83,14 @@ def place_item(place, private):
     details = [place["effort"], f"{place['duration_min']} min" if place["duration_min"] else "",
                place["status"] if place["status"] in ("booked", "done") else "",
                f"checked {place['checked_on']}" if place["checked_on"] else ""]
+    photo = picture(place)
     lead = f"<strong>{text(place['start_time'])}</strong> " if place["start_time"] else ""
     lines = [lead + link(place["link"], place["name"])]
     meta = " · ".join(filter(None, [text(" · ".join(filter(None, details))), map_links(place)]))
     if meta:
         lines.append(f'<div class="meta">{meta}</div>')
+    if photo:
+        lines.append(photo)
     if private and place["to_confirm"]:
         lines.append(f"<div>To confirm: {text(place['to_confirm'])}</div>")
     if private and place["notes"]:
@@ -102,6 +115,7 @@ def stop_section(stop, tables, private):
     out = [f'<h2 id="{escape(stop["id"])}">{text(stop["name"])}</h2>',
            f'<p class="meta">{text(stop_dates(stop))}'
            f' · {text(stop["firmness"] or "open")}</p>']
+    out.append(picture(stop))
     if stop["purpose"]:
         out.append(f"<p>{text(stop['purpose'])}</p>")
     lodging = places.get(stop["lodging_id"])
@@ -152,7 +166,11 @@ def build(folder, private=False, today=None):
     profile = profile_path.read_text(encoding="utf-8") if profile_path.is_file() else ""
     title = re.search(r"^# (.+)$", profile, re.M)
     title = title.group(1) if title else folder.resolve().name
-    stops = sorted((s for s in tables["stops"] if s["status"] != "skipped"),
+    chosen = [s for s in tables["stops"] if s["status"] != "skipped"]
+    if any(s["status"] in ("planned", "booked", "done") for s in chosen):
+        # stops they liked that did not fit the route
+        chosen = [s for s in chosen if s["status"] != "shortlisted" or s["arrive"]]
+    stops = sorted(chosen,
                    key=lambda s: (not s["arrive"], s["arrive"], int(s["order"]) if s["order"].isdigit() else 999))
     places = {p["id"]: p for p in tables["places"]}
 

@@ -36,14 +36,12 @@ A brief is an orientation that sparks curiosity, not an encyclopedia. Write it f
 
 ## Maps, images, and video
 
-Place each one beside the point it explains. Look at it before you use it, and check that its link opens.
+Place each one beside the point it explains. Read references/images.md first. It says which images will load, how to keep a copy, and how to credit them.
 
 - **Terrain map.** Open the orientation section with a map that shows the whole place and its landforms, and tell the reader what to notice.
 - **Region map.** Draw this one yourself, and place it just before the list of regions. Take the coastline or boundary from real map data, such as OpenStreetMap, and credit it. Never draw an outline from memory. If you cannot get real data, use a found map. Give each region its own color, and label the regions, landforms, towns, peaks, and lakes you name most, using the same names as the text. Draw the region edges from the terrain, and say in the caption that they are approximate. Fix any labels that overlap.
 - **Images.** Add three to six where seeing helps: a landform, a building, a plant, or an object. A short video can show a process or a craft.
-- **Keep a copy.** Websites often refuse to show their images on other pages, even when the link opens for you. Save a copy of each image in the trip's home, such as an upload to Notion, and place that copy. If you cannot, embed the image's direct address.
-- **Wikimedia Commons.** Use a thumbnail 960 or 1280 pixels wide, from the address the file page gives. Wikimedia blocks other sizes and full-size originals. If the original is smaller than 960 pixels, choose another image.
-- **Captions and credit.** Say what they are looking at and why it matters, then credit the maker and license with a link. Embed a file only if its license allows it. Otherwise link to it in the sentence.
+- **Captions and credit.** Say what they are looking at and why it matters, then give the credit.
 
 ## Where to witness
 

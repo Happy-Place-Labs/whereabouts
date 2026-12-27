@@ -9,12 +9,16 @@ import sys
 from datetime import date, timedelta
 from pathlib import Path
 
+# added after the first release, so older trips may not have them
+OPTIONAL = {"image", "image_credit"}
 DOCS = ("trip.md", "brief.md", "journal.md")
 
 COLUMNS = {
     "places": "id name category lat lng address status stop_ids thread_ids date start_time "
-              "day_order duration_min effort to_confirm link source checked_on notes",
-    "stops": "id order name arrive depart lat lng lodging_id firmness purpose status notes",
+              "day_order duration_min effort to_confirm link source checked_on notes "
+              "image image_credit",
+    "stops": "id order name arrive depart lat lng lodging_id firmness purpose status notes "
+             "image image_credit",
     "threads": "id title about question lenses origin status encounter relation sources",
     "media": "id title creator year kind angle thread_ids place_ids stop_ids why when status "
              "link checked_on",
@@ -90,7 +94,8 @@ def load(folder):
         try:
             with path.open(newline="", encoding="utf-8-sig") as handle:
                 reader = csv.DictReader(handle)
-                missing = [c for c in columns if c not in (reader.fieldnames or [])]
+                missing = [c for c in columns if c not in OPTIONAL
+                           and c not in (reader.fieldnames or [])]
                 if missing:
                     errors.append(f"{path.name}: missing columns: {', '.join(missing)}")
                 for number, row in enumerate(reader, start=2):
@@ -138,6 +143,8 @@ def check(folder):
                 errors.extend(check_point(where, row))
                 if not (row["lat"] and row["lng"]):
                     warnings.append(f"{where}: no coordinates")
+            if table in ("places", "stops") and row["image"] and not row["image_credit"]:
+                warnings.append(f"{where}: image has no credit")
             if table == "places":
                 if row["start_time"] and not re.fullmatch(r"([01]\d|2[0-3]):[0-5]\d",
                                                           row["start_time"]):

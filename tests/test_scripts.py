@@ -157,6 +157,28 @@ class ItineraryTest(TripCase):
         self.assertNotIn("Fixed plans", candidasa)
         self.assertNotIn("Route for the day", candidasa)
 
+    def test_photos(self):
+        self.change("stops", "ubud", image="https://example.org/a.jpg", image_credit="A & B, CC BY")
+        self.change("stops", "candidasa", image="javascript:alert(1)", image_credit="x")
+        page = self.page()
+        self.assertIn('<img src="https://example.org/a.jpg" alt="Ubud">', page)
+        self.assertIn("A &amp; B, CC BY", page)
+        self.assertNotIn("javascript:", page)
+
+    def test_stops_that_did_not_fit_are_left_out(self):
+        self.change("stops", "ubud", status="planned")
+        self.change("stops", "candidasa", status="shortlisted", arrive="", depart="")
+        self.assertNotIn('<h2 id="candidasa">', self.page())
+
+    def test_older_trips_without_photo_columns(self):
+        path = self.trip / "stops.csv"
+        with path.open(newline="", encoding="utf-8") as handle:
+            rows = [row[:-2] for row in csv.reader(handle)]
+        with path.open("w", newline="", encoding="utf-8") as handle:
+            csv.writer(handle).writerows(rows)
+        self.assertEqual(check_trip.check(self.trip)[0], [])
+        self.assertIn("Ubud", self.page())
+
     def test_stops_without_dates_come_last(self):
         self.change("stops", "ubud", arrive="", depart="", status="idea")
         page = self.page()
