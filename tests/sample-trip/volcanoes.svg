@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1560 800" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
+<title id="t">How Bali's volcanoes form</title>
+<desc id="d">A slice through the earth from south to north. The floor of the Indian Ocean bends down and slides under Bali. Deep below, rock melts, rises, and feeds a volcano.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0L10,5L0,10Z" fill="context-stroke"/></marker></defs>
+<rect width="1560" height="800" fill="#f3f7f9"/>
+<rect y="230" width="1560" height="570" fill="#e8b48c"/>
+<path d="M0,230H1560V340H700L480,410L330,350H0Z" fill="#8fbcd4"/>
+<path d="M455,400 C520,380 640,300 745,262 L752,216 C800,206 850,212 880,226 C930,226 960,215 990,190 L1050,112 L1072,112 L1140,195 C1180,225 1200,232 1230,250 C1300,300 1420,310 1560,312 V470 H700 C600,460 520,440 455,400Z" fill="#b59d80"/>
+<path d="M742,266 L752,204 C800,196 850,204 884,222 L880,262 C840,262 800,266 742,266Z" fill="#f4ecd2" stroke="#8a7a5c" stroke-width="2"/>
+<path d="M0,345 H330 C420,348 470,400 560,455 L1130,800 H900 L480,540 C420,500 380,455 300,452 H0Z" fill="#6f7f88"/>
+<path d="M1010,640 C1040,560 1050,520 1052,440 C1054,360 1052,240 1056,114 H1066 C1070,240 1074,360 1078,440 C1084,520 1096,560 1110,625 C1090,690 1030,690 1010,640Z" fill="#d8492b"/>
+<path d="M1040,100 C1000,60 1060,20 1080,50 C1130,20 1170,70 1110,90 C1100,104 1070,104 1040,100Z" fill="#c9cdd0"/>
+<g stroke="#fff" stroke-width="9" fill="none" marker-end="url(#a)"><path d="M70,400H250" marker-end="url(#a)"/><path d="M590,535L740,628" marker-end="url(#a)"/></g>
+<g fill="#22303a" font-size="27" font-weight="600">
+<text x="40" y="300">Indian Ocean</text><text x="1400" y="286">Bali Sea</text>
+<text x="50" y="500">1. The sea floor</text><text x="50" y="534">moves north</text>
+<text x="235" y="660">2. It bends down and</text><text x="235" y="694">slides under Bali</text>
+<text x="1140" y="620">3. Deep below,</text><text x="1140" y="654">rock melts</text>
+<text x="1120" y="395">4. The melt rises and</text><text x="1120" y="429">feeds a volcano</text>
+<text x="820" y="142" text-anchor="middle">Old reefs, pushed up</text><text x="820" y="174" text-anchor="middle">to form the Bukit</text></g>
+<g fill="#4b6472" font-size="24" font-style="italic"><text x="28" y="50">South</text><text x="1532" y="50" text-anchor="end">North</text><text x="1532" y="778" text-anchor="end" font-size="20">Simplified, and not to scale</text></g>
+</svg>

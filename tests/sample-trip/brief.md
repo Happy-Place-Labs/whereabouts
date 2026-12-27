@@ -29,7 +29,11 @@ It helps to think of the island as six regions:
 
 ## Biophysical history
 
-Bali is one link in a chain of volcanic islands that curves from Sumatra to Flores and beyond, in a country of [more than 17,000 islands](https://en.wikipedia.org/wiki/List_of_islands_of_Indonesia). South of the chain, [the sea floor slides beneath the edge of Asia](https://en.wikipedia.org/wiki/Sunda_Arc). Deep below, rock melts and rises, and over millions of years it has built a line of volcanoes. The same slow collision lifted coral reefs out of the sea, and they became [the pale cliffs of the Bukit](https://en.wikipedia.org/wiki/History_of_Bali).
+Bali is one link in a chain of volcanic islands that curves from Sumatra to Flores and beyond, in a country of [more than 17,000 islands](https://en.wikipedia.org/wiki/List_of_islands_of_Indonesia). The floor of the Indian Ocean made them. Picture it as a slab of rock creeping north, by about the width of your palm each year. South of the islands it bends down and [slides underneath them](https://en.wikipedia.org/wiki/Sunda_Arc). Far below, the sinking slab causes the hot rock above it to melt. The melt is lighter than the rock around it, so it rises and breaks through as volcanoes, one after another along the line. The same slow push lifted coral reefs out of the sea, and they became [the pale cliffs of the Bukit](https://en.wikipedia.org/wiki/History_of_Bali).
+
+![A slice through the earth from south to north, showing the sea floor sliding under Bali and melted rock rising to feed a volcano](volcanoes.svg)
+
+*A slice through the earth beneath Bali, looking from the side. It is simplified, and not to scale.*
 
 The mountains give and take. Ash makes the soil fertile, and the peaks catch the clouds that feed the rivers. But Batur is what remains of a much larger mountain that [collapsed about 29,000 years ago](https://en.wikipedia.org/wiki/Mount_Batur). In 1926 its lava buried the village of Batur, and [the people rebuilt it up on the rim](https://en.wikipedia.org/wiki/Pura_Ulun_Danu_Batur). In 1963 [Mount Agung erupted and killed more than a thousand people](https://www.earth.ox.ac.uk/2017/10/gunung-agung-bali-history/).
 

@@ -25,6 +25,7 @@ Place each one beside the point it explains. There is no separate media section 
 
 - Start with a map that shows the whole place and its landforms, in the orientation section. Look at it before you use it, and tell the reader what to notice.
 - Add an image when seeing helps: a landform, a building, a plant, an object. Three to six is usually enough. A short video can show a process or a craft.
+- When a process is hidden or slow, such as how a mountain formed, describe it as things that move, one step at a time. If it is still hard to picture, add a simple labeled drawing.
 - Write a caption that says what they are looking at and why it matters, then credit the maker and license with a link.
 - Embed a file only if its license allows it. Otherwise link to it in the sentence. Check that every link opens.
 
