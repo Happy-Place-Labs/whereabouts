@@ -152,17 +152,19 @@ List works that make the place come alive before or during the trip. This is wha
 
 ## 8. Share it
 
-Save the brief in the trip's home: a Notion page, a document or page in this app, or a file. Do not paste it into the conversation, even in part. Then reply in under 300 words, for someone who has not opened it yet:
+Save the brief in the trip's home: a Notion page, a document or page in this app, or a file. Do not paste it into the conversation. Many people will not open it before they answer, so the reply has to make sense without it. Keep the message under 200 words, not counting the questions:
 
-- Link to it, or attach it.
-- Tell them one thing about the place that might make them want to open it.
-- Introduce the threads, and say what they are: "Here are some threads I found across the region. Each is an idea you can follow from place to place."
-- List them all. Give each its title in bold, then one sentence on what it is and where they would meet it. Do not shorten them to a word or two, or use a name you have not explained.
-- If something important is missing or unchecked, say so in one sentence.
-- End with the second round of questions. See references/asking-questions.md:
-  - Which threads do you feel drawn to? Let them choose several, using the titles you have just explained.
-  - Which regions draw you most? Let them choose several, with a few words on each.
-  - What next? Start planning, or go deeper on the place first.
+1. Link to the brief, or attach it.
+2. Say what makes this place itself, in two or three sentences drawn from the opening of the brief. Include something that makes them want to go.
+3. Show the region map in the conversation, if this app can display an image or a drawing there. Use the one you drew for the brief. If it cannot, leave it out and do not mention it.
+4. Say what threads are: "I found some threads across the region. Each is an idea you can follow from place to place."
+5. If something important is missing or unchecked, say so in one sentence.
+
+End with the second round of questions. See references/asking-questions.md:
+
+- Which threads do you feel drawn to? Let them choose several. Give each its title, then what it is and where they would meet it: "Color from the land: dyes, clay, and painted walls, from weavers' workshops to city streets."
+- Which regions draw you most? Let them choose several. Use the same names as the map, each with what it is like and what someone would go there for.
+- What next? Start planning, or go deeper on the place first.
 
 Mark the threads they choose active, and save the regions in the profile. Leave questions about pace, bases, needs, and budget to trip-planner, which asks them once they choose to plan.
 
