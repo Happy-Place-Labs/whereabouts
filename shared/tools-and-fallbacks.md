@@ -6,11 +6,20 @@ The skills work with no tools connected and get better with some. Never make a c
 
 1. Check what is connected. Never suggest something they already have.
 2. Suggest each tool at most once per trip. Group suggestions in one message, and include only tools that help with what they are doing now.
-3. Say what each adds in a few words. If you have a tool that searches for plugins or connectors and shows a card to add them, use it. If not, or if cards do not show on this device, give the exact name and tell them to look for it in this app's plugin or connector directory. Do not describe menus you have not checked.
-4. Start with the fallback at once. If they connect the tool later, move over to it.
+3. Explain before you show anything. In a short message, say that these are optional, what each would do for this trip, and what you will do without them. If you have a tool that searches for plugins or connectors and shows a card to add them, show the card right after that message, never before it or on its own. The card's own descriptions are written by each company and are often cut off, so do not rely on them. If not, or if cards do not show on this device, give the exact name and tell them to look for it in this app's plugin or connector directory. Do not describe menus you have not checked.
+4. If the card waits for an answer, let it. Otherwise start with the fallback at once. If they connect the tool later, move over to it.
 5. Record a no in the profile under decisions, and do not ask again.
 
-Example: "I can plan this as is. Two optional plugins would help: Notion, to keep the trip in one place with a map, and Mapbox, for real driving times. Want either? I'll start on the brief meanwhile."
+Example:
+
+> Before I suggest routes, three add-ons could help. All are optional, and you can skip them:
+>
+> - **Mapbox** gives real driving times between your stops and shows them on a map.
+> - **Expedia** finds hotels and flights with current prices.
+> - **Tripadvisor** adds hotel reviews to compare.
+>
+> Without them, I'll use web search and Google Maps links.
+
 
 ## What each is for
 

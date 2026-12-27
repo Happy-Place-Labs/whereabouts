@@ -22,7 +22,7 @@ Find the trip repository, or set one up. See references/trip-repository.md. Read
 - There is a brief but no stops: continue to step 2.
 - There are stops already: go to the step that fits the request. For any change, use step 6.
 
-Check which tools are connected and use them. If any are missing and have not been offered, end your first planning reply with one or two sentences that offer them and say what each adds. Start without waiting. See references/tools-and-fallbacks.md.
+Check which tools are connected and use them. If any are missing and have not been offered, offer them once, after they answer the questions in step 2 and before you propose routes, so that the routes can use them. Explain what each would do for this trip before you show a card to connect them. See references/tools-and-fallbacks.md.
 
 - Notion: holds the trip as linked databases with map views. Fallback: files in a connected folder or project, then a page in this app, then downloads.
 - Mapbox: shows places on an interactive map, and gives routes, travel times, and stop order. Fallback: Google Maps directions links, with no times stated.
