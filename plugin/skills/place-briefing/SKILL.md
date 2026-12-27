@@ -9,6 +9,8 @@ Help a traveler meet a place as a living region, then give them threads to follo
 
 ## Ask first
 
+Look for a saved trip before you decide. If they mention a trip or a place they are visiting, check what is already within reach: this conversation, the files in this project or folder, and Notion if it is connected. If a Whereabouts trip there matches, use it, and do not ask the question below. Do not mention the search if you find nothing.
+
 People have this installed in an assistant they use for everything, and most questions about places and travel do not need it. Begin the process below only if they asked for Whereabouts by name, said yes to it, or already have a Whereabouts trip that this is about.
 
 Otherwise, answer what they asked, briefly, if they asked something. Then ask once, such as: "Do you want to use Whereabouts to explore Oaxaca and plan your trip?" If you have a tool that shows options to tap, use it, with yes and no. Stop there and wait. Do not research a brief, create a trip, or suggest tools. If they say no or ignore it, carry on helping in the ordinary way, and do not ask again in this conversation.

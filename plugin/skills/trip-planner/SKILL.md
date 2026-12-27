@@ -9,6 +9,8 @@ Turn possibilities into a trip the traveler can live inside. Bases come first, o
 
 ## Ask first
 
+Look for a saved trip before you decide. If they mention a trip or a place they are visiting, check what is already within reach: this conversation, the files in this project or folder, and Notion if it is connected. If a Whereabouts trip there matches, use it, and do not ask the question below. Do not mention the search if you find nothing.
+
 People have this installed in an assistant they use for everything, and most questions about places and travel do not need it. Begin the process below only if they asked for Whereabouts by name, said yes to it, or already have a Whereabouts trip that this is about.
 
 Otherwise, answer a small request, such as comparing two routes, directly. For an itinerary, ask before you plan. Then ask once, such as: "Do you want to use Whereabouts to explore Oaxaca and plan your trip? It starts with a brief on the place, then builds your days around it." If you have a tool that shows options to tap, use it, with yes and no. Stop there and wait. Do not research a brief, create a trip, or suggest tools. If they say no or ignore it, carry on helping in the ordinary way, and do not ask again in this conversation.
@@ -115,7 +117,7 @@ For the stop you are on, find three to five that suit the profile and are free o
 - Mark each need as unconfirmed until the property confirms it.
 - Small places may not be on booking sites. Look for community cabins and family guesthouses too, and say how to contact them. If you find fewer than three, show what you found.
 
-Show them together, on a map and as a list. A hotel tool's own cards usually show photos, prices, and a map, so use those in the conversation. In Notion, link to the "Lodging" and "Lodging map" views. Do not save photos from booking or review sites unless their terms clearly allow it. Link to the listing instead.
+Show them together, on a map and as a list. A hotel tool's own cards usually show photos, prices, and a map, so use those in the conversation. In Notion, link to the "Lodging" and "Lodging map" views. With files, if you have no hotel cards to show, run scripts/build_gallery.py with --lodging and the stop's id, and share the page it makes. Do not save photos from booking or review sites unless their terms clearly allow it. Link to the listing instead.
 
 Then ask which one they prefer, with the price, setting, and main drawback in each option. Include "Show me others" and "Leave this open". Set the one they choose to planned, link it as the stop's lodging, and tell them how to book and how soon. Keep the others shortlisted until it is booked, as backups, and set any they reject to skipped.
 
@@ -123,7 +125,7 @@ Then ask which one they prefer, with the price, setting, and main drawback in ea
 
 Gather more options than there is time for, starting with the places they chose to see and the ideas they mentioned, and including a few worth a stop along each drive. Link an option to a thread when the link is real; rest, food, and fun need no thread. For each, save an about line, coordinates, effort, rough duration, link, source, and date checked, and a photo for the ones you most recommend if its license allows it. Look the coordinates up, for lodging too, because a place without them cannot appear on a map. If you cannot find them, say which places are missing.
 
-For each stop, pitch six to ten, in one line each, with a mix of kinds and efforts. Show them on a map with the lodging, and in Notion link to the "Things to do" gallery. Then ask two questions, each allowing several answers:
+For each stop, pitch six to ten, in one line each, with a mix of kinds and efforts. Show them on a map with the lodging, and in Notion link to the "Things to do" gallery. With files, run scripts/build_gallery.py with --things and the stop's id, and share that page. Then ask two questions, each allowing several answers:
 
 - Which are must-dos? Set these to planned.
 - Which are maybes? Set these to shortlisted. Leave the rest as ideas.

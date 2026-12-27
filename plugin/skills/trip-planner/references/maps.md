@@ -12,6 +12,7 @@ When you pitch stops, show them all on one map in the conversation, so that the 
 
 - With Mapbox, or another tool that draws maps in the conversation, use it. Label each stop with its name, color it by region, and add a legend of the regions. Use the region colors from the brief's map if you have them. Do not number the stops or join them with lines, because there is no route yet.
 - Without one, mark the stops on the region map from the brief, placed from their coordinates.
+- Without a map tool, take coordinates from a page about the place, such as its official site or Wikipedia. Do not estimate them. Save the place without coordinates if you find none, and tell the traveler once that some places have no pin yet.
 - If this app cannot show a map, link to the map view in Notion if there is one, or to each stop in Google Maps.
 
 ## Show a route

@@ -208,6 +208,22 @@ class ItineraryTest(TripCase):
         self.assertIn("Photo: A, CC BY", page)
         self.assertNotIn("<h3>Candidasa", page)
 
+    def test_gallery_of_places(self):
+        self.change("places", "sample-lodging-ubud", about="Beside a rice field", price="$42 a night")
+        rooms = build_gallery.build(self.trip, lodging="ubud")
+        things = build_gallery.build(self.trip, things="ubud")
+        self.assertEqual((rooms.name, things.name), ("lodging-ubud.html", "things-to-do-ubud.html"))
+        rooms, things = (p.read_text(encoding="utf-8") for p in (rooms, things))
+        for expected in ("Sample guesthouse, Ubud", "Beside a rice field", "$42 a night"):
+            self.assertIn(expected, rooms)
+        self.assertNotIn("Tirta Empul", rooms)
+        self.assertIn("Tirta Empul", things)
+        self.assertNotIn("Sample guesthouse", things)
+        self.change("places", "tirta-empul", status="skipped")
+        self.assertNotIn("Tirta Empul", build_gallery.build(self.trip, things="ubud").read_text())
+        with self.assertRaises(ValueError):
+            build_gallery.build(self.trip, lodging="../elsewhere")
+
     def test_gallery_reads_photos_only_from_the_trip(self):
         (self.trip.parent / "secret.jpg").write_bytes(b"secret")
         for value in ("../secret.jpg", "javascript:alert(1)", "trip.md"):

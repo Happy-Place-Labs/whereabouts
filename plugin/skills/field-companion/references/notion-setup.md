@@ -2,25 +2,31 @@
 
 Exact steps for building a trip in Notion. Use them as written, because small changes to the wording can fail. Replace anything in {braces}. The field names and values are explained in trip-repository.md.
 
+Three things differ from the files. Values in Notion start with a capital letter, such as Food and Planned. A stop's arrive and depart dates are one field, Dates, whose start is the day they arrive and whose end is the day they leave. A visit's date and start time are also one field, Date.
+
+When a visit has a time, always save it with the destination's offset from UTC on that day, such as `2027-05-04T09:00:00+08:00` in Bali. Without an offset, Notion assumes the reader's current time zone, and the time will be wrong when they arrive. Notion shows times in the reader's own time zone, so before they leave home, the times in the database look shifted, and can fall on the day before or after. Tell the traveler this once, and write the local time of each fixed plan in the itinerary's text.
+
+If a trip already uses other names, such as Arrive, Depart, and Start time, or lowercase values, use the ones it has in these commands. Do not convert it unless the traveler asks.
+
 ## 1. Create the pages and databases
 
 Create the trip page, then the databases in this order, because each one links to those before it. Creating a database returns its data source id; use that id in the next step.
 
 **Threads**
 
-    CREATE TABLE ("Title" TITLE, "About" RICH_TEXT, "Question" RICH_TEXT, "Lenses" MULTI_SELECT('biophysical','ecology','social','infrastructure','threats'), "Origin" SELECT('brief','traveler','reflection'), "Status" SELECT('proposed':gray,'active':green,'paused':yellow), "Where to find it" RICH_TEXT, "Being a good guest" RICH_TEXT, "Sources" RICH_TEXT)
+    CREATE TABLE ("Title" TITLE, "About" RICH_TEXT, "Question" RICH_TEXT, "Lenses" MULTI_SELECT('Biophysical','Ecology','Social','Infrastructure','Threats'), "Origin" SELECT('Brief','Traveler','Reflection'), "Status" SELECT('Proposed':gray,'Active':green,'Paused':yellow), "Where to find it" RICH_TEXT, "Being a good guest" RICH_TEXT, "Sources" RICH_TEXT)
 
 **Stops**
 
-    CREATE TABLE ("Name" TITLE, "Region" SELECT, "Purpose" RICH_TEXT, "Order" NUMBER, "Arrive" DATE, "Depart" DATE, "Location" PLACE, "Firmness" SELECT('open':green,'anchored':yellow,'scheduled':red), "Status" SELECT('idea':gray,'shortlisted':blue,'planned':yellow,'booked':green,'done':purple,'skipped':red), "Getting there" RICH_TEXT, "Notes" RICH_TEXT, "Photo" FILES, "Photo credit" RICH_TEXT)
+    CREATE TABLE ("Name" TITLE, "Region" SELECT, "Purpose" RICH_TEXT, "Order" NUMBER, "Dates" DATE, "Location" PLACE, "Firmness" SELECT('Open':green,'Anchored':yellow,'Scheduled':red), "Status" SELECT('Idea':gray,'Shortlisted':blue,'Planned':yellow,'Booked':green,'Done':purple,'Skipped':red), "Getting there" RICH_TEXT, "Notes" RICH_TEXT, "Photo" FILES, "Photo credit" RICH_TEXT)
 
 **Places**
 
-    CREATE TABLE ("Name" TITLE, "About" RICH_TEXT, "Category" SELECT('lodging':blue,'nature':green,'recreation':yellow,'culture':orange,'food':red,'learning':purple,'wellness':pink,'shopping':brown,'entertainment':pink,'event':yellow,'transport':gray,'other':default), "Status" SELECT('idea':gray,'shortlisted':blue,'planned':yellow,'booked':green,'done':purple,'skipped':red), "Effort" SELECT('easy':green,'moderate':yellow,'strenuous':red), "Stops" RELATION('{Stops id}', DUAL 'Places'), "Threads" RELATION('{Threads id}', DUAL 'Places'), "Date" DATE, "Start time" RICH_TEXT, "Day order" NUMBER, "Minutes" NUMBER, "Location" PLACE, "Price" RICH_TEXT, "Rating" RICH_TEXT, "Link" URL, "Source" RICH_TEXT, "Checked on" DATE, "To confirm" RICH_TEXT, "Notes" RICH_TEXT, "Photo" FILES, "Photo credit" RICH_TEXT)
+    CREATE TABLE ("Name" TITLE, "About" RICH_TEXT, "Category" SELECT('Lodging':blue,'Nature':green,'Recreation':yellow,'Culture':orange,'Food':red,'Learning':purple,'Wellness':pink,'Shopping':brown,'Entertainment':pink,'Event':yellow,'Transport':gray,'Other':default), "Status" SELECT('Idea':gray,'Shortlisted':blue,'Planned':yellow,'Booked':green,'Done':purple,'Skipped':red), "Effort" SELECT('Easy':green,'Moderate':yellow,'Strenuous':red), "Stops" RELATION('{Stops id}', DUAL 'Places'), "Threads" RELATION('{Threads id}', DUAL 'Places'), "Date" DATE, "Day order" NUMBER, "Minutes" NUMBER, "Location" PLACE, "Price" RICH_TEXT, "Rating" RICH_TEXT, "Link" URL, "Source" RICH_TEXT, "Checked on" DATE, "To confirm" RICH_TEXT, "Notes" RICH_TEXT, "Photo" FILES, "Photo credit" RICH_TEXT)
 
 **Media**
 
-    CREATE TABLE ("Title" TITLE, "Creator" RICH_TEXT, "Year" NUMBER, "Kind" SELECT('book','film','series','music','podcast','article','art','other'), "Angle" SELECT('factual','creative','mythic'), "Why" RICH_TEXT, "When" SELECT('before','during','after'), "Status" SELECT('suggested':gray,'saved':blue,'started':yellow,'finished':green,'skipped':red), "Link" URL, "Checked on" DATE, "Threads" RELATION('{Threads id}', DUAL 'Media'), "Places" RELATION('{Places id}', DUAL 'Media'), "Stops" RELATION('{Stops id}', DUAL 'Media'))
+    CREATE TABLE ("Title" TITLE, "Creator" RICH_TEXT, "Year" NUMBER, "Kind" SELECT('Book','Film','Series','Music','Podcast','Article','Art','Other'), "Angle" SELECT('Factual','Creative','Mythic'), "Why" RICH_TEXT, "When" SELECT('Before','During','After'), "Status" SELECT('Suggested':gray,'Saved':blue,'Started':yellow,'Finished':green,'Skipped':red), "Link" URL, "Checked on" DATE, "Threads" RELATION('{Threads id}', DUAL 'Media'), "Places" RELATION('{Places id}', DUAL 'Media'), "Stops" RELATION('{Stops id}', DUAL 'Media'))
 
 **Journal**
 
@@ -40,8 +46,8 @@ Each database starts with a table named "Default view". Rename it, and set its c
 | Database | Name | Settings |
 |---|---|---|
 | Threads | All threads | SHOW "Title", "About", "Question", "Where to find it", "Being a good guest", "Status", "Places", "Media"; WRAP CELLS true |
-| Stops | All stops | SHOW "Name", "Region", "Purpose", "Arrive", "Depart", "Lodging", "Status", "Photo credit"; WRAP CELLS true |
-| Places | All places | SHOW "Name", "Category", "Stops", "Status", "About", "Date", "Start time", "Link", "Threads", "To confirm"; WRAP CELLS true |
+| Stops | All stops | SHOW "Name", "Region", "Purpose", "Dates", "Lodging", "Status", "Photo credit"; WRAP CELLS true |
+| Places | All places | SHOW "Name", "Category", "Stops", "Status", "About", "Date", "Link", "Threads", "To confirm"; WRAP CELLS true |
 | Media | All media | SHOW "Title", "Kind", "Why", "When", "Link", "Creator", "Threads", "Status"; WRAP CELLS true |
 | Journal | All entries | SHOW "Title", "Date", "Stops", "Places", "Threads"; WRAP CELLS true |
 
@@ -49,18 +55,18 @@ Then add these as tabs. Each row is a separate view. Add a view when its records
 
 | Database | Name | Type | Settings |
 |---|---|---|---|
-| Stops | Choose stops | gallery | SHOW "Name", "Purpose"; COVER "Photo" ASPECT cover; CARD SIZE large; WRAP PROPERTIES true; GROUP BY "Region" HIDE EMPTY; FILTER "Status" != "skipped" |
-| Stops | Map | map | MAP BY "Location"; SHOW "Name", "Region", "Purpose"; FILTER "Status" != "skipped" |
-| Stops | By date | list | SHOW "Name", "Arrive", "Depart", "Lodging", "Status"; SORT BY "Arrive" ASC; FILTER "Status" IN ("planned", "booked", "done") |
-| Places | Map | map | MAP BY "Location"; SHOW "Name", "Category"; FILTER "Status" != "skipped" |
-| Places | Lodging | table | SHOW "Name", "About", "Price", "Rating", "Link", "Status"; WRAP CELLS true; GROUP BY "Stops" HIDE EMPTY; FILTER "Category" = "lodging" AND "Status" != "skipped" |
-| Places | Lodging map | map | MAP BY "Location"; SHOW "Name", "Price", "Rating"; FILTER "Category" = "lodging" AND "Status" != "skipped" |
-| Places | Things to do | gallery | SHOW "Name", "About", "Effort", "Status"; COVER "Photo" ASPECT cover; CARD SIZE medium; WRAP PROPERTIES true; GROUP BY "Stops" HIDE EMPTY; FILTER "Category" != "lodging" AND "Status" != "skipped" |
-| Places | Day by day | list | SHOW "Name", "Start time", "Stops", "Status"; GROUP BY "Day" HIDE EMPTY; SORT BY "Date" ASC, "Start time" ASC; FILTER "Date" IS NOT EMPTY AND "Status" != "skipped" |
+| Stops | Choose stops | gallery | SHOW "Name", "Purpose"; COVER "Photo" ASPECT cover; CARD SIZE large; WRAP PROPERTIES true; GROUP BY "Region" HIDE EMPTY; FILTER "Status" != "Skipped" |
+| Stops | Map | map | MAP BY "Location"; SHOW "Name", "Region", "Purpose"; FILTER "Status" != "Skipped" |
+| Stops | By date | table | SHOW "Name", "Dates", "Lodging", "Getting there", "Status"; WRAP CELLS true; SORT BY "Dates" ASC; FILTER "Status" IN ("Planned", "Booked", "Done") |
+| Places | Map | map | MAP BY "Location"; SHOW "Name", "Category"; FILTER "Status" != "Skipped" |
+| Places | Lodging | table | SHOW "Name", "About", "Price", "Rating", "Link", "Status"; WRAP CELLS true; GROUP BY "Stops" HIDE EMPTY; FILTER "Category" = "Lodging" AND "Status" != "Skipped" |
+| Places | Lodging map | map | MAP BY "Location"; SHOW "Name", "Price", "Rating"; FILTER "Category" = "Lodging" AND "Status" != "Skipped" |
+| Places | Things to do | gallery | SHOW "Name", "About", "Effort", "Status"; COVER "Photo" ASPECT cover; CARD SIZE medium; WRAP PROPERTIES true; GROUP BY "Stops" HIDE EMPTY; FILTER "Category" != "Lodging" AND "Status" != "Skipped" |
+| Places | Day by day | list | SHOW "Name", "Date", "Stops", "Status"; GROUP BY "Day" HIDE EMPTY; SORT BY "Date" ASC; FILTER "Date" IS NOT EMPTY AND "Status" != "Skipped" |
 | Places | By stop | list | SHOW "Name", "Category", "Status"; GROUP BY "Stops" HIDE EMPTY |
 | Places | By status | list | SHOW "Name", "Category", "Stops"; GROUP BY "Status" HIDE EMPTY |
-| Places | To confirm | table | SHOW "Name", "To confirm", "Date", "Link", "Status"; WRAP CELLS true; FILTER "To confirm" IS NOT EMPTY AND "Status" != "skipped" |
-| Media | By stop | list | SHOW "Title", "Kind", "When", "Link"; GROUP BY "Stops" HIDE EMPTY; FILTER "Status" != "skipped" |
+| Places | To confirm | table | SHOW "Name", "To confirm", "Date", "Link", "Status"; WRAP CELLS true; FILTER "To confirm" IS NOT EMPTY AND "Status" != "Skipped" |
+| Media | By stop | list | SHOW "Title", "Kind", "When", "Link"; GROUP BY "Stops" HIDE EMPTY; FILTER "Status" != "Skipped" |
 | Journal | Gallery | gallery | SHOW "Title", "Date", "Stops"; COVER "Photo" ASPECT cover; CARD SIZE medium; WRAP PROPERTIES true; SORT BY "Date" ASC; FILTER "Photo" IS NOT EMPTY |
 
 Save each location's name, address, latitude, and longitude, because a record without them does not appear on a map.
@@ -75,53 +81,72 @@ Notion's reply leaves out a map view's filter even when it was saved. Query the 
 
 ## 4. Build the itinerary
 
-Build the page from views of the records, so that a change to a record shows at once. Write only what a view cannot show. Start every itinerary this way, whatever its structure:
+The page should read like a letter from a friend who has planned the trip: mostly text, with one block of records for each stop. Every embedded block brings its own toolbar and title, so use as few as you can.
 
-1. The dates, then "Still to decide", a short list.
-2. "The route": the "By date" list and a map of the same stops.
-3. A section for each stop, in date order. Its heading has the number, name, and dates. Its text says how many nights and where they sleep, how to get there and how long it takes, and one or two sentences on the plan. If lodging is not chosen, say so and link to the "Lodging" view. Below that goes the stop's map, then the layout for its structure.
-4. "Going home".
+Put these on the page, with a divider before each stop and before "Going home":
 
-### The layouts
+1. The dates in bold, then one or two sentences on the shape of the trip.
+2. A callout, "Still to decide", with a short list. Remove it when nothing is left.
+3. The route block.
+4. A section for each stop, in date order:
+   - A heading with its number and name.
+   - A bold line with its dates, nights, and lodging, with a mention of the lodging's page. If lodging is not chosen, say so.
+   - A paragraph on what the stay will be like and how the days fit together. Name anything fixed, and say what to do in good weather and bad.
+   - "Getting there:", in bold, and how long it takes.
+   - "Threads to follow", in bold, then a line for each active thread they can follow here: a mention of its page, its question, and where to look for it.
+   - "To read, watch, or hear", in bold, then a line for each media item linked to this stop: a mention of its page, what it is, and when it would suit them.
+   - The stop's block.
+5. "Going home", with the date and how to get there.
 
-Choose the layout from the stop's Firmness. Stops in one trip can differ.
+Write a mention as `<mention url="{page}"/>`. It keeps showing the page's current name. The rest of the text does not update by itself, so revise it whenever the plan changes. Leave out anything that has nothing in it yet.
 
-| Structure | Under the stop's map |
-|---|---|
-| Spontaneous | "Things to do", the menu. Under the last planned stop, add "Where next?" |
-| Open | "Things to do", the menu |
-| Anchored | "Fixed plans", then "If you feel like it", the menu without dated places |
-| Scheduled | "Day by day", then "Spare options", the menu without dated places |
+### The blocks
 
-Spontaneous describes the whole trip, so its stops are saved as open.
+Each block has tabs, so a map is one tap away and does not fill the page. Do not put a heading above a block, because its first tab already names it. In the filters, {stop} is the address of the stop's page, because its name does not work.
 
-### The views
+The route block shows Stops:
 
-Each view belongs to one stop. In the filters, {stop} is the address of the stop's page, because its name does not work. Add the stop's name to the view's name, such as "Map: Ubud".
-
-| View | Type | Settings |
+| Tab | Type | Settings |
 |---|---|---|
-| Map | map | MAP BY "Location"; SHOW "Name", "Category"; FILTER "Stops" = "{stop}" AND "Status" != "skipped" AND ("Category" != "lodging" OR "Status" IN ("planned", "booked", "done")) |
-| Menu | list | SHOW "Name", "About", "Effort", "Status"; GROUP BY "Category" HIDE EMPTY; FILTER "Stops" = "{stop}" AND "Category" != "lodging" AND "Status" != "skipped" |
-| Menu without dated places | list | The same as the menu, with AND "Date" IS EMPTY at the end of the filter |
-| Fixed plans | list | SHOW "Name", "Date", "Start time", "About", "Status"; SORT BY "Date" ASC, "Start time" ASC; FILTER "Stops" = "{stop}" AND "Category" != "lodging" AND "Status" != "skipped" AND "Date" IS NOT EMPTY |
-| Day by day | list | SHOW "Name", "Start time", "About", "Status"; GROUP BY "Day" HIDE EMPTY; SORT BY "Date" ASC, "Start time" ASC; FILTER, the same as fixed plans |
-| Where next | gallery, of Stops | SHOW "Name", "Getting there", "Purpose"; COVER "Photo" ASPECT cover; CARD SIZE medium; WRAP PROPERTIES true; FILTER "Status" = "idea" |
+| Dates | table | SHOW "Name", "Dates", "Lodging", "Getting there"; WRAP CELLS true; WIDTH "Name" 160, "Dates" 200, "Lodging" 150, "Getting there" 200; SORT BY "Dates" ASC; FILTER "Status" IN ("Planned", "Booked", "Done") |
+| Map | map | MAP BY "Location"; SHOW "Name", "Dates"; FILTER "Status" IN ("Planned", "Booked", "Done") |
 
-The map shows the chosen lodging but not the other options.
+Each stop's block shows Places. Choose its tabs from the stop's Firmness. Stops in one trip can differ.
+
+| Structure | Tabs |
+|---|---|
+| Spontaneous or open | Things to do, Map |
+| Anchored | Plans and ideas, Map |
+| Scheduled | Day by day, Spare options, Map |
+
+| Tab | Type | Settings |
+|---|---|---|
+| Things to do | table | SHOW "Name", "About", "Date"; WRAP CELLS true; WIDTH "Name" 200, "About" 320, "Date" 190; GROUP BY "Category" HIDE EMPTY; SORT BY "Date" ASC, "Status" DESC; FILTER "Stops" = "{stop}" AND "Category" != "Lodging" AND "Status" != "Skipped" |
+| Plans and ideas | table | SHOW "Date", "Name", "About", "Category"; WRAP CELLS true; WIDTH "Date" 190, "Name" 190, "About" 280, "Category" 100; SORT BY "Date" ASC, "Status" DESC; FILTER, the same |
+| Day by day | list | SHOW "Name", "Date", "About"; GROUP BY "Day" HIDE EMPTY; SORT BY "Date" ASC; FILTER, the same with AND "Date" IS NOT EMPTY |
+| Spare options | table | SHOW "Name", "About", "Category"; WRAP CELLS true; SORT BY "Status" DESC; FILTER, the same with AND "Date" IS EMPTY |
+| Map | map | MAP BY "Location"; SHOW "Name", "Category"; FILTER "Stops" = "{stop}" AND "Status" != "Skipped" AND ("Category" != "Lodging" OR "Status" IN ("Planned", "Booked", "Done")) |
+
+An open stop is a menu, so it is grouped by category. The others run in order of time. The sort puts dated places first, then must-dos, then maybes. The map shows the chosen lodging but not the other options. Leave the map out until at least two places have a location.
+
+Spontaneous describes the whole trip, so its stops are saved as open. After the last planned stop, add a section called "Where next?" with a block of Stops:
+
+| Tab | Type | Settings |
+|---|---|---|
+| Ideas | gallery | SHOW "Name", "Getting there", "Purpose"; COVER "Photo" ASPECT cover; CARD SIZE medium; WRAP PROPERTIES true; FILTER "Status" = "Idea" |
+
+If those stops have no photos, use a table without the cover settings, because empty covers take up the page.
 
 ### Place them on the page
 
-1. Write the page's text and headings first.
-2. Create the views one after another, in the order they appear on the page, with the Itinerary page as their parent and the data source title hidden. Notion adds each one at the end of the page.
-3. Fetch the page. The new database tags are at the end, in the order you made them.
-4. In one edit, move each tag under its heading. Keep every tag exactly as it is.
+1. Create the first tab of each block, in page order, with the Itinerary page as the parent and the data source title hidden. Notion adds each block at the end of the page.
+2. Fetch the page. The new database tags are at the end, in the order you made them.
+3. Add the other tabs to each block, with the address in its tag as the database.
+4. In one edit, write the page's text and move each tag into its section. Keep every tag exactly as it is.
 5. Query each view, and check that it shows only what it should.
-
-Do not add an empty view. When a stop gets its first places, add its views then.
 
 ### Change a stop's layout
 
-Update the stop's Firmness, then change its headings and views. The places stay the same. Change the views that are there instead of making new ones: rename the view, then use CLEAR FILTER, CLEAR GROUP BY, or CLEAR SORT before the new settings. Add a view only if the new layout needs one more.
+Update the stop's Firmness, then its text and tabs. The places stay the same. Change the tabs that are there instead of making new ones: rename the view, then use CLEAR FILTER, CLEAR GROUP BY, or CLEAR SORT before the new settings.
 
-Notion treats removing a view from a page as a deletion. If one is left over, ask before you remove it. Never allow Notion to delete content without a yes.
+Notion treats removing a block from a page as a deletion. If one is left over, ask before you remove it. Never allow Notion to delete content without a yes.
