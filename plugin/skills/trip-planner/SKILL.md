@@ -67,7 +67,7 @@ Save each pitch as a stop with the status idea: the pitch as its purpose, with i
 
 Send photos only with the name and pitch of the stop they show. Do not send a group of photos on its own, and do not show the results of an image search in place of a pitch.
 
-In the message, link to the gallery or page, and name each stop with a few words on what it is, so that they can still choose if the photos do not load. The gallery is for looking, and the conversation is for deciding: do not add checkboxes, votes, or other fields for choosing. If they mark choices there anyway, read them, and confirm them here.
+In the message, show all the stops on one map in the conversation. See "Show the stops" in references/maps.md. Then link to the gallery or page, and name each stop with a few words on what it is, so that they can still choose if the photos do not load. The gallery is for looking, and the conversation is for deciding: do not add checkboxes, votes, or other fields for choosing. If they mark choices there anyway, read them, and confirm them here.
 
 Then ask two questions, each allowing several answers, with the same stops in both:
 

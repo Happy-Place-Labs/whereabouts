@@ -83,7 +83,13 @@ A place is anything that can be a pin. A stop is where they sleep. A stop with t
 
    SHOW "Name", "Purpose"; COVER "Photo" ASPECT cover; CARD SIZE large; WRAP PROPERTIES true; GROUP BY "Region" HIDE EMPTY; FILTER "Status" != "skipped"
 
-4. Query the view, and check that every stop has a photo, a pitch, and a region before you share the link. If a photo is missing after two tries, share the gallery without it and link to photos in the stop's notes.
+4. Add a map view of Stops named "Map", so they can see how far apart the stops are. Save each stop's name, address, latitude, and longitude in its Location property first, because a stop without them does not appear:
+
+   MAP BY "Location"; SHOW "Name", "Region", "Purpose"; FILTER "Status" != "skipped"
+
+   Notion may not report whether a map view kept its filter. When a stop is skipped, query the view. If the stop still appears, tell the traveler how to add the filter by hand.
+
+5. Query the views, and check that every stop has a photo, a pitch, a region, and a location before you share the link. If a photo is missing after two tries, share the gallery without it and link to photos in the stop's notes.
 
 ## In files
 
