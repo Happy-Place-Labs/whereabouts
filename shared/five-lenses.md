@@ -30,7 +30,7 @@ Look for: how each system works from source to visitor, and who built or control
 
 ## Threats and responses
 What are the major threats to ecological and social integrity? Who is working to address them?
-Look for: water, farmland and forest loss, flooding and fire, waste and pollution, coasts and climate change, and pressure on housing, work, or culture. Cover those that apply and say how serious each is, including any the reader may expect that matter less here. For each, name who is responding, what has improved, and what has stalled. If you find no response, say so.
+Look for: water, farmland and forest loss, flooding and fire, waste and pollution, coasts and climate change, and pressure on housing, work, or culture. Cover those that apply and say how serious each is, including any the reader may expect that matter less here. For each, name who is responding, what has improved, and what has stalled. If you find no response, say so. Then offer two or three ways a visitor can give back, such as a cleanup run by a local group, under the heading "Ways to give back".
 
 ## Being a good guest
 How has tourism shaped this place? Who earns from it, who bears its costs, and what do residents say about it? What do hosts ask of visitors?
