@@ -1,0 +1,21 @@
+name: Check
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: python3 tools/sync_shared.py --check
+      - run: python3 -m unittest discover -s tests
+      - run: python3 skills/trip-planner/scripts/check_trip.py tests/sample-trip
+      - run: python3 tools/build_zip.py

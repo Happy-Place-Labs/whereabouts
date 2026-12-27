@@ -22,9 +22,6 @@ TARGETS = {
     "field-sheet.html": ("assets", ("field-companion",)),
 }
 
-# Listed above but written in a later build step. Remove once it exists.
-PENDING = {"field-sheet.html"}
-
 
 def expected(root):
     """Return {destination: source} for every copy that should exist."""
@@ -32,8 +29,6 @@ def expected(root):
     for name, (folder, skills) in TARGETS.items():
         source = root / "shared" / name
         if not source.exists():
-            if name in PENDING:
-                continue
             raise FileNotFoundError(f"missing shared/{name}")
         files = sorted(p for p in source.rglob("*") if p.is_file()) if source.is_dir() else [source]
         for skill in skills:

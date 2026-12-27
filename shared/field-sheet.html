@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<!--
+Copy the <section> once per stop, and replace each {{placeholder}}. Repeat or delete list items to
+match what is saved. Delete a heading if there is nothing under it. Escape &, <, and > in text.
+Keep it to one printed page per stop: shorten notes before shrinking the writing space.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{Trip name}}: field sheets</title>
+<style>
+@page { margin: 12mm; }
+* { box-sizing: border-box; }
+body { margin: 0 auto; max-width: 186mm; padding: 1rem; background: #fff; color: #000;
+       font: 10.5pt/1.35 Georgia, "Times New Roman", serif; }
+.sheet { display: flex; flex-direction: column; min-height: 250mm; }
+.sheet + .sheet { break-before: page; margin-top: 2rem; }
+header { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;
+         border-bottom: 2pt solid #000; padding-bottom: 1.5mm; }
+h1 { font-size: 20pt; line-height: 1.1; margin: 0; }
+h2 { font: bold 9.5pt/1.2 Arial, Helvetica, sans-serif; margin: 3mm 0 1mm; break-after: avoid; }
+p { margin: 1mm 0; }
+ul { margin: 0; padding-left: 4.5mm; }
+li { margin: 0 0 .8mm; break-inside: avoid; }
+.boxes { list-style: none; padding: 0; }
+.boxes li { padding-left: 5.5mm; position: relative; }
+.boxes li::before { content: ""; position: absolute; left: 0; top: .9mm; width: 3mm; height: 3mm;
+                    border: .75pt solid #000; }
+.columns { display: grid; grid-template-columns: 1fr 1fr; column-gap: 8mm; }
+.small { font-size: 9pt; }
+.write { flex: 1; min-height: 40mm; margin-top: 1mm;
+         background: repeating-linear-gradient(#fff 0 7.7mm, #999 7.7mm 8mm);
+         -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+@media (max-width: 600px) { .columns { grid-template-columns: 1fr; } }
+@media print { body { max-width: none; padding: 0; } .sheet + .sheet { margin-top: 0; } }
+</style>
+</head>
+<body>
+
+<section class="sheet">
+  <header>
+    <h1>{{Stop name}}</h1>
+    <span class="small">{{Arrive}} to {{Depart}} · As of {{date}}</span>
+  </header>
+
+  <p><strong>{{Lodging name}}</strong>, {{address}}, {{phone}}</p>
+
+  <h2>Questions to carry</h2>
+  <ul>
+    <li><strong>{{Thread title}}.</strong> {{Thread question}}</li>
+  </ul>
+
+  <h2>Places to choose from</h2>
+  <ul class="boxes">
+    <li><strong>{{Place name}}</strong>, {{address}}. {{Effort}}, {{duration}}. {{Short note, with the date and time if it is fixed}}</li>
+  </ul>
+
+  <div class="columns">
+    <div>
+      <h2>Three things to notice</h2>
+      <ul>
+        <li>{{Something to see, hear, or smell}}</li>
+        <li>{{Something to ask}}</li>
+        <li>{{Something that changes through the day}}</li>
+      </ul>
+
+      <h2>To read, watch, or hear</h2>
+      <ul>
+        <li><strong>{{Title}}</strong>, {{creator}}. {{Why it fits here}}</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Being a good guest</h2>
+      <ul>
+        <li>{{Local custom}}</li>
+      </ul>
+
+      <h2>Useful phrases</h2>
+      <ul>
+        <li><strong>{{Phrase}}</strong>, {{how to say it}}: {{meaning}}</li>
+      </ul>
+
+      <h2>In an emergency</h2>
+      <p>{{Service}}: <strong>{{number}}</strong> (checked {{date}})</p>
+    </div>
+  </div>
+
+  <h2>What did you notice?</h2>
+  <div class="write"></div>
+</section>
+
+</body>
+</html>

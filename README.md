@@ -32,7 +32,10 @@ Edit shared files only in `shared/`, then copy them into the skills:
 python3 tools/sync_shared.py
 python3 -m unittest discover -s tests
 claude plugin validate .
+python3 tools/build_zip.py
 ```
+
+See [the submission checklist](docs/submission.md) before a release.
 
 ## License
 
