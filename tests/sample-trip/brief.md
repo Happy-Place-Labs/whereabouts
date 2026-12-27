@@ -52,21 +52,21 @@ This close to the equator it is always warm, and the wind makes the seasons. Fro
 
 ## Ecology
 
-Most of the land between Denpasar and Ubud is farmed, and its rice fields work as wetlands made by people. Neighboring farmers agree when to flood, plant, and rest their fields. When a whole valley rests together, [insects and rats lose their food and their numbers fall](https://www.degruyterbrill.com/document/doi/10.1515/9781400827633/html). In the east, around the village of Sibetan, farmers grow [salak in a forest garden](https://sfcs.fao.org/giahs/giahs-around-the-world/indonesia-salak-agroforestry-system/en). Salak is a palm fruit with brown, scaly skin, and it grows in the shade of bananas and coconuts.
-
-Native forest remains in the high, steep, and dry places. The wet slopes around Bedugul hold [oaks, chestnut relatives, and laurels](https://en.wikipedia.org/wiki/Eastern_Java-Bali_montane_rain_forests), which catch the rain that the fields depend on. The northwest is dry, and [West Bali National Park](https://en.wikipedia.org/wiki/West_Bali_National_Park) protects savanna, mangroves, and coral reef there. It is home to the [Bali starling](https://en.wikipedia.org/wiki/Bali_myna), a white bird with a blue mask. The cage trade nearly ended it in the wild, and captive-bred birds are being released.
+The volcanoes, the rain, and the old land bridge to Asia decided what could live here. Walk down from the peaks, and the forest changes with the water. High up, where cloud settles, there are mossy forests of [oaks, chestnut relatives, and laurels](https://en.wikipedia.org/wiki/Eastern_Java-Bali_montane_rain_forests). Below them, evergreen rainforest once covered the wet southern slopes. In the dry northwest, many trees drop their leaves to survive the rainless months, and the forest opens into [savanna, mangroves, and coral reef](https://en.wikipedia.org/wiki/West_Bali_National_Park).
 
 ![Dry grass hills in West Bali National Park](https://commons.wikimedia.org/wiki/Special:FilePath/Bukit_Savana.jpg?width=1200)
 
 *Savanna in West Bali National Park in late May. It shows how dry the island can be once you leave the southern slopes. [Photo by Ni Nyoman Ira Santi Wedari](https://commons.wikimedia.org/wiki/File:Bukit_Savana.jpg), CC BY-SA 4.0.*
 
-What fills the fields and markets changes through the year. Once you have dates in mind, I can look into what will be growing.
+Most of the animals are Asian, like the forests. Macaques gather around the temples, while shy black leaf monkeys keep to the trees. Tigers hunted here too, until [the last one known was shot in 1937](https://en.wikipedia.org/wiki/Bali). The [Bali starling](https://en.wikipedia.org/wiki/Bali_myna), a white bird with a blue mask, lives wild nowhere else. The cage trade nearly ended it, and captive-bred birds are now being released. Manta rays and giant sunfish swim off Nusa Penida, the island to the southeast.
+
+The ash and rain that fed the forest also feed crops. Farmers turned the wet slopes into rice terraces, and in the east they grow [salak](https://sfcs.fao.org/giahs/giahs-around-the-world/indonesia-salak-agroforestry-system/en), a palm fruit with brown, scaly skin, in the shade of taller trees. How people reshaped the island is the story of the next two sections.
 
 **Where to witness**
 
-- **The salak gardens of Sibetan**, in the east. Go with a grower, who can let you taste the different varieties.
-- **Bali Botanic Garden at Bedugul**, in the highlands. It is an easy introduction to mountain plants and stands beside native forest.
 - **West Bali National Park**, in the northwest. Walk from dry savanna to mangroves, and ask how the release of Bali starlings is going.
+- **Bali Botanic Garden at Bedugul**, in the highlands. It is an easy introduction to mountain plants and stands beside native forest.
+- **The salak gardens of Sibetan**, a village in the east. Go with a grower, who can let you taste the different varieties.
 
 ## Social history
 
@@ -86,7 +86,7 @@ Tourism grew up beside these events, promoted first by the Dutch, and the Baline
 
 ## Infrastructure
 
-**Water** takes two paths. In the countryside, small dams and tunnels carry river water from one group of fields to the next, and the farmers decide together how to divide it. Towns and hotels rely on pipes and wells. In the south so much is pumped that [seawater has seeped into wells along the coast](https://www.aljazeera.com/news/2019/12/01/bali-the-tropical-indonesian-island-that-is-running-out-of-water/), while in the dry east some families rely on rain tanks and water trucks.
+**Water** takes two paths. In the countryside, small dams and tunnels carry river water from one group of fields to the next, and the farmers decide together how to divide it. They also agree when to rest their fields. When a whole valley rests at once, [insects and rats lose their food and their numbers fall](https://www.degruyterbrill.com/document/doi/10.1515/9781400827633/html). Towns and hotels rely on pipes and wells. In the south so much is pumped that [seawater has seeped into wells along the coast](https://www.aljazeera.com/news/2019/12/01/bali-the-tropical-indonesian-island-that-is-running-out-of-water/), while in the dry east some families rely on rain tanks and water trucks.
 
 **Electricity** comes partly from Java, through cables under the strait. When that link failed in May 2025, [most of the island lost power](https://www.thejakartapost.com/indonesia/2025/05/02/power-begins-to-return-after-outage-in-indonesias-bali-island.html).
 
