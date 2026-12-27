@@ -35,7 +35,7 @@ Bali is one link in a chain of volcanic islands that curves from Sumatra to Flor
 
 *A slice through the earth beneath Bali, looking from the side. It is simplified, and not to scale.*
 
-The mountains give and take. Ash makes the soil fertile, and the peaks catch the clouds that feed the rivers. But Batur is what remains of a much larger mountain that [collapsed about 29,000 years ago](https://en.wikipedia.org/wiki/Mount_Batur). In 1926 its lava buried the village of Batur, and [the people rebuilt it up on the rim](https://en.wikipedia.org/wiki/Pura_Ulun_Danu_Batur). In 1963 [Mount Agung erupted and killed more than a thousand people](https://www.earth.ox.ac.uk/2017/10/gunung-agung-bali-history/).
+The mountains give and take. Ash makes the soil fertile. But Batur is what remains of a much larger mountain that [collapsed about 29,000 years ago](https://en.wikipedia.org/wiki/Mount_Batur). In 1926 its lava buried the village of Batur, and [the people rebuilt it up on the rim](https://en.wikipedia.org/wiki/Pura_Ulun_Danu_Batur). In 1963 [Mount Agung erupted and killed more than a thousand people](https://www.earth.ox.ac.uk/2017/10/gunung-agung-bali-history/).
 
 ![Mount Batur rising inside its caldera with the lake to the right](https://commons.wikimedia.org/wiki/Special:FilePath/Mount_batur_and_lake.jpg?width=1200)
 
@@ -43,7 +43,7 @@ The mountains give and take. Ash makes the soil fertile, and the peaks catch the
 
 The deep channel to the east divides the living world too. When ice ages lowered the sea, Asian animals could walk as far as Bali, but not to Lombok. This is part of the [Wallace Line](https://en.wikipedia.org/wiki/Wallace_Line), where the wildlife of Asia begins to give way to that of Australia.
 
-Early May is the start of the dry season. The [rains](https://en.wikipedia.org/wiki/Bali) have usually eased, the fields are still green, and the days are warm, [near 29°C in Ubud](https://bali.com/weather/weather-by-month/weather-may/). The caldera rim is cool after dark, so bring a warm layer.
+Bali is so close to the equator that it stays warm all year, so its seasons come from the wind. From about October to April, [monsoon winds](https://en.wikipedia.org/wiki/Climate_of_Indonesia) blow from the northwest, heavy with water from warm seas, and bring the rain. Then the wind turns and brings drier air from Australia. The volcanoes decide where much of the rain falls. They push damp air upward, where it cools into cloud, so the highlands can be misty and wet while the low coasts beyond them are parched. In early May the wind has just turned. The fields are still green, the days are warm, and the caldera rim is cool after dark, so bring a warm layer.
 
 **Where to witness**
 
