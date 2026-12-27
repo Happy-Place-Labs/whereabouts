@@ -16,7 +16,7 @@ Each trip has one home. Everything else is a copy.
 ## What it holds
 
 - Itinerary: what the traveler reads. Built from the records.
-- Profile: purpose, dates and arrival, people, needs (private), pace and firmness, threads and route, open questions, decisions.
+- Trip profile: purpose, dates and arrival, people, needs (private), pace and firmness, threads and route, open questions, decisions.
 - Brief: an orientation, the five lenses, and the threads, with sources linked in the text and the date checked.
 - Records: places, stops, threads, media.
 - Journal: dated entries in the traveler's own words.
@@ -46,7 +46,8 @@ A place is anything that can be a pin. A stop is where they sleep. A thread is a
 
 ## In Notion
 
-- Create one trip page with three pages, Itinerary, Profile, and Brief, and five databases, Places, Stops, Threads, Media, and Journal.
+- Create one trip page with three pages, Brief, Itinerary, and Trip profile, and five databases, Threads, Stops, Places, Media, and Journal.
+- Arrange the trip page once everything is in it, because Notion lists items in the order they were made. Put one line of introduction at the top, then the three pages in the order above, a divider, and the five databases in the order above. When you move an item, keep its exact link or tag from the page, and never remove or recreate one to reorder it.
 - Relate Places to Stops and Threads, and relate Media and Journal to Stops, Places, and Threads. Allow many on both sides.
 - Make each journal entry its own page, with a title, a date, and the traveler's words in the body.
 - Keep a visit's date and its start time apart: a date property without a time, and "Start time" as text. Notion converts times to the reader's time zone, so a 9:00 visit would show the wrong hour abroad.

@@ -69,7 +69,7 @@ If the trip's home is a page they can open while you work, such as Notion, do th
 
 1. Settle on the home first: find the tools for it, and check that you can edit a page there after you create it. Then create only the trip page and the brief, once, with the brief's headings and a line at the top saying that it is being written.
 2. Stop using tools and send them a message with the link, before any research. Without it, they cannot know there is anything to watch. Example: "Your brief is here: [Oaxaca brief](link). Open it now to read each section as I write it. The text comes first, then threads, books and films, pictures, and a map."
-3. Create the rest of the trip repository after the text of the brief is saved.
+3. Create the rest of the trip repository after the text of the brief is saved, then arrange the trip page.
 
 Otherwise, create the whole trip repository now. In the profile, save only what they have told you, including their answers to the welcome; trip-planner completes it.
 
