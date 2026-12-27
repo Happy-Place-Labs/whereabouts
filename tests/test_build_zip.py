@@ -1,3 +1,4 @@
+import json
 import sys
 import tempfile
 import unittest
@@ -20,7 +21,9 @@ class BuildZipTest(unittest.TestCase):
             self.assertEqual(first, path.read_bytes())
             with zipfile.ZipFile(path) as archive:
                 names = archive.namelist()
+                interface = json.loads(archive.read("plugin.json"))["extensions"]["com.openai"]["interface"]
         self.assertIn(".claude-plugin/plugin.json", names)
+        self.assertIn(interface["logo"].removeprefix("./"), names)
         for skill in ("place-briefing", "trip-planner", "field-companion"):
             self.assertIn(f"skills/{skill}/SKILL.md", names)
         for name in names:
