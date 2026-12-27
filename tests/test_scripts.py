@@ -157,6 +157,12 @@ class ItineraryTest(TripCase):
         self.assertNotIn("Fixed plans", candidasa)
         self.assertNotIn("Route for the day", candidasa)
 
+    def test_stops_without_dates_come_last(self):
+        self.change("stops", "ubud", arrive="", depart="", status="idea")
+        page = self.page()
+        self.assertGreater(page.index('<h2 id="ubud"'), page.index('<h2 id="candidasa"'))
+        self.assertIn("dates open", page)
+
     def test_escaping_and_unsafe_links(self):
         self.change("places", "tirta-empul", name="<script>x</script>", link="javascript:alert(1)")
         page = self.page()

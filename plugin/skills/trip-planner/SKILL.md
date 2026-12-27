@@ -35,9 +35,9 @@ Read the profile first, and skip what is already answered. For a narrow request,
 
 Begin with the third round of questions:
 
-- How planned should it be? Open, with a list to choose from each day; anchored, with one or two fixed things on some days; or scheduled, with set times.
+- How planned should it be? Offer all four: spontaneous, with a place to start, then ideas for where to go next; open, with every place to stay chosen and a list to choose from each day; anchored, with one or two fixed things on some days; or scheduled, with set times.
 - How energetic? Relaxed, balanced, or full days. If people in the group differ, let them say so.
-- How many home bases, with day trips from each? Offer numbers that suit the regions they chose, and the length of the trip if you know it, and say what each would mean.
+- How many home bases, with day trips from each? Offer numbers that suit the regions they chose, and the length of the trip if you know it, and say what each would mean. Include "Decide as I go".
 
 In the same message, ask in words how many nights they have, if you do not know, and whether there is anything about food, health, access, or budget to plan around. Then propose routes. Ask about the rest below only when the answer would change what you do next:
 
@@ -49,9 +49,11 @@ In the same message, ask in words how many nights they have, if you do not know,
 
 Propose two or three routes. For each, give the nights per stop, the reason for each stop, and the hardest travel day, with travel times you have looked up. Prefer fewer moves unless told otherwise. Save the chosen route as stops. If you draft days before they choose, say which route you used, and keep its stops shortlisted until they agree.
 
+If they want the trip spontaneous, or to decide as they go, do not propose full routes. Choose one good first base with them and save it as a stop with its dates. Then save two to four places they could go next as stops with the status idea and no dates. In each one's purpose, say what it is like, who it suits, and how long it takes to get there from the first base and the others, with times you have looked up. Say plainly if beds, buses, or permits sell out on their dates, name what is worth booking ahead, and leave the choice to them. Remind them of any fixed return, and which places are close enough to it for a last night.
+
 In each stop's purpose, write a short introduction of three or four sentences: where it sits in the region, what makes it different from the other stops, and which threads they can follow there. Draw on the brief, and look up what it does not cover. Do not rewrite the brief to match the route.
 
-Then shortlist up to five places to stay per stop, judged against the profile.
+Then shortlist up to five places to stay per stop, or for the first base only if the trip is spontaneous, judged against the profile.
 
 - Show where each rating or review came from.
 - Do not let a booking site's ranking stand in for a recommendation.
@@ -63,6 +65,7 @@ Gather more options than there is time for. Link an option to a thread when the 
 
 Shape the stop by its firmness:
 
+- Spontaneous trips: treat the first base as open. For each place they could go next, save only a few highlights until they choose it. Then give it dates, set it to planned, and fill it like any other stop.
 - Open: lodging, plus a menu of options grouped by area and effort. No daily schedule.
 - Anchored: one or two fixed things on some days. The rest stays a menu.
 - Scheduled: a sequence for each day, with times, travel, and meals.

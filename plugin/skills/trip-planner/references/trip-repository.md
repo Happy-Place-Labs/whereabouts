@@ -42,7 +42,7 @@ media angle: factual, creative, mythic
 media when: before, during, after
 media status: suggested, saved, started, finished, skipped
 
-A place is anything that can be a pin. A stop is where they sleep. A thread is a theme that links places. One place can belong to several stops and threads. Set booked only on the traveler's word or a confirmation.
+A place is anything that can be a pin. A stop is where they sleep. A stop with the status idea and no dates is somewhere they might go next. A thread is a theme that links places. One place can belong to several stops and threads. Set booked only on the traveler's word or a confirmation.
 
 ## In Notion
 

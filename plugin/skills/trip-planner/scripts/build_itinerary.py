@@ -34,6 +34,11 @@ def day_label(value):
     return f"{day:%a} {day.day} {day:%b}" if day else value
 
 
+def stop_dates(stop):
+    days = [day_label(d) for d in (stop["arrive"], stop["depart"]) if d]
+    return " to ".join(days) or "dates open"
+
+
 def link(url, label):
     if not re.match(r"https?://", url or ""):
         return text(label)
@@ -95,7 +100,7 @@ def stop_section(stop, tables, private):
             if stop["id"] in split(p["stop_ids"]) and p["status"] != "skipped"
             and p["id"] != stop["lodging_id"]]
     out = [f'<h2 id="{escape(stop["id"])}">{text(stop["name"])}</h2>',
-           f'<p class="meta">{text(day_label(stop["arrive"]))} to {text(day_label(stop["depart"]))}'
+           f'<p class="meta">{text(stop_dates(stop))}'
            f' · {text(stop["firmness"] or "open")}</p>']
     if stop["purpose"]:
         out.append(f"<p>{text(stop['purpose'])}</p>")
@@ -148,7 +153,7 @@ def build(folder, private=False, today=None):
     title = re.search(r"^# (.+)$", profile, re.M)
     title = title.group(1) if title else folder.resolve().name
     stops = sorted((s for s in tables["stops"] if s["status"] != "skipped"),
-                   key=lambda s: (s["arrive"], int(s["order"]) if s["order"].isdigit() else 999))
+                   key=lambda s: (not s["arrive"], s["arrive"], int(s["order"]) if s["order"].isdigit() else 999))
     places = {p["id"]: p for p in tables["places"]}
 
     body = [f"<h1>{text(title)}</h1>",
@@ -156,7 +161,7 @@ def build(folder, private=False, today=None):
     if stops:
         rows = "".join(
             f'<tr><td><a href="#{escape(s["id"])}">{text(s["name"])}</a></td>'
-            f"<td>{text(day_label(s['arrive']))} to {text(day_label(s['depart']))}</td>"
+            f"<td>{text(stop_dates(s))}</td>"
             f"<td>{text(places.get(s['lodging_id'], {}).get('name', 'not chosen'))}</td></tr>"
             for s in stops)
         body.append(f"<table><tr><th>Stop</th><th>Dates</th><th>Lodging</th></tr>{rows}</table>")

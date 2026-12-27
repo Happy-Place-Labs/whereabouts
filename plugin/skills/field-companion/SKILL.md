@@ -54,6 +54,8 @@ If you do not know their energy and time, ask. Then offer:
 
 Include a map link for each place. Check hours, weather, and hazards, or say they are unchecked. Rest is a complete answer. For a quiet evening or a travel day, you may suggest one item from the media list instead, starting with those linked to this stop.
 
+If they are deciding where to go next, compare the stops saved as ideas by distance, weather, and mood, and check that there is somewhere to stay. When they choose, continue with trip-planner to add it.
+
 When they tell you they did or skipped something, update that place's status.
 
 ## 4. Keep the journal
