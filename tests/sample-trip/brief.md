@@ -135,12 +135,6 @@ Bali's sandy shores [wore back by more than a metre a year](https://news.mongaba
 - **The Badung River in central Denpasar**. Look at the walls that hold it and what floats past.
 - **The edge of Ubud**, on the southern slopes. Notice whether the canals still run past the new villas.
 
-**Ways to give back**
-
-- **Clean a river.** Sungai Watch holds [community cleanups that visitors can join](https://www.noonsite.com/news/indonesia-cleaning-balis-waterways-one-river-at-a-time/). Check its calendar before you go.
-- **Help a reef.** [Livingseas](https://livingseasfoundation.org/), a dive center at Padangbai in the east, takes snorkelers and divers to help restore coral.
-- **Pick up as you walk.** Carry a bag, and fill it with trash from a beach or trail.
-
 ## Being a good guest
 
 Tourism pays for many Balinese livelihoods. It also raises the price of land, fills the roads, and uses water that neighbors need. A few habits make a real difference.
@@ -152,6 +146,12 @@ Tourism pays for many Balinese livelihoods. It also raises the price of land, fi
 - **With your money**, choose places that Balinese people own. [JED](https://jed.or.id/), a network run by villages, arranges visits to Sibetan and Tenganan with at least three days' notice.
 - **With water and waste**, take short showers and carry a bottle to refill. Single-use plastic bags, straws, and bottles are against the visitor rules.
 - **On a motorbike**, you need a proper license and a helmet. Without them, your insurance may not cover an accident.
+
+**Ways to give back**
+
+- **Clean a river.** Sungai Watch holds [community cleanups that visitors can join](https://www.noonsite.com/news/indonesia-cleaning-balis-waterways-one-river-at-a-time/). Check its calendar before you go.
+- **Help a reef.** [Livingseas](https://livingseasfoundation.org/), a dive center at Padangbai in the east, takes snorkelers and divers to help restore coral.
+- **Pick up as you walk.** Carry a bag, and fill it with trash from a beach or trail.
 
 ## Lenses to explore
 
