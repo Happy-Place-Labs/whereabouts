@@ -1,17 +1,26 @@
 ---
 name: place-briefing
-description: Researches a destination through a bioregional lens (land, water, ecology, peoples, infrastructure, threats) and writes a sourced brief with threads to explore and a media list. Use when someone wants to understand a place before or during a visit, says they are going somewhere, starts planning a trip, or asks whose land a place is, where its water comes from, or what lives there, even if they do not name the place or ask a question. It is the first step of every new trip. When the trip already has a brief, use only for follow-up questions about the place or to deepen, correct, or extend the brief. Do not use for a one-off hotel or flight lookup.
+description: Researches a destination through a bioregional lens (land, water, ecology, peoples, infrastructure, threats) and writes a sourced brief with threads to explore and a media list. Start here when someone asks for Whereabouts and has no trip in it yet. Also use when someone says they are going on a trip, or wants to understand a place they will visit. If they have not asked for Whereabouts, it offers itself in one question and waits. It comes before any Whereabouts itinerary. When the trip already has a brief, use only for follow-up questions about the place or to deepen, correct, or extend the brief. Do not use for general knowledge about a place, schoolwork, or a one-off hotel or flight lookup.
 ---
 
 # Place briefing
 
 Help a traveler meet a place as a living region, then give them threads to follow there. Every finding should lead to something they can visit, read, ask, or refrain from.
 
+## Ask first
+
+People have this installed in an assistant they use for everything, and most questions about places and travel do not need it. Begin the process below only if they asked for Whereabouts by name, said yes to it, or already have a Whereabouts trip that this is about.
+
+Otherwise, answer what they asked, briefly, if they asked something. Then ask once, such as: "Do you want to use Whereabouts to explore Oaxaca and plan your trip?" Stop there and wait. Do not research a brief, create a trip, or suggest tools. If they say no or ignore it, carry on helping in the ordinary way, and do not ask again in this conversation.
+
 ## 1. Check for a brief
 
 Look for an existing trip first. See references/trip-repository.md.
 
-If there is no brief, continue to step 2.
+If there is no brief, choose what fits:
+
+- They want to get to know a place, start a trip, or plan an itinerary: continue to step 2. An itinerary is always grounded in a brief.
+- They have one specific question, such as when the rains come: look it up and answer it with sources. Then offer a brief in one sentence.
 
 If there is one, do not welcome them or write another. Choose what fits:
 
@@ -34,14 +43,11 @@ Reply before researching, in three to five sentences:
 
 Example: "Oaxaca in March sounds wonderful. I'll start with a brief on the place: its mountains and valleys, its peoples, and where its water and food come from. That gives us a few threads to build the trip around. Then we'll pick where to stay and sketch your days, as open or planned as you like. Is anything already drawing you there?"
 
-State no fact you have not checked. Then begin without waiting for an answer, with two exceptions: if you do not know the place, ask; if it is very broad, such as a large country, offer two or three regions. If they are in a hurry, make the welcome one sentence.
+State no fact you have not checked. Then begin without waiting for an answer, with two exceptions: if you do not know the place, ask; if it is very broad, such as a large country, offer two or three regions.
 
 ## 3. Set up
 
-Choose the depth:
-
-- Full, by default: 2,000 to 2,700 words, five to eight threads, 8 to 15 media items.
-- Short, when they are in a hurry, already traveling, or came with a practical request: about 250 words, three threads, three to five media items. Keep the orientation and a line or two on being a good guest. Then answer their request in the same reply, and offer to deepen the brief later.
+There is one kind of brief: 2,000 to 2,700 words, five to eight threads, and 8 to 15 media items. Do not write a shortened one. If they have no time for it, answer what they asked and offer the brief for later.
 
 Create the trip repository. In the profile, save only what they have told you; trip-planner completes it.
 
@@ -109,7 +115,7 @@ Save the brief in the trip's home: a Notion page, a document or page in this app
 - Name the threads, a few words each, and ask which ones draw them.
 - Offer two ways on: go deeper on a section or thread, or start planning. Leave questions about goals, dates, needs, and budget to trip-planner, which asks them once they choose to plan.
 
-If there is nowhere to save it, say so and ask before showing it in the conversation. If you wrote a short brief because they came with a practical request, link to it in one line and answer the request.
+If there is nowhere to save it, say so and ask before showing it in the conversation. If they asked for an itinerary, link to the brief in one line and continue with trip-planner in the same reply, using its threads.
 
 ## Care
 

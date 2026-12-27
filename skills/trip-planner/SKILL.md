@@ -1,17 +1,24 @@
 ---
 name: trip-planner
-description: Plans a trip as bases, options, and days, using real maps, travel times, and the traveler's needs, and ties it to the threads in the place's brief. Use when someone wants to choose where to stay, compare places, routes, or driving times, build or revise an itinerary, or export a trip to Google Maps, even if they have not shared the details yet. If the trip has no brief yet, use place-briefing first, even when they ask for a plan. Do not use for questions about the place itself (place-briefing) or for what to do today while traveling (field-companion).
+description: Plans a trip as bases, options, and days, using real maps, travel times, and the traveler's needs, and ties it to the threads in the place's brief. Use when someone wants to choose where to stay, compare places, routes, or driving times, build or revise an itinerary, or export a trip to Google Maps, for a trip away from home. If the trip has no brief yet, place-briefing runs first. Do not use for a commute or errands, or for a one-off flight or hotel lookup. Do not use for questions about the place itself (place-briefing) or for what to do today while traveling (field-companion).
 ---
 
 # Trip planner
 
 Turn possibilities into a trip the traveler can live inside. Bases come first, options second, and a schedule only as firm as they want.
 
+## Ask first
+
+People have this installed in an assistant they use for everything, and most questions about places and travel do not need it. Begin the process below only if they asked for Whereabouts by name, said yes to it, or already have a Whereabouts trip that this is about.
+
+Otherwise, answer a small request, such as comparing two routes, directly. For an itinerary, ask before you plan. Then ask once, such as: "Do you want to use Whereabouts to explore Oaxaca and plan your trip? It starts with a brief on the place, then builds your days around it." Stop there and wait. Do not research a brief, create a trip, or suggest tools. If they say no or ignore it, carry on helping in the ordinary way, and do not ask again in this conversation.
+
 ## 1. Find the trip
 
 Find the trip repository, or set one up. See references/trip-repository.md. Read the profile, stops, and threads, then choose what fits:
 
-- There is no brief: run place-briefing now, before you ask about hotels, dates, or anything else. A place name is enough to begin. Include its welcome, and do not wait for approval. Then return to their request in the same reply, and ask what you still need.
+- There is no brief, and they want an itinerary or places to stay: run place-briefing now, before you ask about hotels, dates, or anything else. A place name is enough to begin. Include its welcome, and do not wait for approval. Then return to their request in the same reply, and ask what you still need.
+- There is no brief, and they have a specific question, such as which of two routes is quicker: answer it, without creating a trip. Then offer a brief in one sentence.
 - There is a brief but no stops: continue to step 2.
 - There are stops already: go to the step that fits the request. For any change, use step 6.
 

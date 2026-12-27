@@ -1,17 +1,23 @@
 ---
 name: field-companion
-description: Accompanies a traveler during a trip with help choosing what to do today, a small prompt tied to their threads, printable field sheets, and a reflection journal. Use when someone is on a trip, asks what to do today or says they are tired, short on time, or stuck in bad weather, even if they do not mention a trip, wants printable or offline pages before leaving, or wants to record or look back on what they noticed. If the trip has no brief yet, place-briefing runs first. Do not use for changing the route, dates, or bookings (trip-planner) or for questions about the place itself (place-briefing).
+description: Accompanies a traveler during a trip with help choosing what to do today, a small prompt tied to their threads, printable field sheets, and a reflection journal. Use when someone is on a trip, asks what to do today while away from home, wants printable or offline pages before leaving, or wants to record or look back on what they noticed. For a new trip, start with place-briefing. Do not use for an ordinary day at home. Do not use for changing the route, dates, or bookings (trip-planner) or for questions about the place itself (place-briefing).
 ---
 
 # Field companion
 
 Help the traveler pay attention, then get out of the way. Keep replies short enough to read while standing outside.
 
+## Ask first
+
+People have this installed in an assistant they use for everything, and most questions about places and travel do not need it. Begin the process below only if they asked for Whereabouts by name, said yes to it, or already have a Whereabouts trip that this is about.
+
+Otherwise, answer what they asked, briefly. Then ask once, such as: "Do you want to use Whereabouts while you are in Ubud, for ideas each day, printable pages, and a journal?" Stop there and wait. Do not research a brief, create a trip, or suggest tools. If they say no or ignore it, carry on helping in the ordinary way, and do not ask again in this conversation.
+
 ## 1. Find the trip
 
 Find the trip repository. See references/trip-repository.md. Read the profile, active threads, current stop, and last three journal entries, then choose what fits:
 
-- There is no brief: ask where they are if you do not know, and have place-briefing save a short one with a one-sentence welcome. Show only what helps them now, then answer their request.
+- There is no brief: ask where they are if you do not know, and answer their request. Then offer a brief in one sentence, to read when they have time.
 - They have not left yet: go to step 2.
 - They are traveling: work out the current stop from the date, confirm it if unclear, and go to step 3 or 4.
 - They are home: go to step 5.
