@@ -2,6 +2,8 @@
 
 Write for a curious friend who has never been there and does not know the names. They should be able to picture the place, follow how it came to be, and know where to stand to see it. If a paragraph would be true of ten other places, it is not finished.
 
+A brief is an orientation that sparks curiosity, not an encyclopedia. Tell each lens in two to four short paragraphs, built around the few facts that change how someone sees the place. Leave the rest for their questions. Make it shorter by choosing less, never by clipping sentences into notes.
+
 ## Rules
 
 1. **Write full sentences and tell what happened.** Say what came first, what it caused, and what remains. Do not write notes with labels, such as "Water:" or "See it:", or lists of facts run together with semicolons.
@@ -28,7 +30,7 @@ Place each one beside the point it explains. There is no separate media section 
 
 ## Where to witness
 
-End each lens section with two to four places, under the heading "Where to witness". Give each a sentence or two: where it is, what to look for, and anything to know before going.
+End each lens section with two or three places, under the heading "Where to witness". Give each a sentence or two: where it is, what to look for, and anything to know before going.
 
 ## Before and after
 

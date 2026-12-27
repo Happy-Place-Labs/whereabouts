@@ -39,7 +39,7 @@ State no fact you have not checked. Then begin without waiting for an answer, wi
 
 Choose the depth:
 
-- Full, by default: 2,500 to 4,000 words, five to eight threads, 8 to 15 media items.
+- Full, by default: 2,000 to 2,700 words, five to eight threads, 8 to 15 media items.
 - Short, when they are in a hurry, already traveling, or came with a practical request: about 250 words, three threads, three to five media items. Keep the orientation and a line or two on being a good guest. Then answer their request in the same reply, and offer to deepen the brief later.
 
 Create the trip repository. In the profile, save only what they have told you; trip-planner completes it.
