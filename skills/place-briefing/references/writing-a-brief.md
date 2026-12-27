@@ -2,7 +2,7 @@
 
 Write for a curious friend who has never been there and does not know the names. They should be able to picture the place, follow how it came to be, and know where to stand to see it. If a paragraph would be true of ten other places, it is not finished.
 
-A brief is an orientation that sparks curiosity, not an encyclopedia. Tell each lens in two to four short paragraphs, built around the few facts that change how someone sees the place. Leave the rest for their questions. Make it shorter by choosing less, never by clipping sentences into notes.
+A brief is an orientation that sparks curiosity, not an encyclopedia. Tell each lens in no more than 300 words, not counting captions and places to witness, built around the few facts that change how someone sees the place. Leave the rest for their questions. Make it shorter by choosing less, never by clipping sentences into notes.
 
 ## Rules
 
