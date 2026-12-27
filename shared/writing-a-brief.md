@@ -32,7 +32,7 @@ Place each one beside the point it explains. There is no separate media section 
 
 ## Where to witness
 
-End each lens section with two or three places, under the heading "Where to witness". Give each a sentence or two: where it is, what to look for, and anything to know before going.
+End each lens section with two or three places, under the heading "Where to witness". Give each no more than about 25 words: where it is, what to look for, and anything to know before going.
 
 ## Before and after
 
@@ -54,7 +54,7 @@ This gives labels instead of sentences, assumes the reader knows what a kettle p
 >
 > **Where to witness**
 >
-> - **A kettle pond in Nickerson State Park**, on the inner arm of the Cape. Notice that no stream runs in or out: the surface of the pond is the top of the groundwater.
+> - **A kettle pond in Nickerson State Park**, on the inner arm of the Cape. No stream runs in or out, because the pond is the top of the groundwater.
 > - **Mashpee**, on the southern side. Look for the museum the tribe runs, and check its opening days first.
 
 A finished brief would also link each claim to its source.

@@ -47,8 +47,8 @@ This close to the equator it is always warm, and the wind makes the seasons. Fro
 
 **Where to witness**
 
-- **The caldera rim at Kintamani**, in the highlands. You can see the outer wall, the younger cone, the lake, and the black lava in one view. Mornings are usually clearer.
-- **The cliffs at Uluwatu**, on the Bukit. Look at the pale rock where the surf cuts into it, and remember that it grew under the sea.
+- **The caldera rim at Kintamani**, in the highlands. Go in the morning, when you are likeliest to see the cone, the lake, and the black lava.
+- **The cliffs at Uluwatu**, on the Bukit. Look at the pale rock above the surf, which grew under the sea.
 
 ## Ecology
 
@@ -64,9 +64,9 @@ The ash and rain that fed the forest also feed crops. Farmers turned the wet slo
 
 **Where to witness**
 
-- **West Bali National Park**, in the northwest. Walk from dry savanna to mangroves, and ask how the release of Bali starlings is going.
-- **Bali Botanic Garden at Bedugul**, in the highlands. It is an easy introduction to mountain plants and stands beside native forest.
-- **The salak gardens of Sibetan**, a village in the east. Go with a grower, who can let you taste the different varieties.
+- **West Bali National Park**, in the northwest. Walk from dry savanna to mangroves, and ask about the Bali starlings.
+- **Bali Botanic Garden at Bedugul**, in the highlands. See mountain plants beside native forest.
+- **The salak gardens of Sibetan**, a village in the east. Go with a grower, and taste the different varieties.
 
 ## Social history
 
@@ -82,10 +82,10 @@ The dictatorship that followed built mass tourism. In 1971 Balinese leaders argu
 
 **Where to witness**
 
-- **The rice terraces of Jatiluwih**, on the southern slopes north of Tabanan. Follow a canal along the fields, and look for the small shrines where subak members leave offerings.
-- **Pura Ulun Danu Batur**, on the caldera rim in the highlands. This is the temple of [Dewi Danu, the lake goddess](https://en.wikipedia.org/wiki/Pura_Ulun_Danu_Batur), whom farmers thank for their water.
-- **Tenganan Pegringsingan**, a village in the hills near the south coast of the east. Its weavers make *geringsing*, a cloth whose threads are patterned with dye before weaving begins. Buy from a weaver, and ask how it is done.
-- **The Bali Museum and Puputan Square**, side by side in central Denpasar. The museum holds stone coffins from before Hinduism, and the square marks where the court of Badung died in 1906.
+- **The rice terraces of Jatiluwih**, on the southern slopes. Follow a canal, and look for the small shrines of the subak.
+- **Pura Ulun Danu Batur**, on the caldera rim. Farmers come here to thank [the lake goddess](https://en.wikipedia.org/wiki/Pura_Ulun_Danu_Batur) for their water.
+- **Tenganan Pegringsingan**, a village in the east. Ask a weaver how the threads of *geringsing* cloth are dyed before weaving.
+- **The Bali Museum and Puputan Square**, in central Denpasar. See stone coffins from before Hinduism, and stand where the court of Badung died in 1906.
 
 ## Infrastructure
 
@@ -103,9 +103,9 @@ The dictatorship that followed built mass tourism. In 1971 Balinese leaders argu
 
 **Where to witness**
 
-- **Badung Market, Denpasar**, in the southern lowlands. Go early in the morning and ask sellers where the vegetables were grown.
-- **Tirta Empul**, a temple north of Ubud [built around a spring](https://en.wikipedia.org/wiki/Tirta_Empul). Balinese families come to purify themselves in the water. Watch quietly, and ask before joining.
-- **Wherever you stay**. Ask where the water comes from and what happens to the food scraps.
+- **Badung Market, Denpasar**. Go early, and ask sellers where the vegetables were grown.
+- **Tirta Empul**, a temple [built around a spring](https://en.wikipedia.org/wiki/Tirta_Empul) north of Ubud. Watch quietly as families purify themselves, and ask before joining.
+- **Wherever you stay**. Ask where the water comes from and where the food scraps go.
 
 ## Threats and responses
 
@@ -131,9 +131,9 @@ Bali's sandy shores [wore back by more than a metre a year](https://news.mongaba
 
 **Where to witness**
 
-- **The shore at Candidasa**, in the east. Walk along the stone barriers at low tide and look for where sand has collected and where it has not.
-- **The Badung River in central Denpasar**, in the southern lowlands. Walk beside it near the market, and look at the walls that hold it and what floats past.
-- **The edge of Ubud**, on the southern slopes. New villas and working rice fields stand side by side. Notice whether the canals still run past the buildings.
+- **The shore at Candidasa**, in the east. At low tide, see where the stone barriers have collected sand and where they have not.
+- **The Badung River in central Denpasar**. Look at the walls that hold it and what floats past.
+- **The edge of Ubud**, on the southern slopes. Notice whether the canals still run past the new villas.
 
 ## Being a good guest
 
