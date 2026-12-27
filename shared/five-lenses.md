@@ -11,7 +11,7 @@ Use these regions to situate every place named later.
 ## Biophysical history
 What geological and ecological processes shaped this place? What is the climate like?
 Begin with the larger formation the place belongs to, such as an island chain, a mountain range, or a river basin, and how that formed. Then turn to the place itself.
-Connect the land to the climate. Explain briefly how latitude, sea, wind, and mountains create the seasons and the wet and dry sides, and how each part of the year feels. Do not only list the weather. Then say briefly when people prefer to come, and why.
+Connect the land to the climate. Explain briefly how latitude, sea, wind, and mountains create the seasons and the wet and dry sides, and how each part of the year feels. Do not only list the weather. Then say when people prefer to come, and why. Do all of this in one paragraph of four or five sentences.
 Look for: how the land formed, in order, and the shape that left; volcanoes, glaciers, soils, coasts; the watershed from source to mouth; the seasons, and what each one offers a visitor.
 
 ## Ecology

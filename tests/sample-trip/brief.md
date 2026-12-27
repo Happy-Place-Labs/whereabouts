@@ -43,9 +43,7 @@ The mountains give and take. Ash makes the soil fertile. But Batur is what remai
 
 The deep channel to the east divides the living world too. When ice ages lowered the sea, Asian animals could walk as far as Bali, but not to Lombok. This is part of the [Wallace Line](https://en.wikipedia.org/wiki/Wallace_Line), where the wildlife of Asia begins to give way to that of Australia.
 
-Bali is so close to the equator that it stays warm all year, so its seasons come from the wind. From about October to April, [monsoon winds](https://en.wikipedia.org/wiki/Climate_of_Indonesia) blow from the northwest, heavy with water from warm seas, and bring the rain. Then the wind turns and brings drier air from Australia. The volcanoes decide where much of the rain falls. They push damp air upward, where it cools into cloud, so the highlands can be misty and wet while the low coasts beyond them are parched.
-
-Each part of the year shows you a different island. The rainy months bring full rivers, afternoon downpours, and fewer visitors. As the rain eases, from April to June, the land is still green and the skies are clearing, which is why [many people like this time best](https://www.roughguides.com/indonesia/best-time-to-visit-bali/). July and August are dry, breezy, and the most crowded. By September the crowds thin, and the dry coasts have turned brown.
+This close to the equator it is always warm, and the wind makes the seasons. From about October to April, [the monsoon](https://en.wikipedia.org/wiki/Climate_of_Indonesia) brings rain from the northwest, and the volcanoes catch much of it. Then the wind turns and blows dry from Australia. Many people like [April to June](https://www.roughguides.com/indonesia/best-time-to-visit-bali/) best, when the skies have cleared, the land is still green, and the crowds of July and August have not arrived.
 
 **Where to witness**
 
