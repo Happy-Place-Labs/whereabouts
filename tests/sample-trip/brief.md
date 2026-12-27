@@ -25,7 +25,9 @@ It helps to think of the island as six regions:
 
 ## Biophysical history
 
-Bali was built where one plate of the Earth's crust slides beneath another. As the sea floor was squeezed, old coral reefs were lifted out of the water. They became [the pale limestone of the Bukit](https://en.wikipedia.org/wiki/History_of_Bali), where the cliffs at Uluwatu are made of ancient seabed. Farther north, the same collision melted rock below the surface, and it rose to form a line of volcanoes. The oldest are in the west, where the mountains are worn into ridges. The youngest, Batur and Agung, are in the east and still active.
+Bali is one link in a chain of volcanic islands that curves from Sumatra through Java, Bali, and Lombok to Flores and beyond. The chain runs beside a deep trench in the Indian Ocean, where [the sea floor slides beneath the edge of Asia](https://en.wikipedia.org/wiki/Sunda_Arc). As it sinks, it releases water into the hot rock above, which helps that rock melt. The melt rises, and over millions of years it has built a long line of volcanoes, many of them now islands. The sea floor is still sinking, so the chain still shakes and erupts.
+
+On Bali, the same collision lifted old coral reefs out of the water. They became [the pale limestone of the Bukit](https://en.wikipedia.org/wiki/History_of_Bali), where the cliffs at Uluwatu are made of ancient seabed. The volcanoes rose farther north. The oldest are in the west, where the mountains are worn into ridges. The youngest, Batur and Agung, are in the east and still active.
 
 Batur was once a much larger mountain. About [29,000 years ago](https://en.wikipedia.org/wiki/Mount_Batur) a huge eruption emptied the chamber beneath it and the summit fell in, leaving a basin so wide that a lake, a younger volcano, and several villages now fit inside it. A second collapse followed inside the first. Since then a new cone has grown in the middle and Lake Batur has filled one side. When you stand on the rim, you are standing on the edge of the missing mountain.
 

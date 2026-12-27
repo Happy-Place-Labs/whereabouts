@@ -10,6 +10,7 @@ Use these regions to situate every place named later.
 
 ## Biophysical history
 What geological and ecological processes shaped this place? What is the climate like?
+Begin with the larger formation the place belongs to, such as an island chain, a mountain range, or a river basin, and how that formed. Then turn to the place itself.
 Look for: how the land formed, in order, and the shape that left; volcanoes, glaciers, soils, coasts; the watershed from source to mouth; the seasons, and what they will be like during the visit.
 
 ## Ecology
