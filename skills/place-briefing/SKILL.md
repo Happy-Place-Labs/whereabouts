@@ -39,9 +39,9 @@ Reply before researching, in three to five sentences:
 - Say what comes after: choosing threads, then bases and an itinerary as loose or firm as they like, then field notes for the trip itself.
 - If they asked for something specific, say when they will get it.
 - Ask at most one question that would change the brief.
-- If Notion would help and is not connected, offer it in one last sentence, and say the brief will go somewhere else meanwhile.
+- If Notion is not connected and they have not declined it, offer it in one last sentence, and say where the brief will go meanwhile.
 
-Example: "Oaxaca in March sounds wonderful. I'll start with a brief on the place: its mountains and valleys, its peoples, and where its water and food come from. That gives us a few threads to build the trip around. Then we'll pick where to stay and sketch your days, as open or planned as you like. Is anything already drawing you there?"
+Example: "Oaxaca in March sounds wonderful. I'll start with a brief on the place: its mountains and valleys, its peoples, and where its water and food come from. That gives us a few threads to build the trip around. Then we'll pick where to stay and sketch your days, as open or planned as you like. Is anything already drawing you there? If you'd like the trip kept in Notion, where you can browse and edit it, connect it any time; I'll save it as files for now."
 
 State no fact you have not checked. Then begin without waiting for an answer, with two exceptions: if you do not know the place, ask; if it is very broad, such as a large country, offer two or three regions.
 
@@ -61,7 +61,7 @@ Check which tools are connected and use them. See references/tools-and-fallbacks
 
 Read references/five-lenses.md for what to find out in each section. Work at the scale of the watershed or landform, and cover every main region.
 
-- Look up anything you would state as a fact. Prefer local, Indigenous, scientific, and government sources over travel listicles.
+- Look up anything you would state as a fact. Prefer local, Indigenous, scientific, and government sources over travel listicles. Use an encyclopedia to find better sources, and cite it only for plain facts such as location or dates.
 - Record a source for each claim, and the date checked for anything that changes.
 - Name peoples specifically, and in the present tense where they are present. Where accounts conflict, say so and say whose account it is.
 - Open the pages you rely on. A search summary is a lead, not a source.

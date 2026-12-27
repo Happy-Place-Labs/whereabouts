@@ -22,7 +22,7 @@ Find the trip repository, or set one up. See references/trip-repository.md. Read
 - There is a brief but no stops: continue to step 2.
 - There are stops already: go to the step that fits the request. For any change, use step 6.
 
-Check which tools are connected and use them. Suggest missing ones once, in a single message that says what each adds, and start without waiting. See references/tools-and-fallbacks.md.
+Check which tools are connected and use them. If any are missing and have not been offered, end your first planning reply with one or two sentences that offer them and say what each adds. Start without waiting. See references/tools-and-fallbacks.md.
 
 - Notion: holds the trip as linked databases with map views. Fallback: files in a connected folder or project, then a page in this app, then downloads.
 - Mapbox: shows places on an interactive map, and gives routes, travel times, and stop order. Fallback: Google Maps directions links, with no times stated.
@@ -42,7 +42,7 @@ Ask a few questions at a time, and skip what is already answered. For a narrow r
 
 ## 3. Choose bases
 
-Propose two or three routes. For each, give the nights per stop, the reason for each stop, and the hardest travel day, with travel times you have looked up. Prefer fewer moves unless told otherwise. Save the chosen route as stops.
+Propose two or three routes. For each, give the nights per stop, the reason for each stop, and the hardest travel day, with travel times you have looked up. Prefer fewer moves unless told otherwise. Save the chosen route as stops. If you draft days before they choose, say which route you used, and keep its stops shortlisted until they agree.
 
 In each stop's purpose, write a short introduction of three or four sentences: where it sits in the region, what makes it different from the other stops, and which threads they can follow there. Draw on the brief, and look up what it does not cover. Do not rewrite the brief to match the route.
 
@@ -54,7 +54,7 @@ Then shortlist up to five places to stay per stop, judged against the profile.
 
 ## 4. Fill each stop
 
-Gather more options than there is time for. Link an option to a thread when the link is real; rest, food, and fun need no thread. For each, save coordinates, effort, rough duration, link, source, and date checked.
+Gather more options than there is time for. Link an option to a thread when the link is real; rest, food, and fun need no thread. For each, save coordinates, effort, rough duration, link, source, and date checked. Look the coordinates up, for lodging too, because a place without them cannot appear on a map. If you cannot find them, say which places are missing.
 
 Shape the stop by its firmness:
 
@@ -68,6 +68,8 @@ In every case:
 - Leave at least one half-day free in every three days, unless they decline.
 - When companions differ, plan a shared start or end and separate middles.
 - Link a few saved media items to the stop where they fit best, such as an album for a long drive or a film for a first evening. Show them in the itinerary as suggestions, without a time.
+
+When the records are in files, run scripts/check_trip.py, fix what it reports, and run scripts/build_itinerary.py. Link the traveler to the itinerary it makes.
 
 ## 5. Check on a map
 
@@ -96,7 +98,7 @@ Offer a Google Maps export when the bases settle, and again before departure.
 
 1. If the records are not in files, write a temporary copy in the file format.
 2. Run scripts/check_trip.py, and fix any errors in the original records.
-3. Run scripts/export_kml.py.
+3. Run scripts/export_kml.py. Write the files by hand only if you cannot run scripts, and take every pin from the records.
 4. Give them the import steps in references/maps.md, and say that later changes need a new export.
 
 ## Care

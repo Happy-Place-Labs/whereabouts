@@ -30,6 +30,8 @@ Use the tools that are already connected. Do not suggest new ones during a trip 
 
 ## 2. Make field sheets
 
+If they also ask for a map export or a change to the plan, use trip-planner for that part first.
+
 Before departure or on request, make one page per stop from assets/field-sheet.html. It must be useful on paper with no signal. Include:
 
 - lodging name, address, and dates

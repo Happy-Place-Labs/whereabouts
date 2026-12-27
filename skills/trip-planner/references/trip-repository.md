@@ -59,7 +59,7 @@ A place is anything that can be a pin. A stop is where they sleep. A thread is a
 
 ## In files
 
-Use assets/trip-template/. Records are CSV files with the field names above as headers. Separate several values in a cell with semicolons. Write dates as YYYY-MM-DD. The traveler reads itinerary.html, not the CSV files.
+Give each trip its own folder, named for the place, and copy assets/trip-template/ into it. Keep every file name as it is, because the scripts look for them. Records are CSV files with the field names above as headers. Separate several values in a cell with semicolons. Write dates as YYYY-MM-DD. The traveler reads itinerary.html, not the CSV files.
 
 ## Keep it in sync
 
