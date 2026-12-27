@@ -166,6 +166,23 @@ class ItineraryTest(TripCase):
         self.assertIn("A &amp; B, CC BY", page)
         self.assertNotIn("javascript:", page)
 
+    def test_layout_follows_structure(self):
+        self.change("places", "tirta-empul", date="", start_time="")
+        for firmness, title in (("open", "Things to do"), ("anchored", "If you feel like it"),
+                                ("scheduled", "Spare options")):
+            with self.subTest(firmness=firmness):
+                self.change("stops", "ubud", firmness=firmness)
+                ubud = self.page().split('<h2 id="ubud">')[1].split("<h2")[0]
+                self.assertIn(f"<h3>{title}</h3>", ubud)
+
+    def test_where_next(self):
+        self.assertNotIn("Where next?", self.page())
+        self.change("stops", "candidasa", status="idea", arrive="", depart="",
+                    getting_there="Two hours by car")
+        page = self.page()
+        self.assertIn("Two hours by car", page.split("<h2>Where next?</h2>")[1])
+        self.assertNotIn('<h2 id="candidasa">', page)
+
     def test_open_decisions_and_lodging_options(self):
         self.change("stops", "ubud", status="planned", lodging_id="")
         self.change("places", "sample-lodging-ubud", about="Beside a rice field",
@@ -211,7 +228,7 @@ class ItineraryTest(TripCase):
         self.assertIn("Ubud", self.page())
 
     def test_stops_without_dates_come_last(self):
-        self.change("stops", "ubud", arrive="", depart="", status="idea")
+        self.change("stops", "ubud", arrive="", depart="", status="planned")
         page = self.page()
         self.assertGreater(page.index('<h2 id="ubud"'), page.index('<h2 id="candidasa"'))
         self.assertIn("dates open", page)

@@ -10,7 +10,7 @@ from datetime import date, timedelta
 from pathlib import Path
 
 # added after the first release, so older trips may not have them
-OPTIONAL = {"about", "price", "rating", "region", "image", "image_credit"}
+OPTIONAL = {"about", "price", "rating", "region", "getting_there", "image", "image_credit"}
 DOCS = ("trip.md", "brief.md", "journal.md")
 
 COLUMNS = {
@@ -18,7 +18,7 @@ COLUMNS = {
               "day_order duration_min effort to_confirm link source checked_on notes "
               "about price rating image image_credit",
     "stops": "id order name arrive depart lat lng lodging_id firmness purpose status notes "
-             "region image image_credit",
+             "region getting_there image image_credit",
     "threads": "id title about question lenses origin status encounter relation sources",
     "media": "id title creator year kind angle thread_ids place_ids stop_ids why when status "
              "link checked_on",

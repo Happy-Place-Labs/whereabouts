@@ -61,7 +61,7 @@ Choose photos that show what it is like to be there, not only its most famous si
 
 Save each pitch as a stop with the status idea: the pitch as its purpose, with its region, coordinates, photo, and photo credit. A card with a photo and no pitch is not finished. Then show the stops in one place, using the first of these that works:
 
-1. **Notion:** a gallery of photo cards. Follow "Make the gallery" in references/trip-repository.md.
+1. **Notion:** a gallery of photo cards. Follow references/notion-setup.md.
 2. **A page in this app, or a file:** save the records and photos in the trip folder, run scripts/build_gallery.py, and publish or share the page it makes. If you cannot run scripts, make a page with the same cards.
 3. **The conversation:** one stop at a time, with its name, its photo or a link to photos, and its pitch.
 
@@ -95,11 +95,11 @@ Build routes only from the stops they chose. A route tests what fits: the nights
 
 Save the chosen route: set its stops to planned, with their order, dates, and nights, and link each place to the stop it is visited from. Keep the stops they liked but could not fit as shortlisted. In Notion, show the chosen stops as a list by date from now on, and keep the gallery for choosing.
 
-If they want the trip spontaneous, do not propose full routes. From the stops they chose, suggest the best one to start with, and save it as planned with its dates. Keep the others as ideas without dates. For each, say how long it takes to get there from the first base and from the others, with times you have looked up. Say plainly if beds, buses, or permits sell out on their dates, name what is worth booking ahead, and leave the choice to them. Remind them of any fixed return, and which places are close enough to it for a last night.
+If they want the trip spontaneous, do not propose full routes. From the stops they chose, suggest the best one to start with, and save it as planned with its dates. Keep the others as ideas without dates. For each, say how long it takes to get there from the first base and from the others, with times you have looked up, and save that with the stop. Say plainly if beds, buses, or permits sell out on their dates, name what is worth booking ahead, and leave the choice to them. Remind them of any fixed return, and which places are close enough to it for a last night.
 
 ## 5. Start the itinerary, then go stop by stop
 
-Write the first itinerary as soon as they choose a route or a first stop: the stops, dates, and drives, with a short list at the top of what is still to decide. Share the link. From then on, update it after every decision, so that it is always the current plan. See "Make the itinerary" in references/trip-repository.md.
+Write the first itinerary as soon as they choose a route or a first stop: the stops, dates, and drives, with a short list at the top of what is still to decide. Share the link. From then on, update it after every decision, so that it is always the current plan. In Notion, follow "Build the itinerary" in references/notion-setup.md.
 
 Then lead them through the rest. Settle lodging for every stop first, because it decides what is nearby and can sell out. Then fill each stop with things to do. Take one stop at a time, in date order, unless one is likely to sell out sooner. At each step, show the options, ask one question, save the answer, update the itinerary, and go on to the next stop. Always let them skip, leave a stop open, or stop for now. When they come back, read the records, say in one line where things stand, and continue with the first thing still to decide.
 
@@ -115,7 +115,7 @@ For the stop you are on, find three to five that suit the profile and are free o
 - Mark each need as unconfirmed until the property confirms it.
 - Small places may not be on booking sites. Look for community cabins and family guesthouses too, and say how to contact them. If you find fewer than three, show what you found.
 
-Show them together, on a map and as a list. A hotel tool's own cards usually show photos, prices, and a map, so use those in the conversation. In Notion, link to the "Lodging" view. Do not save photos from booking or review sites unless their terms clearly allow it. Link to the listing instead.
+Show them together, on a map and as a list. A hotel tool's own cards usually show photos, prices, and a map, so use those in the conversation. In Notion, link to the "Lodging" and "Lodging map" views. Do not save photos from booking or review sites unless their terms clearly allow it. Link to the listing instead.
 
 Then ask which one they prefer, with the price, setting, and main drawback in each option. Include "Show me others" and "Leave this open". Set the one they choose to planned, link it as the stop's lodging, and tell them how to book and how soon. Keep the others shortlisted until it is booked, as backups, and set any they reject to skipped.
 
@@ -123,7 +123,7 @@ Then ask which one they prefer, with the price, setting, and main drawback in ea
 
 Gather more options than there is time for, starting with the places they chose to see and the ideas they mentioned, and including a few worth a stop along each drive. Link an option to a thread when the link is real; rest, food, and fun need no thread. For each, save an about line, coordinates, effort, rough duration, link, source, and date checked, and a photo for the ones you most recommend if its license allows it. Look the coordinates up, for lodging too, because a place without them cannot appear on a map. If you cannot find them, say which places are missing.
 
-For each stop, pitch six to ten, in one line each, with a mix of kinds and efforts. Show them on a map with the lodging. Then ask two questions, each allowing several answers:
+For each stop, pitch six to ten, in one line each, with a mix of kinds and efforts. Show them on a map with the lodging, and in Notion link to the "Things to do" gallery. Then ask two questions, each allowing several answers:
 
 - Which are must-dos? Set these to planned.
 - Which are maybes? Set these to shortlisted. Leave the rest as ideas.
@@ -131,9 +131,11 @@ For each stop, pitch six to ten, in one line each, with a mix of kinds and effor
 Then shape the stop by its firmness, and show it that way in the itinerary:
 
 - Spontaneous trips: treat the first base as open. For each place they could go next, save only a few highlights until they choose it. Then give it dates, set it to planned, and fill it like any other stop.
-- Open: lodging, plus a menu of options grouped by area and effort. No daily schedule.
+- Open: lodging, plus a menu of options grouped by type or effort. No daily schedule.
 - Anchored: one or two fixed things on some days. The rest stays a menu.
 - Scheduled: a sequence for each day, with times, travel, and meals. Draft all the days for a stop, show them, then ask what to change.
+
+Stops in one trip can differ, such as a scheduled city and an open beach. Offer that when it would suit them, and change a stop's structure whenever they ask.
 
 In every case:
 

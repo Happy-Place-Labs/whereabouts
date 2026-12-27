@@ -108,8 +108,21 @@ def day_order(place):
     return (place["date"], int(order) if order.isdigit() else 999, place["start_time"])
 
 
-def section(title, items):
-    return f"<h3>{text(title)}</h3><ul>{''.join(items)}</ul>" if items else ""
+def section(title, items, level="h3"):
+    return f"<{level}>{text(title)}</{level}><ul>{''.join(items)}</ul>" if items else ""
+
+
+# what the undated places are called, by how structured the stop is
+MENU_TITLES = {"anchored": "If you feel like it", "scheduled": "Spare options"}
+
+
+def next_stop(stop):
+    """One place a spontaneous traveler might go next."""
+    lines = [f"<strong>{text(stop['name'])}</strong>", picture(stop)]
+    for value in (stop["getting_there"], stop["purpose"]):
+        if value:
+            lines.append(f"<div>{text(value)}</div>")
+    return f"<li>{''.join(lines)}</li>"
 
 
 def stop_section(stop, tables, private):
@@ -150,10 +163,13 @@ def stop_section(stop, tables, private):
             f"<li>{text(day_label(p['date']))}<ul>{place_item(p, private)}</ul></li>"
             for p in fixed]))
 
-    menu = [p for p in here if not p["date"]]
+    menu = sorted((p for p in here if not p["date"]),
+                  key=lambda p: p["status"] not in ("planned", "booked"))
+    if menu:
+        out.append(f"<h3>{MENU_TITLES.get(stop['firmness'], 'Things to do')}</h3>")
     for effort, title in (("easy", "Easy"), ("moderate", "Moderate"),
                           ("strenuous", "Strenuous"), ("", "Other options")):
-        out.append(section(title, [place_item(p, private) for p in menu if p["effort"] == effort]))
+        out.append(section(title, [place_item(p, private) for p in menu if p["effort"] == effort], "h4"))
 
     out.append(section("To read, watch, or hear", [
         f"<li>{link(m['link'], m['title'])}, {text(m['creator'])}. {text(m['why'])}</li>"
@@ -189,9 +205,12 @@ def build(folder, private=False, today=None):
     title = re.search(r"^# (.+)$", profile, re.M)
     title = title.group(1) if title else folder.resolve().name
     chosen = [s for s in tables["stops"] if s["status"] != "skipped"]
+    later = []
     if any(s["status"] in ("planned", "booked", "done") for s in chosen):
         # stops they liked that did not fit the route
         chosen = [s for s in chosen if s["status"] != "shortlisted" or s["arrive"]]
+        later = [s for s in chosen if s["status"] == "idea" and not s["arrive"]]
+        chosen = [s for s in chosen if s not in later]
     stops = sorted(chosen,
                    key=lambda s: (not s["arrive"], s["arrive"], int(s["order"]) if s["order"].isdigit() else 999))
     places = {p["id"]: p for p in tables["places"]}
@@ -213,6 +232,7 @@ def build(folder, private=False, today=None):
     if count and not private:
         body.append(f"<p>{count} item(s) still to confirm.</p>")
     body += [stop_section(s, tables, private) for s in stops]
+    body.append(section("Where next?", [next_stop(s) for s in later], "h2"))
 
     headings = ["Open questions"] + (["Needs (private)"] if private else [])
     for heading in headings:

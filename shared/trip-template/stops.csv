@@ -1,1 +1,1 @@
-id,order,name,arrive,depart,lat,lng,lodging_id,firmness,purpose,status,notes,region,image,image_credit
+id,order,name,arrive,depart,lat,lng,lodging_id,firmness,purpose,status,notes,region,getting_there,image,image_credit

@@ -16,6 +16,7 @@ TARGETS = {
     "five-lenses.md": ("references", ("place-briefing",)),
     "writing-a-brief.md": ("references", ("place-briefing",)),
     "trip-repository.md": ("references", ALL),
+    "notion-setup.md": ("references", ALL),
     "tools-and-fallbacks.md": ("references", ALL),
     "asking-questions.md": ("references", ("place-briefing", "trip-planner")),
     "images.md": ("references", ("place-briefing", "trip-planner")),
