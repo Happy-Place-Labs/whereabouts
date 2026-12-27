@@ -24,7 +24,7 @@ Create the trip page, then the databases in this order, because each one links t
 
 **Journal**
 
-    CREATE TABLE ("Title" TITLE, "Date" DATE, "Stops" RELATION('{Stops id}', DUAL 'Journal'), "Places" RELATION('{Places id}', DUAL 'Journal'), "Threads" RELATION('{Threads id}', DUAL 'Journal'))
+    CREATE TABLE ("Title" TITLE, "Date" DATE, "Photo" FILES, "Stops" RELATION('{Stops id}', DUAL 'Journal'), "Places" RELATION('{Places id}', DUAL 'Journal'), "Threads" RELATION('{Threads id}', DUAL 'Journal'))
 
 Then add two fields by updating the data sources:
 
@@ -61,6 +61,7 @@ Then add these as tabs. Each row is a separate view. Add a view when its records
 | Places | By status | list | SHOW "Name", "Category", "Stops"; GROUP BY "Status" HIDE EMPTY |
 | Places | To confirm | table | SHOW "Name", "To confirm", "Date", "Link", "Status"; WRAP CELLS true; FILTER "To confirm" IS NOT EMPTY AND "Status" != "skipped" |
 | Media | By stop | list | SHOW "Title", "Kind", "When", "Link"; GROUP BY "Stops" HIDE EMPTY; FILTER "Status" != "skipped" |
+| Journal | Gallery | gallery | SHOW "Title", "Date", "Stops"; COVER "Photo" ASPECT cover; CARD SIZE medium; WRAP PROPERTIES true; SORT BY "Date" ASC; FILTER "Photo" IS NOT EMPTY |
 
 Save each location's name, address, latitude, and longitude, because a record without them does not appear on a map.
 

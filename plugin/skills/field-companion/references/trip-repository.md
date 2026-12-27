@@ -52,14 +52,14 @@ Follow references/notion-setup.md, which has the exact steps for the databases, 
 - Arrange the trip page once everything is in it, because Notion lists items in the order they were made. Put one line of introduction at the top, then the three pages in the order above, a divider, and the five databases in the order above. When you move an item, keep its exact link or tag from the page, and never remove or recreate one to reorder it.
 - Use only the fields in the setup. If an older trip lacks a field or a view, add it with the name given there, and do not add others.
 - Keep the text for travelers in About, and the price and rating in Price and Rating, such as "$42 a night before taxes, March 1 to 3" and "4.5 from 10 reviews, Tripadvisor". Notes are private.
-- Make each journal entry its own page, with a title, a date, and the traveler's words in the body.
+- Make each journal entry its own page, with a title, a date, and the traveler's words in the body. If they share photos, put their favorite, or the first, in the Photo field, so that it becomes the entry's cover. Put the rest in the body.
 - Keep a visit's date and its start time apart: a date without a time, and "Start time" as text. Notion converts times to the reader's time zone, so a 9:00 visit would show the wrong hour abroad. Write start times with two digits for the hour, such as 09:00, so that they sort correctly.
 - If a tool cannot set something, such as pin colors, tell the traveler how to do it by hand.
 - Before running a script, write a temporary copy of the records in the file format. Discard it afterward.
 
 ## In files
 
-Give each trip its own folder, named for the place, and copy assets/trip-template/ into it. Keep every file name as it is, because the scripts look for them. Records are CSV files with the field names above as headers. Separate several values in a cell with semicolons. Write dates as YYYY-MM-DD. Save photos in a folder named photos, and put their paths in the image field. The traveler reads itinerary.html, and stops.html while choosing stops, not the CSV files.
+Give each trip its own folder, named for the place, and copy assets/trip-template/ into it. Keep every file name as it is, because the scripts look for them. Records are CSV files with the field names above as headers. Separate several values in a cell with semicolons. Write dates as YYYY-MM-DD. Save photos in a folder named photos, and put their paths in the image field. Journal photos go there too, linked from their entry in journal.md. The traveler reads itinerary.html, and stops.html while choosing stops, not the CSV files.
 
 ## Keep it in sync
 
