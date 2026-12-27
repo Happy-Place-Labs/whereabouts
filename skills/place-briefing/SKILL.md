@@ -30,6 +30,7 @@ Reply before researching, in three to five sentences:
 - Say what comes after: choosing threads, then bases and an itinerary as loose or firm as they like, then field notes for the trip itself.
 - If they asked for something specific, say when they will get it.
 - Ask at most one question that would change the brief.
+- If Notion would help and is not connected, offer it in one last sentence, and say the brief will go somewhere else meanwhile.
 
 Example: "Oaxaca in March sounds wonderful. I'll start with a brief on the place: its mountains and valleys, its peoples, and where its water and food come from. That gives us a few threads to build the trip around. Then we'll pick where to stay and sketch your days, as open or planned as you like. Is anything already drawing you there?"
 
@@ -46,7 +47,7 @@ Create the trip repository. In the profile, save only what they have told you; t
 
 Check which tools are connected and use them. See references/tools-and-fallbacks.md.
 
-- Notion: keeps the brief, threads, and media where they can browse and edit them. Suggest it once if it is missing. Fallback: files in a connected folder or project, then a page in this app, then downloads.
+- Notion: keeps the brief, threads, and media where they can browse and edit them. If it is missing, offer it once, in the welcome. Fallback: files in a connected folder or project, then a page in this app, then downloads.
 - Web search: needed for sources. Fallback: mark the brief unverified and list what to check.
 - Mapbox: shows terrain and water on an interactive map. Do not suggest it yet. Fallback: found maps and Google Maps links.
 
@@ -87,7 +88,7 @@ Check the set as a whole before offering it. It should include at least one thre
 
 The brief shows each thread's question and one place to begin. Save the encounter and right relation with the thread, in full sentences.
 
-Ask which threads they want to keep. Save those as active and the rest as proposed.
+Save them all as proposed. When the traveler chooses some in step 8, mark those active.
 
 ## 7. Gather media
 
@@ -99,6 +100,17 @@ List works that make the place come alive before or during the trip. Link each t
 - Present myth as the living or historical story it is. Do not blend it into scientific claims, or treat a modern adaptation as the original.
 - Confirm that each work exists and check its creator. Link to a library, publisher, or official page.
 
+## 8. Share it
+
+Save the brief in the trip's home: a Notion page, a document or page in this app, or a file. Do not paste it into the conversation, even in part. Then reply in under 120 words:
+
+- Link to it, or attach it.
+- Tell them one thing about the place that might make them want to open it.
+- Name the threads, a few words each, and ask which ones draw them.
+- Offer two ways on: go deeper on a section or thread, or start planning. Leave questions about goals, dates, needs, and budget to trip-planner, which asks them once they choose to plan.
+
+If there is nowhere to save it, say so and ask before showing it in the conversation. If you wrote a short brief because they came with a practical request, link to it in one line and answer the request.
+
 ## Care
 
 - Do not reveal the location of restricted, sacred, or ecologically fragile sites that local people keep private.
@@ -107,4 +119,4 @@ List works that make the place come alive before or during the trip. Link each t
 
 ## Hand off
 
-Offer one next step: go deeper on a section or thread, or start planning with trip-planner.
+When they are ready to plan, continue with trip-planner. When they are already there, continue with field-companion.
