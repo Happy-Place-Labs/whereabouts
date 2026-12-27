@@ -26,7 +26,7 @@ Place each one beside the point it explains. There is no separate media section 
 - Start with a map that shows the whole place and its landforms, in the orientation section. Look at it before you use it, and tell the reader what to notice.
 - Follow it with a region map that you draw, just before the list of regions. Give each region its own color, and label the regions and the main towns, peaks, and lakes with the same names you use in the text. Take the coastline or boundary from real map data, such as OpenStreetMap, and credit it. Draw the region edges from the terrain, and say in the caption that they are approximate. Look at the finished map and fix any overlapping labels. If you cannot get real boundary data, use a found map. Never draw an outline from memory.
 - Add an image when seeing helps: a landform, a building, a plant, an object. Three to six, besides the maps, is usually enough. A short video can show a process or a craft.
-- When a process is hidden or slow, such as how a mountain formed, describe it as things that move, one step at a time. If it is still hard to picture, add a simple labeled drawing.
+- When a process is hidden or slow, such as how a mountain formed, tell it as a story: where it began, what changed, and what someone can stand on today. Put the mechanics in a simple labeled drawing, not in the text.
 - Write a caption that says what they are looking at and why it matters, then credit the maker and license with a link.
 - Embed a file only if its license allows it. Otherwise link to it in the sentence. Check that every link opens.
 
