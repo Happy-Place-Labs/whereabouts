@@ -20,13 +20,18 @@ Carry into the trip: community-run places, museums led by the people they descri
 
 ## Infrastructure
 Where does your water come from? How is your power generated? Where does your garbage go? What impacts have this infrastructure had?
-Look for: the systems a visitor will use there, and what tourism adds to them.
-Carry into the trip: a reservoir, irrigation works, a refill point, a choice of lodging.
+Look for: the systems a visitor will use there, and what tourism adds to them. Include the towns and cities: who lives there and why they came, housing, transport and traffic, drainage, and how the city draws on and affects the land around it.
+Carry into the trip: a reservoir, irrigation works, a refill point, a market, a bus route, a neighborhood river, a choice of lodging.
 
-## Threats
+## Threats and responses
 What are the major threats to ecological and social integrity? Who is working to address them?
-Look for: named local groups, what they ask of visitors, and what has improved.
+Look for: for each major threat, the response: named local groups, community and government action, what has improved, what has stalled, and what they ask of visitors. A threat without a response is unfinished research; if you find none, say so.
 Carry into the trip: a visit they invite, a purchase, a donation, a place to stay away from.
+
+## Tourism and being a good guest
+Ask this across all five lenses. How has tourism shaped this place? Who earns from it, who bears its costs, and what do residents say about it? What do hosts ask of visitors?
+Look for: visitor numbers and pressure on water, land, housing and waste; official rules, fees and permits; etiquette and dress at homes and sacred places; photography consent; community-run or locally owned options; places and times to stay away.
+Carry into the trip: something to pay for, someone to ask, a custom to follow, a thing to refrain from.
 
 ## Connecting the lenses
 Ask what flows between them. Water often links all five: rock stores it, forests hold it, people share it, pipes move it, and someone is short of it. If water is not the spine of this place, find what is.

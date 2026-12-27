@@ -42,13 +42,27 @@ Waste: Suwung, the main landfill, stopped taking organic waste in April 2026 and
 
 See it: a canal division point in a terrace; your lodging's water source and what it does with food scraps.
 
-## Threats
+## Threats and responses
 
-Water is the clearest pressure. Tourism's share is often put as high as 65 percent, an estimate IDEP and others repeat; IDEP also notes that the dry north, east and west have little tourism and were always dry [6]. Rice fields are being converted to other uses [6]. On the east coast, reefs off Candidasa were mined for building lime, and the beach eroded; groynes and seawalls have not restored it [13].
+Water is a clear pressure. Tourism's share is often put as high as 65 percent, an estimate IDEP and others repeat; IDEP also notes that the dry north, east and west have little tourism and were always dry [6]. Rice fields are being converted to other uses [6]. On the east coast, reefs off Candidasa were mined for building lime, and the beach eroded; groynes and seawalls have not restored it [13].
 
-Who is working on it: IDEP on aquifers [6]; subak and salak farmer groups, the latter protecting gardens through customary rules [7].
+Flooding and land conversion are another. Floods in September 2025 killed at least 14 people, with reports up to 18, and hit Denpasar hard. National officials blamed waste and the conversion of productive land; the governor first disputed the land link, then said no more productive land would be converted for commercial buildings [14].
+
+Who is responding: IDEP builds recharge wells [6]. Salak farmer groups protect gardens through customary rules [7]. Sungai Watch, founded in 2020, traps river plastic and runs clean-ups [15]. The provincial government announced the permit stop, and the national environment ministry began a strategic assessment after the floods [14]. I found no evidence yet of how well either is being carried out.
 
 See it: the groynes along the Candidasa shore.
+
+## Towns and cities
+
+Most of this route is villages, but you will likely arrive through the Denpasar and Badung urban area, where the pressures meet: traffic, clogged drains, rivers carrying waste and building over open land [14]. Public buses (Trans Metro Dewata, six routes) stopped at the end of 2024 and resumed in April 2025 [16]. I found nothing solid on who has moved to the city or what housing costs them, which is a real gap.
+
+See it: the Tukad Badung river in Denpasar, a pilot site for a river plastic programme [17]; a city bus ride.
+
+## Being a good guest
+
+Tourism is large: about 6.9 to 7 million foreign arrivals in 2025 [18]. It pays many households and it also draws on the same water, land and roads they use [6]. The province asks foreign visitors to pay a levy (reported as IDR 150,000, through the official Love Bali site), respect sacred places and objects, dress modestly there, behave respectfully, use licensed money changers and not work without a permit [19].
+
+What you can do: ask before photographing people or ceremonies; choose locally owned lodging and guides; visit a village through a network it runs, such as JED, which villages including Sibetan formed with the Wisnu Foundation [20]; and save water. Stay out of ceremonies and graves unless invited.
 
 ## Connecting the lenses
 
@@ -77,6 +91,13 @@ Map coordinates in this trip are © OpenStreetMap contributors (ODbL).
 11. Bali Aga. https://en.wikipedia.org/wiki/Bali_Aga ; NOW! Bali. https://www.nowbali.co.id/in-search-of-ancient-bali/
 12. Jakarta Post, 2025. https://www.thejakartapost.com/indonesia/2025/05/02/power-begins-to-return-after-outage-in-indonesias-bali-island.html
 13. Japanese coastal engineering study. https://www.jstage.jst.go.jp/article/prooe1986/19/0/19_0_351/_article ; Coastal Care. https://coastalcare.org/?p=8712
+14. Antara, 2025 floods. https://en.antaranews.com/news/379489/bali-floods-kill-18-vp-gibran-calls-for-urgent-land-use-action ; Jakarta Globe. https://jakartaglobe.id/news/government-blames-waste-and-land-conversion-for-deadly-bali-floods
+15. Sungai Watch, as reported by Hakai Magazine. https://hakaimagazine.com/?p=36490
+16. Trans Metro Dewata. https://en.wikipedia.org/wiki/Trans_Metro_Dewata
+17. UNDP, Sungai Lestari programme. https://www.undp.org/node/609766
+18. Arrivals in 2025 (counts differ). https://www.thetraveler.org/bali-plans-tourist-fund-checks-after-record-7-million-international-arrivals-in-2025/
+19. Love Bali (provincial government). https://lovebali.baliprov.go.id/article/detail/1771899505547/travel-guidelines-in-bali:-respecting-culture,-maintaining-order,-and-supporting-sustainability-tourism
+20. Village Ecotourism Network (JED). https://en.tempo.co/amp/908721/celebrating-rural-ecotourism ; https://www.insideindonesia.org/snakefruit-n-seaweed
 
 ## What remains uncertain
 
@@ -84,5 +105,8 @@ Map coordinates in this trip are © OpenStreetMap contributors (ODbL).
 - Much of the water data is from 2019 to 2024.
 - Whether Suwung has closed.
 - When the Candidasa reef was mined, and what restoration has achieved.
+- Whether JED still takes bookings; the reports found are old.
+- Current levy amount and rules; check Love Bali.
+- Migration, housing and residents' own views on tourism.
 - Indigenous and community-written accounts are thin here. Ask locally.
 - Opening hours, fees, temple dress rules, season, entry rules and volcano alerts are unchecked.

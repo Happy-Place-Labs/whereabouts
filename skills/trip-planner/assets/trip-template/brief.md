@@ -10,7 +10,11 @@
 
 ## Infrastructure
 
-## Threats
+## Threats and responses
+
+## Towns and cities
+
+## Being a good guest
 
 ## Sources
 

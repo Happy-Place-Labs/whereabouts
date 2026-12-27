@@ -39,8 +39,8 @@ State no fact you have not checked. Then begin without waiting for an answer, wi
 
 Choose the depth:
 
-- Full, by default: 900 to 1,400 words, four to six threads, 8 to 15 media items.
-- Short, when they are in a hurry, already traveling or came with a practical request: about 250 words, three threads, three to five media items. Then answer their request in the same reply, and offer to deepen the brief later.
+- Full, by default: 1,000 to 1,600 words, five to eight threads, 8 to 15 media items.
+- Short, when they are in a hurry, already traveling or came with a practical request: about 250 words, three threads, three to five media items, and a line or two on being a good guest. Then answer their request in the same reply, and offer to deepen the brief later.
 
 Create the trip repository. In the profile, save only what they have told you; trip-planner completes it.
 
@@ -67,7 +67,12 @@ Open with three sentences that say what makes this place itself. Then cover the 
 - how it connects to at least one other lens
 - where a visitor can see or feel it
 
-Close with sources and what remains uncertain. Do not pad a lens with thin evidence; say what you could not find.
+Then add two short sections that draw the lenses together:
+
+- Towns and cities: what urban life is like where they will arrive, stay or pass through, its pressures, and where to meet it. Do not treat a place as only its landscape and heritage.
+- Being a good guest: how tourism affects this place, what hosts ask of visitors, and what the traveler can do or refrain from.
+
+For each major threat, say who is responding and how it is going. Close with sources and what remains uncertain. Do not pad a lens with thin evidence; say what you could not find.
 
 ## 6. Draw out threads
 
@@ -76,6 +81,8 @@ A good thread crosses at least two lenses and can be followed in more than one p
 - Question: one they can carry, not one a search would settle
 - Encounter: places or people where it comes alive
 - Right relation: who to pay, learn from or ask, and what to leave alone
+
+Check the set as a whole before offering it. It should include at least one thread on town or city life, one on a threat and the response to it, and one on the traveler's relationship to the place as a guest. Keep tourism in view in the others too.
 
 Ask which threads they want to keep. Save those as active and the rest as proposed.
 
