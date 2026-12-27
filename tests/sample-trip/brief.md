@@ -8,7 +8,7 @@ Bali is a small volcanic island where rain falling on the mountains is shared, f
 
 ## Orienting yourself
 
-Indonesia is a chain of islands stretched between mainland Asia and Australia. Bali sits near the middle of its southern edge, just below the equator, where the days stay warm and nearly the same length all year. To the west, the large island of Java is [so close that you can see it across the water](https://en.wikipedia.org/wiki/Bali), and ferries cross the strait day and night. To the east, a [wider and much deeper channel](https://en.wikipedia.org/wiki/Wallace_Line) separates Bali from Lombok. On a clear morning on the east coast you may see Lombok's great volcano, Rinjani, standing on the horizon. Bali itself is small enough to cross from the southern beaches to the north coast in about three hours by car, but the road climbs over the mountains on the way, and the air cools as you go up.
+Bali is a small island near the middle of Indonesia's southern edge, just below the equator. Java, to the west, is [so close that you can see it across the water](https://en.wikipedia.org/wiki/Bali). Lombok lies to the east, beyond a [wider and much deeper channel](https://en.wikipedia.org/wiki/Wallace_Line). You could drive from Bali's southern beaches to its north coast in about three hours, climbing over cool mountains on the way.
 
 ![Relief map of Bali with mountains across the north and lowlands in the south](https://commons.wikimedia.org/wiki/Special:FilePath/Bali_Labeled.png?width=1200)
 
