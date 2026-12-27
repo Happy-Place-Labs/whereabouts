@@ -15,7 +15,7 @@ If there is no brief, continue to step 2.
 
 If there is one, do not welcome them or write another. Choose what fits:
 
-- They ask a follow-up question about the place: answer from the brief. If it does not cover the question, research it, answer, and add what you learned to the right lens with its source.
+- They ask a follow-up question about the place: answer from the brief. If it does not cover the question, research it, answer, and add what you learned to the right section with its source.
 - They want to deepen, correct, or extend the brief, or the trip has added a region the brief does not cover: research only that part and update the brief in place. Offer a new thread or media item if one emerges.
 - They want something else: continue with trip-planner or field-companion.
 
@@ -52,7 +52,7 @@ Check which tools are connected and use them. See references/tools-and-fallbacks
 
 ## 4. Research
 
-Read references/five-lenses.md. Work at the scale of the watershed or landform, and cover every main region.
+Read references/five-lenses.md for what to find out in each section. Work at the scale of the watershed or landform, and cover every main region.
 
 - Look up anything you would state as a fact. Prefer local, Indigenous, scientific, and government sources over travel listicles.
 - Record a source for each claim, and the date checked for anything that changes.
@@ -63,19 +63,17 @@ Read references/five-lenses.md. Work at the scale of the watershed or landform, 
 
 ## 5. Write the brief
 
-Write about the place, not the route. The brief usually comes before any bases are chosen, and it should still hold if the route or the dates change. Describe the whole year, not the month they plan to come. Choose places to witness from across the regions. Leave out dates, bases, detours, and travel days, even if you know them. Those belong in the itinerary. If they ask what their own dates will be like, answer in the conversation.
+Describe the place, not the trip. The brief usually comes before any bases are chosen, and it should still hold if the route or the dates change. Cover the whole year and every main region. Leave out dates, bases, and travel days, even if you know them. If they ask what their own dates will be like, answer in the conversation.
 
-Read references/writing-a-brief.md before you write, and check your draft against it before you share it.
+Read references/writing-a-brief.md before you write. It sets the voice, the length of each section, and how to use maps and images. Check your draft against it before you share it.
 
 Use the headings in assets/trip-template/brief.md, in this order:
 
-1. Three sentences on what makes this place itself.
-2. Orienting yourself: where the place sits, its main bioregions, and where each lies, with a terrain map and a region map you draw.
-3. The five lenses, one section each. Tell each as a story, compare the regions, and compare city with village. End each with "Where to witness". In threats, say who is responding and how it is going.
-4. Being a good guest: how tourism affects this place, what hosts ask and why, and what the traveler can do.
-5. Threads to explore: a sentence or two on what threads are, then each thread's question and one place to begin.
-
-Weave maps, images, and links into the text where they explain a point. Do not add separate sections for them.
+1. What makes this place itself, in three sentences.
+2. Orienting yourself: where the place sits and its main regions, with a terrain map and a region map you draw.
+3. The five lenses, one section each, from biophysical history to threats and responses. Each ends with places to witness.
+4. Being a good guest: how tourism affects this place, what hosts ask and why, and ways to give back.
+5. Threads to explore: the threads from step 6.
 
 ## 6. Draw out threads
 
@@ -87,7 +85,7 @@ A good thread crosses at least two lenses and can be followed in more than one p
 
 Check the set as a whole before offering it. It should include at least one thread on town or city life, one on a threat and the response to it, and one on the traveler's relationship to the place as a guest. Keep tourism in view in the others too.
 
-In the brief, introduce each thread by its question, with a sentence on where they might meet it. Write encounters and right relations as full sentences too.
+The brief shows each thread's question and one place to begin. Save the encounter and right relation with the thread, in full sentences.
 
 Ask which threads they want to keep. Save those as active and the rest as proposed.
 
