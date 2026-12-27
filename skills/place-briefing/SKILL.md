@@ -59,7 +59,7 @@ Read references/five-lenses.md. Work at the scale of the watershed or landform, 
 - Name peoples specifically, and in the present tense where they are present. Where accounts conflict, say so and say whose account it is.
 - Open the pages you rely on. A search summary is a lead, not a source.
 - Look up the season of the visit in each region: weather, water, what is growing, and what is open.
-- Find a map of the whole place that shows its landforms, and images or a video that help explain a point.
+- Find a map of the whole place that shows its landforms, boundary data for a region map, and images or a video that help explain a point.
 
 ## 5. Write the brief
 
@@ -70,7 +70,7 @@ Read references/writing-a-brief.md before you write, and check your draft agains
 Use the headings in assets/trip-template/brief.md, in this order:
 
 1. Three sentences on what makes this place itself.
-2. Orienting yourself: where the place sits, its main bioregions, and where each lies, with a map.
+2. Orienting yourself: where the place sits, its main bioregions, and where each lies, with a terrain map and a region map you draw.
 3. The five lenses, one section each. Tell each as a story, compare the regions, and compare city with village. End each with "Where to witness". In threats, say who is responding and how it is going.
 4. Being a good guest: how tourism affects this place, what hosts ask and why, and what the traveler can do.
 5. Lenses to explore on your trip: what a lens is, one example of several meeting here, and the threads.
