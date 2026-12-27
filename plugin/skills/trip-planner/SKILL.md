@@ -20,7 +20,7 @@ Find the trip repository, or set one up. See references/trip-repository.md. Read
 - There is no brief, and they want an itinerary or places to stay: run place-briefing now, before you ask about hotels or anything else. A place name is enough to begin. Include its welcome and first questions, and share the finished brief with its second round. When they answer, return to their request here.
 - There is no brief, and they have a specific question, such as which of two routes is quicker: answer it, without creating a trip. Then offer a brief in one sentence.
 - There is a brief but no stops: continue to step 2.
-- There are stops already: go to the step that fits the request. For any change, use step 8. If they want to choose stops again partway through, go to step 3: keep what is saved, and pitch the stops they already have along with new ones.
+- There are stops already: go to the step that fits the request. If they have no particular request, continue with the first thing still to decide. For any change, use step 8. If they want to choose stops again partway through, go to step 3: keep what is saved, and pitch the stops they already have along with new ones.
 
 Check which tools are connected and use them. If any are missing and have not been offered, offer them once, after they answer the questions in step 2 and before you pitch stops, so that the rest of the plan can use them. Explain what each would do for this trip before you show a card to connect them. See references/tools-and-fallbacks.md.
 
@@ -97,26 +97,43 @@ Save the chosen route: set its stops to planned, with their order, dates, and ni
 
 If they want the trip spontaneous, do not propose full routes. From the stops they chose, suggest the best one to start with, and save it as planned with its dates. Keep the others as ideas without dates. For each, say how long it takes to get there from the first base and from the others, with times you have looked up. Say plainly if beds, buses, or permits sell out on their dates, name what is worth booking ahead, and leave the choice to them. Remind them of any fixed return, and which places are close enough to it for a last night.
 
-## 5. Choose places to stay
+## 5. Start the itinerary, then go stop by stop
 
-Shortlist up to five places to stay per stop, or for the first base only if the trip is spontaneous, judged against the profile.
+Write the first itinerary as soon as they choose a route or a first stop: the stops, dates, and drives, with a short list at the top of what is still to decide. Share the link. From then on, update it after every decision, so that it is always the current plan. See "Make the itinerary" in references/trip-repository.md.
 
-- Show a photo of each where the source allows it, or link to its photos.
-- Show where each rating or review came from.
-- Do not let a booking site's ranking stand in for a recommendation.
+Then lead them through the rest. Settle lodging for every stop first, because it decides what is nearby and can sell out. Then fill each stop with things to do. Take one stop at a time, in date order, unless one is likely to sell out sooner. At each step, show the options, ask one question, save the answer, update the itinerary, and go on to the next stop. Always let them skip, leave a stop open, or stop for now. When they come back, read the records, say in one line where things stand, and continue with the first thing still to decide.
+
+**Ideas along the way.** They will mention places at any time. Save each one as a place with the status idea, under the nearest stop, with its coordinates and who suggested it. Say so in one line, then return to the question you were on. Interrupt only if the idea would change the route, or must be booked soon. Include saved ideas when you reach that stop, and do not ask about one they have already said yes to. If it is far from every stop, say so, and ask whether it is worth a change.
+
+### Places to stay
+
+For the stop you are on, find three to five that suit the profile and are free on their dates. If the trip is spontaneous, do this for the first stop only.
+
+- Save each as a place with the category lodging and the status shortlisted. Fill in its stop, coordinates, price, rating, link, and an about line: the setting, who it suits, and the main drawback.
+- Give the price per night, with the currency, what it leaves out, and the dates. Check whether a tool's price is for one night or the whole stay. Tripadvisor gives the whole stay, before taxes.
+- Give the number of reviews with every rating, and where it came from. A rating from a handful of reviews says little, so say that. Do not let a booking site's ranking stand in for a recommendation.
 - Mark each need as unconfirmed until the property confirms it.
-- Ask which place they prefer for each stop, as a question, with the price range, setting, and main drawback in each option.
+- Small places may not be on booking sites. Look for community cabins and family guesthouses too, and say how to contact them. If you find fewer than three, show what you found.
+
+Show them together, on a map and as a list. A hotel tool's own cards usually show photos, prices, and a map, so use those in the conversation. In Notion, link to the "Lodging" view. Do not save photos from booking or review sites unless their terms clearly allow it. Link to the listing instead.
+
+Then ask which one they prefer, with the price, setting, and main drawback in each option. Include "Show me others" and "Leave this open". Set the one they choose to planned, link it as the stop's lodging, and tell them how to book and how soon. Keep the others shortlisted until it is booked, as backups, and set any they reject to skipped.
 
 ## 6. Fill each stop
 
-Gather more options than there is time for, starting with the places they chose to see, and including a few worth a stop along each drive. Link an option to a thread when the link is real; rest, food, and fun need no thread. For each, save coordinates, effort, rough duration, link, source, and date checked, and a photo for the ones you most recommend. Look the coordinates up, for lodging too, because a place without them cannot appear on a map. If you cannot find them, say which places are missing.
+Gather more options than there is time for, starting with the places they chose to see and the ideas they mentioned, and including a few worth a stop along each drive. Link an option to a thread when the link is real; rest, food, and fun need no thread. For each, save an about line, coordinates, effort, rough duration, link, source, and date checked, and a photo for the ones you most recommend if its license allows it. Look the coordinates up, for lodging too, because a place without them cannot appear on a map. If you cannot find them, say which places are missing.
 
-Shape the stop by its firmness:
+For each stop, pitch six to ten, in one line each, with a mix of kinds and efforts. Show them on a map with the lodging. Then ask two questions, each allowing several answers:
+
+- Which are must-dos? Set these to planned.
+- Which are maybes? Set these to shortlisted. Leave the rest as ideas.
+
+Then shape the stop by its firmness, and show it that way in the itinerary:
 
 - Spontaneous trips: treat the first base as open. For each place they could go next, save only a few highlights until they choose it. Then give it dates, set it to planned, and fill it like any other stop.
 - Open: lodging, plus a menu of options grouped by area and effort. No daily schedule.
 - Anchored: one or two fixed things on some days. The rest stays a menu.
-- Scheduled: a sequence for each day, with times, travel, and meals.
+- Scheduled: a sequence for each day, with times, travel, and meals. Draft all the days for a stop, show them, then ask what to change.
 
 In every case:
 
@@ -125,7 +142,7 @@ In every case:
 - When companions differ, plan a shared start or end and separate middles.
 - Link a few saved media items to the stop where they fit best, such as an album for a long drive or a film for a first evening. Show them in the itinerary as suggestions, without a time.
 
-When the records are in files, run scripts/check_trip.py, fix what it reports, and run scripts/build_itinerary.py. Link the traveler to the itinerary it makes.
+When the records are in files, they are the source for everything else, so save every decision there first. Then run scripts/check_trip.py, fix what it reports, and run scripts/build_itinerary.py. Link the traveler to the itinerary it makes, or publish it again at the same address.
 
 ## 7. Check on a map
 
@@ -143,7 +160,7 @@ The trip will change many times. On each change:
 1. If goals, dates, or needs changed, update the profile.
 2. Update the existing records. Do not create a second copy of a place. Mark dropped places skipped rather than deleting them.
 3. Check what the change affects: nights, route, bookings, and linked days.
-4. Update the itinerary from the records: refresh its text in Notion, or run scripts/build_itinerary.py for files.
+4. Update the itinerary from the records: in Notion, the views follow the records, so refresh the text and "Still to decide"; for files, run scripts/build_itinerary.py for files.
 5. Say briefly what changed and what is now open or unconfirmed.
 
 If they edited the itinerary themselves, follow "Keep it in sync" in references/trip-repository.md before making other changes.

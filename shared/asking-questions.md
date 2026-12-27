@@ -30,6 +30,7 @@ Each round comes when the answers become useful. Do not run two rounds together.
 3. **When planning starts:** how structured, how energetic, and how often they are happy to move.
 4. **After you pitch stops:** where they would love to stay, and what they would like to see without staying.
 5. **After you show routes:** which one.
+6. **For each stop, once there is a route:** where to stay. When lodging is settled, which things to do are must-dos and which are maybes. Take one stop at a time.
 
 ## What to do with the answers
 

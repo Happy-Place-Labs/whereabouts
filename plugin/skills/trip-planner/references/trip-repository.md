@@ -23,7 +23,7 @@ Each trip has one home. Everything else is a copy.
 
 ## Fields
 
-places: id, name, category, lat, lng, address, status, stop_ids, thread_ids, date, start_time, day_order, duration_min, effort, to_confirm, link, source, checked_on, notes, image, image_credit
+places: id, name, category, lat, lng, address, status, stop_ids, thread_ids, date, start_time, day_order, duration_min, effort, to_confirm, link, source, checked_on, notes, about, price, rating, image, image_credit
 stops: id, order, name, arrive, depart, lat, lng, lodging_id, firmness, purpose, status, notes, region, image, image_credit
 threads: id, title, about, question, lenses, origin, status, encounter, relation, sources
 media: id, title, creator, year, kind, angle, thread_ids, place_ids, stop_ids, why, when, status, link, checked_on
@@ -61,6 +61,11 @@ A place is anything that can be a pin. A stop is where they sleep. A stop with t
 - In Threads, name the encounter field "Where to find it" and the relation field "Being a good guest".
 - In Stops and Places, keep each image in a files property named "Photo", and its credit in a text property named "Photo credit". Create both, and a select property named "Region" in Stops, when you create the tables.
 - Use only the fields listed above. If an older trip lacks one, such as Photo or Region, add it with the name given here, and do not add others.
+- Keep the text for travelers in About, and the price and rating in Price and Rating, such as "$42 a night before taxes, March 1 to 3" and "4.5 from 10 reviews, Tripadvisor". Notes are private.
+- Give Places a table view named "Lodging" and a map view named "Lodging map", with the same filter:
+
+   SHOW "Name", "About", "Price", "Rating", "Link", "Status"; GROUP BY "Stops" HIDE EMPTY; FILTER "Category" = "lodging" AND "Status" != "skipped"
+
 - Add views of Places: an overview map, a map filtered to each stop, a list by stop, a list by status, and a list of items to confirm. Add a list by stop to Media too.
 - Group stops by region while the traveler is choosing, and sort them by date once a route is chosen. Give Stops a list view named "By date", and Places one named "Day by day":
 
@@ -69,8 +74,6 @@ A place is anything that can be a pin. A stop is where they sleep. A stop with t
    Places: SHOW "Name", "Date", "Start time", "Stops", "Status"; SORT BY "Date" ASC, "Start time" ASC; FILTER "Date" IS NOT EMPTY AND "Status" != "skipped"
 
 - Write start times with two digits for the hour, such as 09:00, so that they sort correctly.
-- Put the "By date" list at the top of the Itinerary page, so the whole trip can be seen at a glance. Notion adds a new view at the end of a page, so add this one before the sections, or move it up. Leave out "Day by day" if the trip has no dated places.
-- On the Itinerary page, give each stop a section, in date order, with short text and its filtered map and list. Link place names to their records.
 - After creating a filtered view, open or query it to check that it shows only that stop's places.
 - If a tool cannot set something, such as pin colors, tell the traveler how to do it by hand.
 - Before running a script, write a temporary copy of the records in the file format. Discard it afterward.
@@ -87,9 +90,30 @@ A place is anything that can be a pin. A stop is where they sleep. A stop with t
 
    MAP BY "Location"; SHOW "Name", "Region", "Purpose"; FILTER "Status" != "skipped"
 
-   Notion may not report whether a map view kept its filter. When a stop is skipped, query the view. If the stop still appears, tell the traveler how to add the filter by hand.
+   Notion's reply leaves out a map view's filter even when it was saved. Query the view to see which stops it shows.
 
 5. Query the views, and check that every stop has a photo, a pitch, a region, and a location before you share the link. If a photo is missing after two tries, share the gallery without it and link to photos in the stop's notes.
+
+### Make the itinerary
+
+Build the page from views of the records, so that a change to a record shows at once. Write only what a view cannot show.
+
+1. At the top: the dates, then a short list named "Still to decide".
+2. The "By date" list of stops, and a map of the same stops.
+3. A section for each stop, in date order: its dates and nights, how to get there and how long it takes, and one or two sentences on the plan. Under it, once the stop has places, add a map and a list filtered to that stop:
+   - Open: a list of places that are not skipped, grouped by Effort or Category.
+   - Anchored: a list of dated places, sorted by Date and Start time, then a list of the rest.
+   - Scheduled: one list sorted by Date and Start time, then a list of spare options.
+   - Spontaneous: the first stop as open, then a list of the stops they could go to next.
+   Name the chosen lodging in the text, and keep lodging out of these views. Filter by the stop's page address, because its name does not work:
+
+   FILTER "Stops" = "the stop's page address" AND "Category" != "lodging" AND "Status" != "skipped"
+
+4. How they get home.
+
+To place a view, create it with the Itinerary page as its parent. Notion puts it at the end of the page. Create one at a time, fetch the page, and move the new database tag under its heading in one edit that takes it from the end and adds it in the new place. Keep the tag exactly as it is. Then query each view to check that it shows only what it should.
+
+Do not add an empty view. When a stop gets its first places, add its views then.
 
 ## In files
 

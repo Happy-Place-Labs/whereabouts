@@ -166,6 +166,19 @@ class ItineraryTest(TripCase):
         self.assertIn("A &amp; B, CC BY", page)
         self.assertNotIn("javascript:", page)
 
+    def test_open_decisions_and_lodging_options(self):
+        self.change("stops", "ubud", status="planned", lodging_id="")
+        self.change("places", "sample-lodging-ubud", about="Beside a rice field",
+                    price="$42 a night", rating="4.5 from 10 reviews")
+        page = self.page()
+        self.assertIn("<li>Where to stay in Ubud</li>", page)
+        self.assertNotIn("What to do in Ubud", page)
+        options = page.split("Places to stay to choose from")[1].split("</ul>")[0]
+        for expected in ("Sample guesthouse, Ubud", "Beside a rice field", "$42 a night"):
+            self.assertIn(expected, options)
+        self.change("stops", "ubud", lodging_id="sample-lodging-ubud")
+        self.assertNotIn("Where to stay in Ubud", self.page())
+
     def test_gallery(self):
         (self.trip / "photos").mkdir()
         (self.trip / "photos" / "a.jpg").write_bytes(b"photo")

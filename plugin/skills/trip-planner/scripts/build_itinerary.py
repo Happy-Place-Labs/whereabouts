@@ -87,6 +87,11 @@ def place_item(place, private):
     lead = f"<strong>{text(place['start_time'])}</strong> " if place["start_time"] else ""
     lines = [lead + link(place["link"], place["name"])]
     meta = " · ".join(filter(None, [text(" · ".join(filter(None, details))), map_links(place)]))
+    if place["about"]:
+        lines.append(f"<div>{text(place['about'])}</div>")
+    cost = " · ".join(filter(None, [place["price"], place["rating"]]))
+    if cost:
+        lines.append(f'<div class="meta">{text(cost)}</div>')
     if meta:
         lines.append(f'<div class="meta">{meta}</div>')
     if photo:
@@ -112,6 +117,8 @@ def stop_section(stop, tables, private):
     here = [p for p in tables["places"]
             if stop["id"] in split(p["stop_ids"]) and p["status"] != "skipped"
             and p["id"] != stop["lodging_id"]]
+    rooms = [p for p in here if p["category"] == "lodging"]
+    here = [p for p in here if p["category"] != "lodging"]
     out = [f'<h2 id="{escape(stop["id"])}">{text(stop["name"])}</h2>',
            f'<p class="meta">{text(stop_dates(stop))}'
            f' · {text(stop["firmness"] or "open")}</p>']
@@ -123,6 +130,7 @@ def stop_section(stop, tables, private):
         out.append(section("Lodging", [place_item(lodging, private)]))
     else:
         out.append("<p><strong>Lodging:</strong> not chosen yet.</p>")
+        out.append(section("Places to stay to choose from", [place_item(p, private) for p in rooms]))
 
     thread_ids = {t for p in here for t in split(p["thread_ids"])}
     out.append(section("Threads here", [
@@ -159,6 +167,20 @@ def md_section(markdown, heading):
     return match.group(1).strip() if match else ""
 
 
+def still_to_decide(stops, places):
+    """List what is missing for each stop that is in the plan."""
+    items = []
+    for stop in stops:
+        if stop["status"] not in ("planned", "booked"):
+            continue
+        if not stop["lodging_id"]:
+            items.append(f"Where to stay in {stop['name']}")
+        if not any(stop["id"] in split(p["stop_ids"]) and p["category"] != "lodging"
+                   and p["status"] in ("shortlisted", "planned", "booked", "done") for p in places):
+            items.append(f"What to do in {stop['name']}")
+    return items
+
+
 def build(folder, private=False, today=None):
     folder = Path(folder)
     tables, _ = check_trip.load(folder)
@@ -176,6 +198,8 @@ def build(folder, private=False, today=None):
 
     body = [f"<h1>{text(title)}</h1>",
             f'<p class="meta">As of {(today or date.today()).isoformat()}</p>']
+    body.append(section("Still to decide", [
+        f"<li>{text(item)}</li>" for item in still_to_decide(stops, tables["places"])]))
     if stops:
         rows = "".join(
             f'<tr><td><a href="#{escape(s["id"])}">{text(s["name"])}</a></td>'
