@@ -82,9 +82,10 @@ In 1971 Balinese leaders argued that [tourism should serve Bali, and not Bali to
 
 **Where to witness**
 
+- **The rice terraces of Jatiluwih**, on the southern slopes north of Tabanan. Follow a canal along the fields, and look for the small shrines where subak members leave offerings.
+- **Pura Ulun Danu Batur**, on the caldera rim in the highlands. This is the temple of [Dewi Danu, the lake goddess](https://en.wikipedia.org/wiki/Pura_Ulun_Danu_Batur), whom farmers thank for their water.
 - **Tenganan Pegringsingan**, a village in the hills near the south coast of the east. Its weavers make *geringsing*, a cloth whose threads are patterned with dye before weaving begins. Buy from a weaver, and ask how it is done.
 - **The Bali Museum and Puputan Square**, side by side in central Denpasar. The museum holds stone coffins from before Hinduism, and the square marks where the court of Badung died in 1906.
-- **Singaraja**, on the north coast. This port was the [Dutch capital of Bali](https://en.wikipedia.org/wiki/Singaraja), and most visitors landed here before tourism moved south.
 
 ## Infrastructure
 
