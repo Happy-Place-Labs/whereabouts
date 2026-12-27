@@ -1,1 +1,4 @@
 id,order,name,arrive,depart,lat,lng,lodging_id,firmness,purpose,status,notes
+ubud,1,Ubud,2027-05-03,2027-05-05,-8.51702,115.25505,sample-lodging-ubud,anchored,Water temples of the Pakerisan and a way in.,planned,
+lake-batur,2,Lake Batur,2027-05-05,2027-05-07,-8.28588,115.36859,sample-lodging-lake-batur,scheduled,The crater lake and the volcano.,planned,
+candidasa,3,Candidasa,2027-05-07,2027-05-10,-8.50970,115.57159,sample-lodging-candidasa,open,The dry east and the coast.,planned,

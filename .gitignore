@@ -1,3 +1,5 @@
 __pycache__/
 *.pyc
 dist/
+tests/sample-trip/exports/
+tests/sample-trip/itinerary.html

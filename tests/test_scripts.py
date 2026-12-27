@@ -1,0 +1,168 @@
+import contextlib
+import csv
+import io
+import shutil
+import sys
+import tempfile
+import unittest
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "skills" / "trip-planner" / "scripts"))
+import build_itinerary  # noqa: E402
+import check_trip  # noqa: E402
+import export_kml  # noqa: E402
+
+KML = "{http://www.opengis.net/kml/2.2}"
+
+
+class TripCase(unittest.TestCase):
+    """Each test works on its own copy of the sample trip."""
+
+    def setUp(self):
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        self.trip = Path(temp.name) / "trip"
+        shutil.copytree(ROOT / "tests" / "sample-trip", self.trip,
+                        ignore=shutil.ignore_patterns("exports", "itinerary.html"))
+
+    def change(self, table, row_id, **values):
+        path = self.trip / f"{table}.csv"
+        with path.open(newline="", encoding="utf-8") as handle:
+            rows = list(csv.DictReader(handle))
+        next(r for r in rows if r["id"] == row_id).update(values)
+        with path.open("w", newline="", encoding="utf-8") as handle:
+            writer = csv.DictWriter(handle, rows[0].keys())
+            writer.writeheader()
+            writer.writerows(rows)
+
+    def errors(self):
+        return "\n".join(check_trip.check(self.trip)[0])
+
+    def warnings(self):
+        return "\n".join(check_trip.check(self.trip)[1])
+
+
+class CheckTest(TripCase):
+    def test_sample_is_clean(self):
+        self.assertEqual(check_trip.check(self.trip), ([], []))
+
+    def test_template_is_clean(self):
+        self.assertEqual(check_trip.check(ROOT / "shared" / "trip-template"), ([], []))
+
+    def test_errors(self):
+        cases = [
+            ("places", "tirta-empul", {"category": "temple"}, "not an allowed value"),
+            ("places", "tirta-empul", {"thread_ids": "nope"}, "unknown id 'nope'"),
+            ("places", "tirta-empul", {"lat": "91"}, "out of range"),
+            ("places", "tirta-empul", {"lng": "nan"}, "out of range"),
+            ("places", "tirta-empul", {"date": "4 May"}, "not a YYYY-MM-DD date"),
+            ("places", "tirta-empul", {"date": "2027-02-30"}, "not a YYYY-MM-DD date"),
+            ("places", "tirta-empul", {"id": "trunyan"}, "duplicate id"),
+            ("places", "tirta-empul", {"id": "Tirta Empul"}, "not a lowercase slug"),
+            ("stops", "ubud", {"depart": "2027-05-01"}, "departs before it arrives"),
+            ("threads", "after-the-flood", {"lenses": "ecology;money"}, "'money'"),
+        ]
+        for table, row_id, values, expected in cases:
+            with self.subTest(values=values):
+                saved = (self.trip / f"{table}.csv").read_bytes()
+                self.change(table, row_id, **values)
+                self.assertIn(expected, self.errors())
+                (self.trip / f"{table}.csv").write_bytes(saved)
+
+    def test_missing_file_and_column(self):
+        (self.trip / "journal.md").unlink()
+        (self.trip / "media.csv").write_text("id,title\n")
+        self.assertIn("missing file: journal.md", self.errors())
+        self.assertIn("missing columns: creator", self.errors())
+
+    def test_warnings(self):
+        self.change("stops", "lake-batur", arrive="2027-05-06")
+        self.change("places", "tirta-empul", date="2027-06-01", checked_on="", lat="", lng="")
+        self.change("threads", "where-the-shore-went", status="active")
+        self.change("places", "candidasa-shore", thread_ids="")
+        self.change("media", "earth-dance", thread_ids="")
+        found = self.warnings()
+        for expected in ("no stop for the night of 2027-05-05", "outside its stop's dates",
+                         "no checked_on", "no coordinates", "active thread with no linked place",
+                         "not linked to a thread, place or stop"):
+            self.assertIn(expected, found)
+
+    def test_overlap(self):
+        self.change("stops", "lake-batur", arrive="2027-05-04")
+        self.assertIn("overlap", self.warnings())
+
+    def test_exit_code(self):
+        with contextlib.redirect_stdout(io.StringIO()):
+            self.assertEqual(check_trip.main([str(self.trip)]), 0)
+            (self.trip / "trip.md").unlink()
+            self.assertEqual(check_trip.main([str(self.trip)]), 1)
+
+
+class ExportTest(TripCase):
+    def files(self):
+        return {p.name: p.read_text(encoding="utf-8") for p in (self.trip / "exports").glob("*.kml")}
+
+    def test_files_and_coordinate_order(self):
+        export_kml.export(self.trip)
+        files = self.files()
+        self.assertEqual(set(files), {"overview.kml", "ubud.kml", "lake-batur.kml",
+                                      "candidasa.kml", "unassigned.kml"})
+        for text in files.values():
+            for node in ET.fromstring(text).iter(f"{KML}coordinates"):
+                lng, lat = map(float, node.text.split(","))
+                self.assertTrue(114 < lng < 116 and -9 < lat < -8, node.text)
+
+    def test_private_fields_left_out(self):
+        self.change("places", "tirta-empul", notes="SECRET-NOTE", to_confirm="SECRET-NEED")
+        export_kml.export(self.trip)
+        self.assertNotIn("SECRET", "".join(self.files().values()))
+
+    def test_escaping(self):
+        self.change("places", "tirta-empul", name='Fish & <chips> "here"')
+        export_kml.export(self.trip)
+        names = [n.text for n in ET.fromstring(self.files()["ubud.kml"]).iter(f"{KML}name")]
+        self.assertIn('Fish & <chips> "here"', names)
+
+    def test_missing_coordinates_are_listed(self):
+        self.change("places", "tirta-empul", lat="", lng="")
+        _, messages = export_kml.export(self.trip)
+        self.assertIn("Tirta Empul", "\n".join(messages))
+
+    def test_status_filter_and_old_files(self):
+        export_kml.export(self.trip)
+        export_kml.export(self.trip, {"booked"})
+        self.assertEqual(set(self.files()), {"overview.kml"})
+
+
+class ItineraryTest(TripCase):
+    def page(self, **options):
+        return build_itinerary.build(self.trip, **options).read_text(encoding="utf-8")
+
+    def test_private_fields_left_out_by_default(self):
+        self.change("places", "tirta-empul", notes="SECRET-NOTE", to_confirm="SECRET-NEED")
+        page = self.page()
+        self.assertNotIn("SECRET", page)
+        self.assertNotIn("vegetarian", page.lower())
+        self.assertIn("SECRET-NEED", self.page(private=True))
+
+    def test_firmness(self):
+        page = self.page()
+        sections = page.split("<h2 ")
+        batur = next(s for s in sections if s.startswith('id="lake-batur"'))
+        candidasa = next(s for s in sections if s.startswith('id="candidasa"'))
+        self.assertIn("Thu 6 May", batur)
+        self.assertIn("Route for the day", batur)
+        self.assertNotIn("Fixed plans", candidasa)
+        self.assertNotIn("Route for the day", candidasa)
+
+    def test_escaping_and_unsafe_links(self):
+        self.change("places", "tirta-empul", name="<script>x</script>", link="javascript:alert(1)")
+        page = self.page()
+        self.assertNotIn("<script>", page)
+        self.assertNotIn("javascript:", page)
+
+
+if __name__ == "__main__":
+    unittest.main()
