@@ -28,7 +28,7 @@ Expedia
 - If declined: web search and the provider's own site; never give a fare or price as current without its source and date
 
 Tripadvisor
-- Adds: hotel details, reviews and comparison
+- Adds: hotel details, reviews, and comparison
 - If declined: web search; name the source of every rating
 
 Web search
@@ -36,14 +36,14 @@ Web search
 - If missing: say what is unverified and give a list to check
 
 Running scripts
-- Adds: checked records, a built itinerary and KML files
+- Adds: checked records, a built itinerary, and KML files
 - If missing: do the checks yourself, and write the itinerary and KML by hand
 
 Another connected tool that does the same job is just as good. Prefer what they already use.
 
 ## Using results
 
-- Name the source of ratings, prices, hours and travel times, with the date.
-- Save the name, link and the traveler's own notes. Do not copy review text into the trip.
+- Name the source of ratings, prices, hours, and travel times, with the date.
+- Save the name, link, and the traveler's own notes. Do not copy review text into the trip.
 - Do not treat a booking site's ranking as a recommendation.
-- If a tool fails, retry once, use the fallback and say so in one line.
+- If a tool fails, retry once, use the fallback, and say so in one line.

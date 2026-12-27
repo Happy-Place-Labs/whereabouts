@@ -1,6 +1,6 @@
 ---
 name: trip-planner
-description: Plans a trip as bases, options and days, using real maps, travel times and the traveler's needs, and ties it to the threads in the place's brief. Use when someone wants to choose where to stay, compare places or routes, build or revise an itinerary, or export a trip to Google Maps. If the trip has no brief yet, place-briefing runs first. Do not use for questions about the place itself (place-briefing) or for what to do today while traveling (field-companion).
+description: Plans a trip as bases, options, and days, using real maps, travel times, and the traveler's needs, and ties it to the threads in the place's brief. Use when someone wants to choose where to stay, compare places or routes, build or revise an itinerary, or export a trip to Google Maps. If the trip has no brief yet, place-briefing runs first. Do not use for questions about the place itself (place-briefing) or for what to do today while traveling (field-companion).
 ---
 
 # Trip planner
@@ -9,7 +9,7 @@ Turn possibilities into a trip the traveler can live inside. Bases come first, o
 
 ## 1. Find the trip
 
-Find the trip repository, or set one up. See references/trip-repository.md. Read the profile, stops and threads, then choose what fits:
+Find the trip repository, or set one up. See references/trip-repository.md. Read the profile, stops, and threads, then choose what fits:
 
 - There is no brief: run place-briefing first, including its welcome. Do not wait for approval. Then return to their request in the same reply.
 - There is a brief but no stops: continue to step 2.
@@ -18,9 +18,9 @@ Find the trip repository, or set one up. See references/trip-repository.md. Read
 Check which tools are connected and use them. Suggest missing ones once, in a single message that says what each adds, and start without waiting. See references/tools-and-fallbacks.md.
 
 - Notion: holds the trip as linked databases with map views. Fallback: files in a connected folder or project, then a page in this app, then downloads.
-- Mapbox: shows places on an interactive map, and gives routes, travel times and stop order. Fallback: Google Maps directions links, with no times stated.
+- Mapbox: shows places on an interactive map, and gives routes, travel times, and stop order. Fallback: Google Maps directions links, with no times stated.
 - Expedia: finds hotels and flights. Fallback: web search and the provider's own site.
-- Tripadvisor: gives hotel details, reviews and comparisons. Fallback: web search, naming where each rating came from.
+- Tripadvisor: gives hotel details, reviews, and comparisons. Fallback: web search, naming where each rating came from.
 
 ## 2. Complete the profile
 
@@ -28,14 +28,14 @@ Ask a few questions at a time, and skip what is already answered. For a narrow r
 
 - Dates, and arrival and departure points
 - Who is going, and where their energy or interests differ
-- Food, health, access and budget needs that would rule a place out
+- Food, health, access, and budget needs that would rule a place out
 - How many moves feel right
-- How firm the plan should be: open, anchored or scheduled
+- How firm the plan should be: open, anchored, or scheduled
 - Whether threads should shape the route, or enrich a route chosen for other reasons
 
 ## 3. Choose bases
 
-Propose two or three routes. For each, give the nights per stop, the reason for each stop and the hardest travel day, with travel times you have looked up. Prefer fewer moves unless told otherwise. Save the chosen route as stops.
+Propose two or three routes. For each, give the nights per stop, the reason for each stop, and the hardest travel day, with travel times you have looked up. Prefer fewer moves unless told otherwise. Save the chosen route as stops.
 
 Then shortlist up to five places to stay per stop, judged against the profile.
 
@@ -45,13 +45,13 @@ Then shortlist up to five places to stay per stop, judged against the profile.
 
 ## 4. Fill each stop
 
-Gather more options than there is time for. Link an option to a thread when the link is real; rest, food and fun need no thread. For each, save coordinates, effort, rough duration, link, source and date checked.
+Gather more options than there is time for. Link an option to a thread when the link is real; rest, food, and fun need no thread. For each, save coordinates, effort, rough duration, link, source, and date checked.
 
 Shape the stop by its firmness:
 
 - Open: lodging, plus a menu of options grouped by area and effort. No daily schedule.
 - Anchored: one or two fixed things on some days. The rest stays a menu.
-- Scheduled: a sequence for each day, with times, travel and meals.
+- Scheduled: a sequence for each day, with times, travel, and meals.
 
 In every case:
 
@@ -64,18 +64,18 @@ In every case:
 
 Show each stop's places on a real map, and test each planned day or cluster. See references/maps.md.
 
-- Check the order, the driving time and what lies along the way.
+- Check the order, the driving time, and what lies along the way.
 - Flag any leg over 90 minutes, and any day with more than three hours of driving.
-- Compare times on mountain, island or rural roads with a second source.
+- Compare times on mountain, island, or rural roads with a second source.
 - Never state a travel time you did not look up.
 
 ## 6. Revise
 
 The trip will change many times. On each change:
 
-1. If goals, dates or needs changed, update the profile.
+1. If goals, dates, or needs changed, update the profile.
 2. Update the existing records. Do not create a second copy of a place. Mark dropped places skipped rather than deleting them.
-3. Check what the change affects: nights, route, bookings and linked days.
+3. Check what the change affects: nights, route, bookings, and linked days.
 4. Update the itinerary from the records: refresh its text in Notion, or run scripts/build_itinerary.py for files.
 5. Say briefly what changed and what is now open or unconfirmed.
 
@@ -92,9 +92,9 @@ Offer a Google Maps export when the bases settle, and again before departure.
 
 ## Care
 
-- Do not book, pay or message a property. Prepare the details and let them do it.
+- Do not book, pay, or message a property. Prepare the details and let them do it.
 - Set booked only when they say so or a confirmation shows it.
-- Check official sources for entry rules, closures and hazards, and give the date checked.
+- Check official sources for entry rules, closures, and hazards, and give the date checked.
 - Keep private needs out of maps and anything shared with others.
 
 ## Hand off

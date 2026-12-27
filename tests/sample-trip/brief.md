@@ -4,7 +4,7 @@ Prepared for a trip on 3–10 May 2027. Researched 27 December 2026.
 
 ## What makes this place itself
 
-Bali is a small volcanic island where rain falling on the mountains is shared, field by field, all the way down to the sea. For about a thousand years farmers have organized that sharing through temples, so a rice terrace here is a farm, a waterworks and a place of worship at once. The island now receives about [seven million foreign visitors a year](https://en.wikipedia.org/wiki/Bali), who depend on the same water, land and roads.
+Bali is a small volcanic island where rain falling on the mountains is shared, field by field, all the way down to the sea. For about a thousand years farmers have organized that sharing through temples, so a rice terrace here is a farm, a waterworks, and a place of worship at once. The island now receives about [seven million foreign visitors a year](https://en.wikipedia.org/wiki/Bali), who depend on the same water, land, and roads.
 
 ## Finding your way around
 
@@ -18,12 +18,12 @@ It helps to think of the island as six regions:
 
 - **The volcanic highlands** run through the center and northeast. They include Mount Agung, the highest peak, the Batur caldera with its lake, and a cooler area of forest and lakes around Bedugul. The rivers begin here.
 - **The southern slopes** fall gently from the highlands toward the sea. This is the main rice country, cut by deep river valleys. Ubud sits in the middle of it, and Tabanan is to the west.
-- **The southern lowlands** hold the capital, Denpasar, the airport and the beach towns of Kuta and Sanur. This is the most urban part of the island.
+- **The southern lowlands** hold the capital, Denpasar, the airport, and the beach towns of Kuta and Sanur. This is the most urban part of the island.
 - **The limestone south** is the Bukit, a dry, rocky peninsula that hangs below the airport, together with the island of Nusa Penida offshore.
 - **The east** is the regency, or district, of Karangasem, which wraps around the southern and eastern foot of Mount Agung. Its southern slopes are green with gardens and its outer coast is very dry. Candidasa is on its south shore.
-- **The north and west** are the least visited. A narrow, dry coast runs along the north past the old port of Singaraja, and the western end is mountainous, forested and partly a national park.
+- **The north and west** are the least visited. A narrow, dry coast runs along the north past the old port of Singaraja, and the western end is mountainous, forested, and partly a national park.
 
-Your three bases cross three of these regions: Ubud on the southern slopes, Lake Batur in the highlands and Candidasa in the east.
+Your three bases cross three of these regions: Ubud on the southern slopes, Lake Batur in the highlands, and Candidasa in the east.
 
 ## Biophysical history
 
@@ -47,23 +47,23 @@ The year has two main seasons. The [rains run from about October to April](https
 
 **Where to witness**
 
-- **The caldera rim at Kintamani**, in the highlands. You can see the outer wall, the younger cone, the lake and the black lava in one view. Mornings are usually clearer.
+- **The caldera rim at Kintamani**, in the highlands. You can see the outer wall, the younger cone, the lake, and the black lava in one view. Mornings are usually clearer.
 - **The lava fields below Mount Batur**, on the caldera floor. A local guide can show you where plants are returning to bare rock.
 - **The cliffs at Uluwatu**, on the Bukit. They are off your route, but close to the airport if you have spare hours on your last day.
 
 ## Ecology
 
-Most of the land you will see between Denpasar and Ubud is cultivated, but the island's native forests still hold on in the high, steep and dry places, and each region has its own kind.
+Most of the land you will see between Denpasar and Ubud is cultivated, but the island's native forests still hold on in the high, steep, and dry places, and each region has its own kind.
 
-In the wet highlands around Bedugul and Mount Batukaru, west of Batur, rainforest covers the upper slopes. Above about 1,000 metres it is a forest of [oaks, chestnut relatives and laurels](https://en.wikipedia.org/wiki/Eastern_Java-Bali_montane_rain_forests), and higher still it shrinks to mossy heath. Bedugul also shelters a stand of [Java podocarp, a tall conifer now scarce in Bali, and a palm](https://journal.ipb.ac.id/konservasi/article/view/55537), *Pinanga arinasae*, that is found only on the island. These forests hold the rain that later runs through the rice fields.
+In the wet highlands around Bedugul and Mount Batukaru, west of Batur, rainforest covers the upper slopes. Above about 1,000 metres it is a forest of [oaks, chestnut relatives, and laurels](https://en.wikipedia.org/wiki/Eastern_Java-Bali_montane_rain_forests), and higher still it shrinks to mossy heath. Bedugul also shelters a stand of [Java podocarp, a tall conifer now scarce in Bali, and a palm](https://journal.ipb.ac.id/konservasi/article/view/55537), *Pinanga arinasae*, that is found only on the island. These forests hold the rain that later runs through the rice fields.
 
-The dry northwest looks like another country. [West Bali National Park](https://en.wikipedia.org/wiki/West_Bali_National_Park) protects savanna, monsoon forest that drops many of its leaves in the dry months, mangroves and coral reef. Sandalwood grows there, along with *sawo kecik*, a hard-timbered coastal tree. The park was created in 1941 to protect the Bali tiger, but [the last confirmed tiger had been shot in 1937](https://en.wikipedia.org/wiki/Bali). Its best-known resident today is the [Bali starling](https://en.wikipedia.org/wiki/Bali_myna), a white bird with a blue mask that lives wild only in this corner of the world. Trapping for the cage trade nearly ended it. Captive breeding and release have brought some back, though poaching continues.
+The dry northwest looks like another country. [West Bali National Park](https://en.wikipedia.org/wiki/West_Bali_National_Park) protects savanna, monsoon forest that drops many of its leaves in the dry months, mangroves, and coral reef. Sandalwood grows there, along with *sawo kecik*, a hard-timbered coastal tree. The park was created in 1941 to protect the Bali tiger, but [the last confirmed tiger had been shot in 1937](https://en.wikipedia.org/wiki/Bali). Its best-known resident today is the [Bali starling](https://en.wikipedia.org/wiki/Bali_myna), a white bird with a blue mask that lives wild only in this corner of the world. Trapping for the cage trade nearly ended it. Captive breeding and release have brought some back, though poaching continues.
 
 ![Dry grass hills in West Bali National Park](https://commons.wikimedia.org/wiki/Special:FilePath/Bukit_Savana.jpg?width=1200)
 
 *Savanna in West Bali National Park in late May. The park is outside your route, but it shows how dry the island is once you leave the southern slopes. [Photo by Ni Nyoman Ira Santi Wedari](https://commons.wikimedia.org/wiki/File:Bukit_Savana.jpg), CC BY-SA 4.0.*
 
-On the southern slopes, rice fields work as wetlands made by people. Neighboring farmers agree when to flood, plant and rest their fields. When a whole valley rests together, [insects and rats lose their food and their numbers fall](https://www.degruyterbrill.com/document/doi/10.1515/9781400827633/html). In the east, farmers around the village of Sibetan, on the lower slopes of Mount Agung, grow [salak in a forest garden](https://sfcs.fao.org/giahs/giahs-around-the-world/indonesia-salak-agroforestry-system/en). Salak is a palm fruit with brown, scaly skin, often called snake fruit. It grows in the shade of bananas and coconuts, and the layers of roots and leaves help the hillside keep its water.
+On the southern slopes, rice fields work as wetlands made by people. Neighboring farmers agree when to flood, plant, and rest their fields. When a whole valley rests together, [insects and rats lose their food and their numbers fall](https://www.degruyterbrill.com/document/doi/10.1515/9781400827633/html). In the east, farmers around the village of Sibetan, on the lower slopes of Mount Agung, grow [salak in a forest garden](https://sfcs.fao.org/giahs/giahs-around-the-world/indonesia-salak-agroforestry-system/en). Salak is a palm fruit with brown, scaly skin, often called snake fruit. It grows in the shade of bananas and coconuts, and the layers of roots and leaves help the hillside keep its water.
 
 Early May is a comfortable time to walk in all of these places. Planting and harvest differ from valley to valley, so I can look into what will be in the fields and markets that week if you would like.
 
@@ -71,7 +71,7 @@ Early May is a comfortable time to walk in all of these places. Planting and har
 
 - **The salak gardens of Sibetan**, in the east. Go with a grower, who can show you the different varieties and let you taste them.
 - **Bali Botanic Garden at Bedugul**, in the highlands. It is an easy introduction to mountain plants and stands beside native forest. It would need a half-day detour from Ubud.
-- **The terraces of the Pakerisan valley**, on the southern slopes north of Ubud. Look for dragonflies, ducks and small shrines at the edges of the water.
+- **The terraces of the Pakerisan valley**, on the southern slopes north of Ubud. Look for dragonflies, ducks, and small shrines at the edges of the water.
 
 ## Social history
 
@@ -81,17 +81,17 @@ People were shaping Bali long before it was Hindu. Stone tools found at Sembiran
 
 *A stone coffin from before Hinduism reached the island, in the Bali Museum in Denpasar. [Photo by PHGCOM](https://commons.wikimedia.org/wiki/File:Neolithic_stone_sarcophagus_Bali.jpg), CC BY-SA 3.0.*
 
-New ideas came by trade. About two thousand years ago, [goods from India were reaching Sembiran](https://en.wikipedia.org/wiki/Balinese_Hinduism). Hindu and Buddhist teachings followed, mostly through Java, and were joined to the older beliefs instead of replacing them. That is why ancestors, springs and mountains are still at the center of Balinese worship. By the ninth century farmers were also forming *subak*, the [cooperatives that share irrigation water](https://whc.unesco.org/en/list/1194/), and by the eleventh their temples were coordinating whole valleys.
+New ideas came by trade. About two thousand years ago, [goods from India were reaching Sembiran](https://en.wikipedia.org/wiki/Balinese_Hinduism). Hindu and Buddhist teachings followed, mostly through Java, and were joined to the older beliefs instead of replacing them. That is why ancestors, springs, and mountains are still at the center of Balinese worship. By the ninth century farmers were also forming *subak*, the [cooperatives that share irrigation water](https://whc.unesco.org/en/list/1194/), and by the eleventh their temples were coordinating whole valleys.
 
-The next great wave came from Java. The Majapahit empire [conquered Bali in 1343](https://en.wikipedia.org/wiki/History_of_Bali), bringing its courts, literature and ideas of rank. When Islamic states later rose on Java, many Hindu nobles, priests and artists are said to have crossed to Bali. Some mountain and eastern villages kept older customs and never fully adopted the new ones. Outsiders often call them Bali Aga, or mountain Balinese. People in Trunyan [find that name insulting and prefer Bali Mula](https://en.wikipedia.org/wiki/Bali_Aga), meaning original Balinese.
+The next great wave came from Java. The Majapahit empire [conquered Bali in 1343](https://en.wikipedia.org/wiki/History_of_Bali), bringing its courts, literature, and ideas of rank. When Islamic states later rose on Java, many Hindu nobles, priests, and artists are said to have crossed to Bali. Some mountain and eastern villages kept older customs and never fully adopted the new ones. Outsiders often call them Bali Aga, or mountain Balinese. People in Trunyan [find that name insulting and prefer Bali Mula](https://en.wikipedia.org/wiki/Bali_Aga), meaning original Balinese.
 
-This history is why Bali stands apart within Indonesia. Hindus are about [87 percent of the island's people but under 2 percent of the country's](https://en.wikipedia.org/wiki/Balinese_Hinduism), where most people are Muslim. After independence, Balinese leaders had to describe their religion in terms the new state would recognize, including belief in one supreme god. Muslim, Christian, Buddhist and Chinese Balinese communities are also part of the island.
+This history is why Bali stands apart within Indonesia. Hindus are about [87 percent of the island's people but under 2 percent of the country's](https://en.wikipedia.org/wiki/Balinese_Hinduism), where most people are Muslim. After independence, Balinese leaders had to describe their religion in terms the new state would recognize, including belief in one supreme god. Muslim, Christian, Buddhist, and Chinese Balinese communities are also part of the island.
 
 The twentieth century brought two disasters that visitors seldom hear about. When Dutch troops marched on the southern courts in 1906 and 1908, royal families and their followers [walked into the gunfire or killed themselves rather than surrender](https://en.wikipedia.org/wiki/History_of_Bali), an act called *puputan*. Then, in 1965 and 1966, an army-backed purge of suspected communists killed an estimated 80,000 people in Bali, about one in twenty.
 
 Tourism grew up beside these events. After the conquests drew criticism in Europe, the Dutch set out to preserve and promote Balinese culture. In the 1930s foreign artists and anthropologists spread the picture of an island paradise. Large-scale tourism followed the [first big beach hotel in 1963 and the enlarged airport around 1970](https://en.wikipedia.org/wiki/Bali).
 
-The Balinese did not simply accept this. In 1971 local leaders set out a policy of "cultural tourism", built on the idea that [tourism should serve Bali, and not Bali tourism](https://www.espacestemps.net/articles/bali-the-discourse-of-cultural-tourism/). Shorter dances were made for visitors. The income has helped support artists and temples, while people still argue about what has been turned into a product. Residents have also refused projects outright. For more than five years, musicians, students and village councils protested against a plan to build artificial islands in Benoa Bay, beside the airport. In 2019 [the government declared the bay a conservation zone](https://news.mongabay.com/2019/10/bali-benoa-bay-mangroves-conservation-reclamation/), although campaigners say [a 2020 zoning plan](https://news.mongabay.com/2020/10/in-bali-the-pandemic-unravels-a-hard-won-campaign-to-save-benoa-bay/) weakened that protection.
+The Balinese did not simply accept this. In 1971 local leaders set out a policy of "cultural tourism", built on the idea that [tourism should serve Bali, and not Bali tourism](https://www.espacestemps.net/articles/bali-the-discourse-of-cultural-tourism/). Shorter dances were made for visitors. The income has helped support artists and temples, while people still argue about what has been turned into a product. Residents have also refused projects outright. For more than five years, musicians, students, and village councils protested against a plan to build artificial islands in Benoa Bay, beside the airport. In 2019 [the government declared the bay a conservation zone](https://news.mongabay.com/2019/10/bali-benoa-bay-mangroves-conservation-reclamation/), although campaigners say [a 2020 zoning plan](https://news.mongabay.com/2020/10/in-bali-the-pandemic-unravels-a-hard-won-campaign-to-save-benoa-bay/) weakened that protection.
 
 **Where to witness**
 
@@ -107,7 +107,7 @@ The Balinese did not simply accept this. In 1971 local leaders set out a policy 
 
 **Waste** from Denpasar and the southern resorts has gone for decades to Suwung, a landfill beside the mangroves near Sanur. The province ordered it to [stop taking food and garden waste in April 2026](https://denpasar.kompas.com/read/2026/04/01/185934678/tpa-suwung-tak-lagi-terima-sampah-organik-hari-ini?page=all) and to close that August. The national environment minister [said in June that it would not close](https://www.cnnindonesia.com/nasional/20260609142624-20-1367093/menlh-tegaskan-tak-akan-ada-penutupan-tpa-di-indonesia), so its future was still disputed in the latest reports. Homes and hotels are now expected to sort and compost much more. In rural villages, collection is often thinner and people may burn or dump what they cannot use.
 
-**City and village** life are closely tied. Denpasar grew from a market town and its name means "north of the market". The city has [about 670,000 people, and its wider urban area about 2.2 million](https://en.wikipedia.org/wiki/Denpasar), roughly half of everyone on the island. Many came for work from Balinese villages, Java and Lombok, and they build the hotels, sell the food and drive the cars that visitors rely on. Many Balinese who work in the south still go home for ceremonies in the village where their family temple is. There are no trains, and three main roads cross the mountains. A city bus network, [Trans Metro Dewata](https://en.wikipedia.org/wiki/Trans_Metro_Dewata), covers the Denpasar area, but most people travel by motorbike. Elsewhere on your route you will need a driver.
+**City and village** life are closely tied. Denpasar grew from a market town and its name means "north of the market". The city has [about 670,000 people, and its wider urban area about 2.2 million](https://en.wikipedia.org/wiki/Denpasar), roughly half of everyone on the island. Many came for work from Balinese villages, Java, and Lombok, and they build the hotels, sell the food, and drive the cars that visitors rely on. Many Balinese who work in the south still go home for ceremonies in the village where their family temple is. There are no trains, and three main roads cross the mountains. A city bus network, [Trans Metro Dewata](https://en.wikipedia.org/wiki/Trans_Metro_Dewata), covers the Denpasar area, but most people travel by motorbike. Elsewhere on your route you will need a driver.
 
 ![Front of Badung Market in Denpasar](https://commons.wikimedia.org/wiki/Special:FilePath/Badung_Market_2019.jpg?width=1200)
 
@@ -117,17 +117,17 @@ The Balinese did not simply accept this. In 1971 local leaders set out a policy 
 
 - **Badung Market, Denpasar**, in the southern lowlands. Go early in the morning and ask sellers where the vegetables were grown. The Badung River runs beside it.
 - **A canal division in the terraces north of Ubud**. Look for a notched beam or low wall that splits one stream into measured shares.
-- **Your guesthouse**. Ask where its water comes from and what happens to its food scraps. The answers will differ between Ubud, Lake Batur and Candidasa.
+- **Your guesthouse**. Ask where its water comes from and what happens to its food scraps. The answers will differ between Ubud, Lake Batur, and Candidasa.
 
 ## Threats and responses
 
 ### Fresh water
 
-More water is being used than the island replaces, and it is not shared evenly. A local environmental group, the IDEP Foundation, [estimates that tourism uses 65 percent of it](https://www.aljazeera.com/news/2019/12/01/bali-the-tropical-indonesian-island-that-is-running-out-of-water/). That figure is widely repeated and hard to verify, but wells, springs and lake levels have all been reported falling. Stroma Cole, a researcher who studies the problem, argues that the dry north and east are short of water because of choices about where to send it, and not only because of drought. IDEP is building wells that return rain to the ground, and says thousands more are needed.
+More water is being used than the island replaces, and it is not shared evenly. A local environmental group, the IDEP Foundation, [estimates that tourism uses 65 percent of it](https://www.aljazeera.com/news/2019/12/01/bali-the-tropical-indonesian-island-that-is-running-out-of-water/). That figure is widely repeated and hard to verify, but wells, springs, and lake levels have all been reported falling. Stroma Cole, a researcher who studies the problem, argues that the dry north and east are short of water because of choices about where to send it, and not only because of drought. IDEP is building wells that return rain to the ground, and says thousands more are needed.
 
 ### Loss of farmland
 
-Villas, shops and roads are replacing rice fields, fastest around the southern lowlands. Officials disagree about the pace. The governor has said [600 to 700 hectares a year](https://baliexpat.com/2025/11/28/rapid-rice-field-conversion-in-bali-raises-food-crisis-alarm/), while the head of the agriculture office gave an average of 1,254. Each lost field also weakens the canals and the cooperative that shared them. The province said in 2025 that it would stop issuing permits to build commercial property on productive land. How firmly that is enforced will decide whether it matters.
+Villas, shops, and roads are replacing rice fields, fastest around the southern lowlands. Officials disagree about the pace. The governor has said [600 to 700 hectares a year](https://baliexpat.com/2025/11/28/rapid-rice-field-conversion-in-bali-raises-food-crisis-alarm/), while the head of the agriculture office gave an average of 1,254. Each lost field also weakens the canals and the cooperative that shared them. The province said in 2025 that it would stop issuing permits to build commercial property on productive land. How firmly that is enforced will decide whether it matters.
 
 ### Flooding
 
@@ -135,21 +135,21 @@ In September 2025 more than a day of heavy rain sent rivers through Denpasar and
 
 ### Waste and pollution
 
-Plastic is the most visible form of pollution, and you may see it on beaches, especially in the rainy months when rivers and the west wind carry it ashore. Some comes from Java, but [the island's own rivers are a major source](https://hakaimagazine.com/article-short/solving-balis-rivers-of-trash/). Sungai Watch, a group founded by three siblings who grew up in Bali, has placed barriers across rivers and sorts what they catch. Bags, straws and foam containers have been banned since 2018, though the ban is often ignored.
+Plastic is the most visible form of pollution, and you may see it on beaches, especially in the rainy months when rivers and the west wind carry it ashore. Some comes from Java, but [the island's own rivers are a major source](https://hakaimagazine.com/article-short/solving-balis-rivers-of-trash/). Sungai Watch, a group founded by three siblings who grew up in Bali, has placed barriers across rivers and sorts what they catch. Bags, straws, and foam containers have been banned since 2018, though the ban is often ignored.
 
-### Coast, sea level and climate change
+### Coast, sea level, and climate change
 
 The sea is a serious long-term risk, although building has done more of the damage so far. Between 2016 and 2021 Bali's sandy shores [wore back by an average of 1.2 metres a year](https://news.mongabay.com/2024/06/balis-rapid-coastal-erosion-threatens-islands-ecosystems-communities-study/), mostly in the south. Researchers point to waves and to coastal construction, and warn that rising seas will add to both. An earlier study rated 22 percent of the coast as very highly vulnerable. Candidasa shows how this happens. In the 1970s and 1980s its reef was [dug up to make cement for new hotels](https://en.wikipedia.org/wiki/Candi_Dasa), and without the reef the waves took the beach. The stone barriers built to bring it back have had mixed results. Climate change also threatens the highlands and east through longer dry spells, and it warms the water around the reefs.
 
 **Where to witness**
 
 - **The shore at Candidasa**, in the east. Walk along the T-shaped stone barriers at low tide and look for where sand has collected and where it has not.
-- **The Badung River in central Denpasar**, in the southern lowlands. The riverside walk near the market lets you see the walls that hold the river, the drains that enter it and what floats past.
+- **The Badung River in central Denpasar**, in the southern lowlands. The riverside walk near the market lets you see the walls that hold the river, the drains that enter it, and what floats past.
 - **The edge of Ubud**. Along the back roads you will see new villas and working rice fields side by side. Notice whether the canals still run past the buildings.
 
 ## Being a good guest
 
-Tourism pays for many Balinese livelihoods, and people are used to visitors and often generous with them. It also raises the price of land, fills the roads and uses water that neighbors need. A few habits make a real difference.
+Tourism pays for many Balinese livelihoods, and people are used to visitors and often generous with them. It also raises the price of land, fills the roads, and uses water that neighbors need. A few habits make a real difference.
 
 **Before you arrive**, pay the tourist levy of 150,000 rupiah, about ten US dollars, on the [official Love Bali site](https://lovebali.baliprov.go.id/). The province says it supports culture and the environment, and some attractions may turn away visitors who have not paid.
 
@@ -159,9 +159,9 @@ Tourism pays for many Balinese livelihoods, and people are used to visitors and 
 
 **With a camera**, ask first, and accept a no. Do not photograph people bathing at a spring or grieving at a cremation. In Trunyan, where the dead are laid in the open instead of being cremated, go only with a guide from the village and follow what the families allow.
 
-**With your money**, choose places that Balinese people own. [JED](https://jed.or.id/), a network started in 2002 and run by villages, arranges visits to Sibetan and Tenganan, and asks for at least three days' notice. Local guides on Mount Batur, weavers in Tenganan and small guesthouses also keep more of what you spend nearby.
+**With your money**, choose places that Balinese people own. [JED](https://jed.or.id/), a network started in 2002 and run by villages, arranges visits to Sibetan and Tenganan, and asks for at least three days' notice. Local guides on Mount Batur, weavers in Tenganan, and small guesthouses also keep more of what you spend nearby.
 
-**With water and waste**, take short showers, reuse towels and carry a bottle to refill. Single-use plastic bags, straws and bottles are against the visitor rules as well as a burden on the island.
+**With water and waste**, take short showers, reuse towels, and carry a bottle to refill. Single-use plastic bags, straws, and bottles are against the visitor rules as well as a burden on the island.
 
 Riding a motorbike requires a proper license and a helmet, and an accident without them may not be covered by your insurance.
 

@@ -3,8 +3,8 @@
 Ask these questions of any place. They come from "Where You At: Travel Edition". Answer them in the voice described in writing-a-brief.md.
 
 ## Orientation first
-Before the lenses, help the reader find their way. Where does this place sit among its neighbors, seas and mountains? What are its main regions, and how do they differ?
-Look for: four to seven broad bioregions, drawn from landform, water and vegetation rather than from administrative lines. Give each a plain name, its rough position, its character and one or two towns they will hear about. Say where the cities are.
+Before the lenses, help the reader find their way. Where does this place sit among its neighbors, seas, and mountains? What are its main regions, and how do they differ?
+Look for: four to seven broad bioregions, drawn from landform, water, and vegetation rather than from administrative lines. Give each a plain name, its rough position, its character, and one or two towns they will hear about. Say where the cities are.
 Use these regions to situate every place named later.
 
 ## Biophysical history
@@ -13,12 +13,12 @@ Look for: how the land formed, in order, and the shape that left; volcanoes, gla
 
 ## Ecology
 What are the keystone species? Primary plant associations? Examples of edible plants?
-Look for: the plant communities of each region, with named native species; what is protected, where and how well; what has been lost; and what is farmed, gathered or sold in markets. Cover both the cultivated and the conserved land. Say what is happening in the season of the visit.
+Look for: the plant communities of each region, with named native species; what is protected, where, and how well; what has been lost; and what is farmed, gathered, or sold in markets. Cover both the cultivated and the conserved land. Say what is happening in the season of the visit.
 Never suggest foraging or eating a wild plant without a qualified local guide.
 
 ## Social history
 What peoples were and/or are indigenous to this place? What practices did they use to tend the land? How did land use change over time?
-Look for: the earliest known people and beliefs; each wave of settlement and what it changed; how this place differs from the country around it; colonization, violence, migration and labor; living communities and their own accounts; and how culture has responded to tourism, including where people have resisted or set limits.
+Look for: the earliest known people and beliefs; each wave of settlement and what it changed; how this place differs from the country around it; colonization, violence, migration, and labor; living communities and their own accounts; and how culture has responded to tourism, including where people have resisted or set limits.
 
 ## Infrastructure
 Where does your water come from? How is your power generated? Where does your garbage go? What impacts have this infrastructure had?
@@ -26,11 +26,11 @@ Look for: how each system works from source to visitor, and who built or control
 
 ## Threats and responses
 What are the major threats to ecological and social integrity? Who is working to address them?
-Look for: water, farmland and forest loss, flooding and fire, waste and pollution, coasts and climate change, and pressure on housing, work or culture. Cover those that apply and say how serious each is, including any the reader may expect that matter less here. For each, name who is responding, what has improved and what has stalled. If you find no response, say so.
+Look for: water, farmland and forest loss, flooding and fire, waste and pollution, coasts and climate change, and pressure on housing, work, or culture. Cover those that apply and say how serious each is, including any the reader may expect that matter less here. For each, name who is responding, what has improved, and what has stalled. If you find no response, say so.
 
 ## Being a good guest
 How has tourism shaped this place? Who earns from it, who bears its costs, and what do residents say about it? What do hosts ask of visitors?
-Look for: official rules, fees and permits; the customs of homes, streets and sacred places, with the reason for each; photography; community-run and locally owned options; places and times to stay away.
+Look for: official rules, fees, and permits; the customs of homes, streets, and sacred places, with the reason for each; photography; community-run and locally owned options; places and times to stay away.
 
 ## Lenses to explore on the trip
-The reader has not heard of lenses. Explain that each section was a way of looking at the same land, and that a place comes alive where two or more meet. Give one example from this place, following one thing, such as a river, a crop or a road, through several sections. Then introduce the threads as questions they can carry with them.
+The reader has not heard of lenses. Explain that each section was a way of looking at the same land, and that a place comes alive where two or more meet. Give one example from this place, following one thing, such as a river, a crop, or a road, through several sections. Then introduce the threads as questions they can carry with them.

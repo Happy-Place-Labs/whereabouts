@@ -3,7 +3,7 @@
 
     python3 build_itinerary.py <trip-folder> [--include-private]
 
-Needs, notes and items to confirm stay out unless --include-private is given.
+Needs, notes, and items to confirm stay out unless --include-private is given.
 """
 import argparse
 import re
@@ -128,7 +128,7 @@ def stop_section(stop, tables, private):
                           ("strenuous", "Strenuous"), ("", "Other options")):
         out.append(section(title, [place_item(p, private) for p in menu if p["effort"] == effort]))
 
-    out.append(section("To read, watch or hear", [
+    out.append(section("To read, watch, or hear", [
         f"<li>{link(m['link'], m['title'])}, {text(m['creator'])}. {text(m['why'])}</li>"
         for m in tables["media"]
         if stop["id"] in split(m["stop_ids"]) and m["status"] != "skipped"]))

@@ -86,7 +86,7 @@ class CheckTest(TripCase):
         found = self.warnings()
         for expected in ("no stop for the night of 2027-05-05", "outside its stop's dates",
                          "no checked_on", "no coordinates", "active thread with no linked place",
-                         "not linked to a thread, place or stop"):
+                         "not linked to a thread, place, or stop"):
             self.assertIn(expected, found)
 
     def test_overlap(self):

@@ -12,17 +12,17 @@ Inspired by “Where You At?”, a 1981 bioregional quiz published in Coevolutio
 
 ## What it does with your data
 
-- **Writes a trip repository** (your profile, the brief, records and a journal) to storage you choose: Notion, a folder or project, a page in the app you are using, or files you download. The profile can include private needs such as food or health requirements.
-- **Runs three local scripts** that check the trip records, build a readable itinerary and export a map file. They use only the Python standard library, read and write files in your trip folder, and make no network requests.
-- **Sends queries to the tools you have connected**, such as web search, maps and travel search. Those services handle the queries under their own terms.
+- **Writes a trip repository** (your profile, the brief, records, and a journal) to storage you choose: Notion, a folder or project, a page in the app you are using, or files you download. The profile can include private needs such as food or health requirements.
+- **Runs three local scripts** that check the trip records, build a readable itinerary, and export a map file. They use only the Python standard library, read and write files in your trip folder, and make no network requests.
+- **Sends queries to the tools you have connected**, such as web search, maps, and travel search. Those services handle the queries under their own terms.
 
 ## Skills
 
 | Skill | Use it to |
 | --- | --- |
 | `place-briefing` | understand a place and find threads to follow |
-| `trip-planner` | choose bases, build an itinerary and export it to Google Maps |
-| `field-companion` | decide what to do today, print field sheets and keep a journal |
+| `trip-planner` | choose bases, build an itinerary, and export it to Google Maps |
+| `field-companion` | decide what to do today, print field sheets, and keep a journal |
 
 ## Development
 

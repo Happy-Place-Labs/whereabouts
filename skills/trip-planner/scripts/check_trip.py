@@ -157,7 +157,7 @@ def check(folder):
             warnings.append(f"threads.csv {thread['id']}: active thread with no linked place")
     for item in tables["media"]:
         if not any(split(item[c]) for c in ("thread_ids", "place_ids", "stop_ids")):
-            warnings.append(f"media.csv {item['id']}: not linked to a thread, place or stop")
+            warnings.append(f"media.csv {item['id']}: not linked to a thread, place, or stop")
     return errors, warnings
 
 

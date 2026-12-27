@@ -2,8 +2,8 @@
 
 Maps have three jobs. Use a real map for each. Do not draw a schematic instead.
 
-1. Understand: found maps, images and videos of terrain, water and history, credited and linked.
-2. Plan: an interactive map with routes and times. Use Notion map views to browse places, and Mapbox to test routes. Without Notion, or if they prefer one map for everything, use Mapbox for both: show the saved places for a stop with a color per category, let them narrow by status, thread or effort, find more nearby, then draw the route on the same map. A map in the conversation is not saved, so write every place they keep or drop to the records, and redraw from the records next time.
+1. Understand: found maps, images, and videos of terrain, water, and history, credited and linked.
+2. Plan: an interactive map with routes and times. Use Notion map views to browse places, and Mapbox to test routes. Without Notion, or if they prefer one map for everything, use Mapbox for both: show the saved places for a stop with a color per category, let them narrow by status, thread, or effort, find more nearby, then draw the route on the same map. A map in the conversation is not saved, so write every place they keep or drop to the records, and redraw from the records next time.
 3. Get around: places in Google Maps or Apple Maps on their phone.
 
 ## Links
@@ -30,7 +30,7 @@ Run scripts/export_kml.py if this skill has it. Otherwise write one file per sto
   </Document>
 </kml>
 
-Longitude comes first. Escape &, < and > in text. Leave out private fields. Say which places were skipped for lack of coordinates.
+Longitude comes first. Escape &, <, and > in text. Leave out private fields. Say which places were skipped for lack of coordinates.
 
 Then tell the traveler:
 

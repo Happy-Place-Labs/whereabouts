@@ -1,6 +1,6 @@
 # Bali, seven nights
 
-Invented sample trip. No real traveler's dates, names, needs or bookings.
+Invented sample trip. No real traveler's dates, names, needs, or bookings.
 
 ## Purpose
 

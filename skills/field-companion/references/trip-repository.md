@@ -4,7 +4,7 @@ Each trip has one home. Everything else is a copy.
 
 ## Find or create
 
-1. Look for an existing trip in Notion, connected folders, the current project and files in this conversation. Match on destination and dates.
+1. Look for an existing trip in Notion, connected folders, the current project, and files in this conversation. Match on destination and dates.
 2. If you find one, use it. Map its fields to those below. Ask before changing its structure.
 3. If you find none, choose the first option that is available, tell the traveler where it will live, and let them change it:
    a. Notion, if connected
@@ -17,7 +17,7 @@ Each trip has one home. Everything else is a copy.
 
 - Itinerary: what the traveler reads. Built from the records.
 - Profile: purpose, dates and arrival, people, needs (private), pace and firmness, threads and route, open questions, decisions.
-- Brief: an orientation, the five lenses and the threads, with sources linked in the text and the date checked.
+- Brief: an orientation, the five lenses, and the threads, with sources linked in the text and the date checked.
 - Records: places, stops, threads, media.
 - Journal: dated entries in the traveler's own words.
 
@@ -46,10 +46,10 @@ A place is anything that can be a pin. A stop is where they sleep. A thread is a
 
 ## In Notion
 
-- Create one trip page with four pages, Itinerary, Profile, Brief and Journal, and four databases, Places, Stops, Threads and Media.
-- Relate Places to Stops and Threads, and Media to Threads, Places and Stops. Allow many on both sides.
+- Create one trip page with four pages, Itinerary, Profile, Brief, and Journal, and four databases, Places, Stops, Threads, and Media.
+- Relate Places to Stops and Threads, and Media to Threads, Places, and Stops. Allow many on both sides.
 - Use a place property for location, select properties for the values above, and names in plain words, such as "To confirm".
-- Add views of Places: an overview map, a map filtered to each stop, a list by status and a list of items to confirm.
+- Add views of Places: an overview map, a map filtered to each stop, a list by status, and a list of items to confirm.
 - On the Itinerary page, give each stop a section with short text and its filtered map and list. Link place names to their records.
 - If a tool cannot set something, such as pin colors, tell the traveler how to do it by hand.
 - Before running a script, write a temporary copy of the records in the file format. Discard it afterward.
@@ -61,9 +61,9 @@ Use assets/trip-template/. Records are CSV files with the field names above as h
 ## Keep it in sync
 
 - Change the records first, then update the itinerary.
-- There is one working itinerary. A PDF, Word file, Google Doc or email is a snapshot; mark it "As of" with the date.
-- If the traveler edits the itinerary or a snapshot, list the differences, ask which to keep, update the records and rebuild.
+- There is one working itinerary. A PDF, Word file, Google Doc, or email is a snapshot; mark it "As of" with the date.
+- If the traveler edits the itinerary or a snapshot, list the differences, ask which to keep, update the records, and rebuild.
 
 ## Private
 
-Needs, notes, items to confirm and the journal are private. Leave them out of maps and shared copies unless the traveler asks for them.
+Needs, notes, items to confirm, and the journal are private. Leave them out of maps and shared copies unless the traveler asks for them.

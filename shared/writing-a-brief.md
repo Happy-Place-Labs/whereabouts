@@ -4,18 +4,19 @@ Write for a curious friend who has never been there and does not know the names.
 
 ## Rules
 
-1. **Write full sentences and tell what happened.** Say what came first, what it caused and what remains. Do not write notes with labels, such as "Water:" or "See it:", or lists of facts run together with semicolons.
-2. **Set the map before using names.** Introduce the main regions in the orientation section. After that, place every village, river or mountain within one of them the first time it appears: "Sibetan, a village on the slopes below Mount Agung in the east".
+1. **Write full sentences and tell what happened.** Say what came first, what it caused, and what remains. Do not write notes with labels, such as "Water:" or "See it:", or lists of facts run together with semicolons.
+2. **Set the map before using names.** Introduce the main regions in the orientation section. After that, place every village, river, or mountain within one of them the first time it appears: "Sibetan, a village on the slopes below Mount Agung in the east".
 3. **Explain unfamiliar words where they first appear.** Give the local word, then what it means in the same sentence.
-4. **Be specific.** Use names, dates, numbers, species and distances. Replace "many plants" with the plants. Turn a large number into something they can picture.
+4. **Be specific.** Use names, dates, numbers, species, and distances. Replace "many plants" with the plants. Turn a large number into something they can picture.
 5. **Say what it means for them.** "The rains usually end in April, so in May the paths are drier" is more useful than "Seasons matter".
 6. **Draw distinctions within the place.** Compare coast and highlands, wet side and dry side, city and village, or one community and another. Few things are true of a whole region.
-7. **State ordinary facts plainly.** Look up season, climate and customs, and include them. If something is unsettled, say what is known and offer to look further. Save warnings for safety, access, and claims that sources dispute. Do not describe your research process.
+7. **State ordinary facts plainly.** Look up season, climate, and customs, and include them. If something is unsettled, say what is known and offer to look further. Save warnings for safety, access, and claims that sources dispute. Do not describe your research process.
 8. **Keep subjects apart.** Give each threat its own paragraph. Join two topics only when you explain how one leads to the other.
 9. **Link the source on the words it supports**, as in "the inner caldera collapsed [about 20,000 years ago](url)". Do not use numbered notes or a list of sources at the end.
-10. **Avoid lines that sound wise and say little**, such as "Water is the spine", and vague praise such as "rich", "vibrant" or "unique".
+10. **Avoid lines that sound wise and say little**, such as "Water is the spine", and vague praise such as "rich", "vibrant", or "unique".
+11. **Use the Oxford comma** in every list of three or more: "rock, water, and forest".
 
-## Maps, images and video
+## Maps, images, and video
 
 Place each one beside the point it explains. There is no separate media section in the brief.
 
