@@ -111,23 +111,20 @@ The route block shows Stops:
 | Dates | table | SHOW "Name", "Dates", "Lodging", "Getting there"; WRAP CELLS true; WIDTH "Name" 160, "Dates" 200, "Lodging" 150, "Getting there" 200; SORT BY "Dates" ASC; FILTER "Status" IN ("Planned", "Booked", "Done") |
 | Map | map | MAP BY "Location"; SHOW "Name", "Dates"; FILTER "Status" IN ("Planned", "Booked", "Done") |
 
-Each stop's block shows Places. Choose its tabs from the stop's Firmness. Stops in one trip can differ.
+Each stop's block shows Places, with the same three tabs for every stop. Only the first tab changes, because that is the one they see. Stops in one trip can differ, and a traveler can start with the menu and look at the schedule as they add dates.
 
-| Structure | Tabs |
+| Structure | Tabs, in order |
 |---|---|
-| Spontaneous or open | Things to do, Map |
-| Anchored | Plans and ideas, Map |
-| Scheduled | Day by day, Spare options, Map |
+| Spontaneous or open | Things to do, Schedule, Map |
+| Anchored or scheduled | Schedule, Things to do, Map |
 
 | Tab | Type | Settings |
 |---|---|---|
 | Things to do | table | SHOW "Name", "About", "Date"; WRAP CELLS true; WIDTH "Name" 200, "About" 320, "Date" 190; GROUP BY "Category" HIDE EMPTY; SORT BY "Date" ASC, "Status" DESC; FILTER "Stops" = "{stop}" AND "Category" != "Lodging" AND "Status" != "Skipped" |
-| Plans and ideas | table | SHOW "Date", "Name", "About", "Category"; WRAP CELLS true; WIDTH "Date" 190, "Name" 190, "About" 280, "Category" 100; SORT BY "Date" ASC, "Status" DESC; FILTER, the same |
-| Day by day | list | SHOW "Name", "Date", "About"; GROUP BY "Day" HIDE EMPTY; SORT BY "Date" ASC; FILTER, the same with AND "Date" IS NOT EMPTY |
-| Spare options | table | SHOW "Name", "About", "Category"; WRAP CELLS true; SORT BY "Status" DESC; FILTER, the same with AND "Date" IS EMPTY |
+| Schedule | table | SHOW "Date", "Name", "About", "Category"; WRAP CELLS true; WIDTH "Date" 190, "Name" 190, "About" 280, "Category" 100; SORT BY "Date" ASC, "Status" DESC; FILTER, the same |
 | Map | map | MAP BY "Location"; SHOW "Name", "Category"; FILTER "Stops" = "{stop}" AND "Status" != "Skipped" AND ("Category" != "Lodging" OR "Status" IN ("Planned", "Booked", "Done")) |
 
-An open stop is a menu, so it is grouped by category. The others run in order of time. The sort puts dated places first, then must-dos, then maybes. The map shows the chosen lodging but not the other options. Leave the map out until at least two places have a location.
+Things to do is a menu, grouped by category. Schedule runs in order of time, with places that have no date at the end, must-dos first. The map shows the chosen lodging but not the other options. Leave the map out until at least two places have a location.
 
 Spontaneous describes the whole trip, so its stops are saved as open. After the last planned stop, add a section called "Where next?" with a block of Stops:
 
@@ -147,6 +144,8 @@ If those stops have no photos, use a table without the cover settings, because e
 
 ### Change a stop's layout
 
-Update the stop's Firmness, then its text and tabs. The places stay the same. Change the tabs that are there instead of making new ones: rename the view, then use CLEAR FILTER, CLEAR GROUP BY, or CLEAR SORT before the new settings.
+Update the stop's Firmness and its text. The places stay the same. To put the other tab first, swap the two tables: give each one the other's name and settings, with CLEAR GROUP BY on the one that becomes Schedule. Do not make new tabs.
+
+If they start giving dates to most places at an open stop, offer once to put the schedule first.
 
 Notion treats removing a block from a page as a deletion. If one is left over, ask before you remove it. Never allow Notion to delete content without a yes.
