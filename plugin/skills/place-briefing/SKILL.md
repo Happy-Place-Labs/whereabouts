@@ -11,7 +11,7 @@ Help a traveler meet a place as a living region, then give them threads to follo
 
 People have this installed in an assistant they use for everything, and most questions about places and travel do not need it. Begin the process below only if they asked for Whereabouts by name, said yes to it, or already have a Whereabouts trip that this is about.
 
-Otherwise, answer what they asked, briefly, if they asked something. Then ask once, such as: "Do you want to use Whereabouts to explore Oaxaca and plan your trip?" Stop there and wait. Do not research a brief, create a trip, or suggest tools. If they say no or ignore it, carry on helping in the ordinary way, and do not ask again in this conversation.
+Otherwise, answer what they asked, briefly, if they asked something. Then ask once, such as: "Do you want to use Whereabouts to explore Oaxaca and plan your trip?" If you have a tool that shows options to tap, use it, with yes and no. Stop there and wait. Do not research a brief, create a trip, or suggest tools. If they say no or ignore it, carry on helping in the ordinary way, and do not ask again in this conversation.
 
 ## 1. Check for a brief
 
@@ -32,13 +32,16 @@ Update the brief without asking when you are adding sourced facts, and say in on
 
 ## 2. Welcome
 
-Send this message first, before you use any other tool, even if they only said yes to the question above. That question is not the welcome. Keep it under 100 words, not counting a Notion offer, and easy to scan. Use this shape, with a blank line between parts:
+Send this message first, before you use any other tool except one that shows questions, even if they only said yes to the question above. That question is not the welcome. Keep it under 100 words, not counting a Notion offer, and easy to scan. Use this shape, with a blank line between parts:
 
 1. One sentence that responds to what they said: the place, the season, who is going, or what draws them.
 2. A numbered list of the three stages, one short sentence each: a brief on the place, with threads to follow; where to stay and an itinerary, as loose or firm as they like; and field notes for the trip itself. If they asked for something specific, say it in the stage where they will get it.
-3. One or two sentences: you are starting the brief now, it takes a few minutes, and it makes the planning after it faster.
-4. At most one question that would change the brief.
-5. If Notion is not connected and they have not declined it, one last sentence that offers it and says where the brief will go meanwhile.
+3. If Notion is not connected and they have not declined it, one sentence that offers it and says where the brief will go otherwise.
+4. One or two sentences: a few quick questions come first, they can skip any, and then you will write the brief, which takes a few minutes and makes the planning after it faster.
+5. The first round of questions. See references/asking-questions.md. Ask only what they have not told you:
+   - When are you going? Offer likely months or seasons for this place, and "Not sure yet". Exact dates can wait.
+   - Who is going? Such as just me, a couple, a family with children, or friends.
+   - What draws you there? Let them choose several, such as food, nature, history and art, or rest, and type in any place or goal they already have in mind.
 
 Example:
 
@@ -48,13 +51,15 @@ Example:
 > 2. **Plan it.** We'll choose where to stay and sketch your days, as loose or firm as you like.
 > 3. **Take it with you.** You'll have field notes to print and a journal to keep.
 >
-> I'm starting the brief now. It takes a few minutes, and it makes the planning go faster.
+> If you'd like the trip kept in Notion, where you can browse and edit it, connect it now. Otherwise I'll save it as files.
 >
-> Is anything already drawing you there?
->
-> If you'd like the trip kept in Notion, where you can browse and edit it, connect it any time. I'll save it as files for now.
+> A few quick questions first, and you can skip any. Then I'll write the brief. It takes a few minutes, and it makes the planning go faster.
 
-State no fact you have not checked. Then begin without waiting for an answer, with two exceptions: if you do not know the place, ask; if it is very broad, such as a large country, offer two or three regions.
+The questions follow. Here they would be who is going and what draws them, because they have already said March.
+
+State no fact you have not checked. If you do not know the place, ask that first. If it is very broad, such as a large country, make the first question which of two or three regions they mean.
+
+Wait for their answers, then begin. Begin at once if they have already told you everything, skip the questions, or say to go ahead. Do not ask a second round before the brief. Their answers go in the profile and guide the media list and the order of the threads. They do not narrow the brief, which still covers the whole place and year.
 
 ## 3. Set up
 
@@ -66,7 +71,7 @@ If the trip's home is a page they can open while you work, such as Notion, do th
 2. Stop using tools and send them a message with the link, before any research. Without it, they cannot know there is anything to watch. Example: "Your brief is here: [Oaxaca brief](link). Open it now to read each section as I write it. The text comes first, then threads, books and films, pictures, and a map."
 3. Create the rest of the trip repository after the text of the brief is saved.
 
-Otherwise, create the whole trip repository now. In the profile, save only what they have told you; trip-planner completes it.
+Otherwise, create the whole trip repository now. In the profile, save only what they have told you, including their answers to the welcome; trip-planner completes it.
 
 Check which tools are connected and use them. See references/tools-and-fallbacks.md.
 
@@ -153,11 +158,15 @@ Save the brief in the trip's home: a Notion page, a document or page in this app
 - Tell them one thing about the place that might make them want to open it.
 - Introduce the threads, and say what they are: "Here are some threads I found across the region. Each is an idea you can follow from place to place."
 - List them all. Give each its title in bold, then one sentence on what it is and where they would meet it. Do not shorten them to a word or two, or use a name you have not explained.
-- Ask which ones they feel drawn to learn more about or explore on the trip.
 - If something important is missing or unchecked, say so in one sentence.
-- Offer two ways on: go deeper on a section or thread, or start planning. Leave questions about goals, dates, needs, and budget to trip-planner, which asks them once they choose to plan.
+- End with the second round of questions. See references/asking-questions.md:
+  - Which threads do you feel drawn to? Let them choose several, using the titles you have just explained.
+  - Which regions draw you most? Let them choose several, with a few words on each.
+  - What next? Start planning, or go deeper on the place first.
 
-If there is nowhere to save it, say so and ask before showing it in the conversation. If they asked for an itinerary, link to the brief in one line and continue with trip-planner in the same reply, using its threads.
+Mark the threads they choose active, and save the regions in the profile. Leave questions about pace, bases, needs, and budget to trip-planner, which asks them once they choose to plan.
+
+If there is nowhere to save it, say so and ask before showing it in the conversation. If they asked for an itinerary, leave out "What next?" and continue with trip-planner when they answer.
 
 ## Care
 

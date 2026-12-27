@@ -17,6 +17,7 @@ TARGETS = {
     "writing-a-brief.md": ("references", ("place-briefing",)),
     "trip-repository.md": ("references", ALL),
     "tools-and-fallbacks.md": ("references", ALL),
+    "asking-questions.md": ("references", ("place-briefing", "trip-planner")),
     "maps.md": ("references", ("trip-planner",)),
     "trip-template": ("assets", ALL),
     "field-sheet.html": ("assets", ("field-companion",)),

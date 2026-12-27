@@ -11,13 +11,13 @@ Turn possibilities into a trip the traveler can live inside. Bases come first, o
 
 People have this installed in an assistant they use for everything, and most questions about places and travel do not need it. Begin the process below only if they asked for Whereabouts by name, said yes to it, or already have a Whereabouts trip that this is about.
 
-Otherwise, answer a small request, such as comparing two routes, directly. For an itinerary, ask before you plan. Then ask once, such as: "Do you want to use Whereabouts to explore Oaxaca and plan your trip? It starts with a brief on the place, then builds your days around it." Stop there and wait. Do not research a brief, create a trip, or suggest tools. If they say no or ignore it, carry on helping in the ordinary way, and do not ask again in this conversation.
+Otherwise, answer a small request, such as comparing two routes, directly. For an itinerary, ask before you plan. Then ask once, such as: "Do you want to use Whereabouts to explore Oaxaca and plan your trip? It starts with a brief on the place, then builds your days around it." If you have a tool that shows options to tap, use it, with yes and no. Stop there and wait. Do not research a brief, create a trip, or suggest tools. If they say no or ignore it, carry on helping in the ordinary way, and do not ask again in this conversation.
 
 ## 1. Find the trip
 
 Find the trip repository, or set one up. See references/trip-repository.md. Read the profile, stops, and threads, then choose what fits:
 
-- There is no brief, and they want an itinerary or places to stay: run place-briefing now, before you ask about hotels, dates, or anything else. A place name is enough to begin. Include its welcome, and do not wait for approval. Then return to their request in the same reply, and ask what you still need.
+- There is no brief, and they want an itinerary or places to stay: run place-briefing now, before you ask about hotels or anything else. A place name is enough to begin. Include its welcome and first questions, and share the finished brief with its second round. When they answer, return to their request here.
 - There is no brief, and they have a specific question, such as which of two routes is quicker: answer it, without creating a trip. Then offer a brief in one sentence.
 - There is a brief but no stops: continue to step 2.
 - There are stops already: go to the step that fits the request. For any change, use step 6.
@@ -31,13 +31,18 @@ Check which tools are connected and use them. If any are missing and have not be
 
 ## 2. Complete the profile
 
-Ask a few questions at a time, and skip what is already answered. For a narrow request, such as comparing two routes, ask only what it needs.
+Read the profile first, and skip what is already answered. For a narrow request, such as comparing two routes, ask only what it needs. See references/asking-questions.md for how to ask.
+
+Begin with the third round of questions:
+
+- How planned should it be? Open, with a list to choose from each day; anchored, with one or two fixed things on some days; or scheduled, with set times.
+- How energetic? Relaxed, balanced, or full days. If people in the group differ, let them say so.
+- How many home bases, with day trips from each? Offer numbers that suit the regions they chose, and the length of the trip if you know it, and say what each would mean.
+
+In the same message, ask in words how many nights they have, if you do not know, and whether there is anything about food, health, access, or budget to plan around. Then propose routes. Ask about the rest below only when the answer would change what you do next:
 
 - Dates, and arrival and departure points. Look up the weather, crowds, closures, and ceremonies for those dates in each region, because the brief describes the whole year
 - Who is going, and where their energy or interests differ
-- Food, health, access, and budget needs that would rule a place out
-- How many moves feel right
-- How firm the plan should be: open, anchored, or scheduled
 - Whether threads should shape the route, or enrich a route chosen for other reasons
 
 ## 3. Choose bases
