@@ -52,7 +52,7 @@ This close to the equator it is always warm, and the wind makes the seasons. Fro
 
 ## Ecology
 
-The volcanoes, the rain, and the old land bridge to Asia decided what could live here. Walk down from the peaks, and the forest changes with the water. High up, where cloud settles, there are mossy forests of [oaks, chestnut relatives, and laurels](https://en.wikipedia.org/wiki/Eastern_Java-Bali_montane_rain_forests). Below them, evergreen rainforest once covered the wet southern slopes. In the dry northwest, many trees drop their leaves to survive the rainless months, and the forest opens into [savanna, mangroves, and coral reef](https://en.wikipedia.org/wiki/West_Bali_National_Park).
+The volcanoes, the rain, and the old land bridge to Asia shaped what lives here. Walk down from the peaks, and the forest changes with the water. High up, where cloud settles, there are mossy forests of [oaks, chestnut relatives, and laurels](https://en.wikipedia.org/wiki/Eastern_Java-Bali_montane_rain_forests). These forests shape the mountains in return, holding the rain and building the soil. Below them, evergreen rainforest once covered the wet southern slopes. In the dry northwest, many trees drop their leaves to survive the rainless months, and the forest opens into [savanna, mangroves, and coral reef](https://en.wikipedia.org/wiki/West_Bali_National_Park).
 
 ![Dry grass hills in West Bali National Park](https://commons.wikimedia.org/wiki/Special:FilePath/Bukit_Savana.jpg?width=1200)
 

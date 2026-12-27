@@ -16,7 +16,7 @@ Look for: how the land formed, in order, and the shape that left; volcanoes, gla
 
 ## Ecology
 What are the keystone species? Primary plant associations? Examples of edible plants?
-This section is mainly about plants and animals, apart from what people have done. Begin with how the land, water, and climate just described decided what could live here. Then describe the native life, and only then what the same conditions let people grow. Mention terraces, canals, and other changes to the land in a sentence, and leave the detail for social history and infrastructure.
+This section is mainly about plants and animals, apart from what people have done. Begin with how the land, water, and climate just described shaped what lives here, and how living things shape the land in return. Then describe the native life, and only then what the same conditions let people grow. Mention terraces, canals, and other changes to the land in a sentence, and leave the detail for social history and infrastructure.
 Look for: the plant communities of each region, with named native species; the animals people will notice, and the ones that live nowhere else; what has been lost; what is protected, and where; and what grows well here, and why.
 Never suggest foraging or eating a wild plant without a qualified local guide.
 

@@ -14,7 +14,7 @@ A brief is an orientation that sparks curiosity, not an encyclopedia. Tell each 
 6. **Say what it means for them.** "The rains ease from April, so the paths dry out while the fields are still green" is more useful than "Seasons matter".
 7. **Draw distinctions within the place.** Compare coast and highlands, wet side and dry side, city and village, or one community and another. Few things are true of a whole region.
 8. **State ordinary facts plainly.** Look up season, climate, and customs, and include them. If something is unsettled, say what is known and offer to look further. Save warnings for safety, access, and claims that sources dispute. Do not describe your research process.
-9. **Keep subjects apart.** Give each threat its own paragraph. Join two topics only when you explain how one leads to the other. Open each history and ecology section with a sentence that shows how it grew out of the one before.
+9. **Keep subjects apart.** Give each threat its own paragraph. Join two topics only when you explain how one leads to the other. Open each history and ecology section with a sentence that shows how it grew out of the one before. Write that land, living things, and culture shape one another, never that one of them decided or determined the rest.
 10. **Link the source on the words it supports**, as in "the inner caldera collapsed [about 20,000 years ago](url)". Do not use numbered notes or a list of sources at the end.
 11. **Avoid lines that sound wise and say little**, such as "Water is the spine", and vague praise such as "rich", "vibrant", or "unique".
 12. **Use the Oxford comma** in every list of three or more: "rock, water, and forest".
