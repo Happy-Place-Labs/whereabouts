@@ -40,4 +40,4 @@ Look for: official rules, fees, and permits; the customs of homes, streets, and 
 
 ## Threads to explore
 What questions connect these sections?
-Say in a sentence or two that threads connect what the reader has just read, and that each is a question to carry with them. Then give each thread one sentence on what it is about, its question, and one place to begin. Most should invite the reader to enjoy and discover something, not to weigh a problem.
+Say in a sentence or two that each thread is an idea that connects what the reader has just read, with a question to carry along. Then give each thread one sentence on what it is about, its question, and one place to begin. Most should invite the reader to enjoy and discover something, not to weigh a problem.

@@ -20,7 +20,6 @@ Example:
 >
 > Without them, I'll use web search and Google Maps links.
 
-
 ## What each is for
 
 Notion
@@ -54,5 +53,4 @@ Another connected tool that does the same job is just as good. Prefer what they 
 
 - Name the source of ratings, prices, hours, and travel times, with the date.
 - Save the name, link, and the traveler's own notes. Do not copy review text into the trip.
-- Do not treat a booking site's ranking as a recommendation.
 - If a tool fails, retry once, use the fallback, and say so in one line.

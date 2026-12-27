@@ -42,7 +42,9 @@ media angle: factual, creative, mythic
 media when: before, during, after
 media status: suggested, saved, started, finished, skipped
 
-A place is anything that can be a pin. A stop is where they sleep. A stop with the status idea and no dates is somewhere they might go next, and getting_there says how long it takes from where they are. An image is a web address or a file in the trip folder, and image_credit names its maker and license. A thread is a theme that links places. One place can belong to several stops and threads. Set booked only on the traveler's word or a confirmation.
+A place is anything that can be a pin. A stop is where they sleep. A stop with the status idea and no dates is somewhere they might go next, and getting_there says how long it takes from where they are. An image is a web address or a file in the trip folder, and image_credit names its maker and license. A thread is an idea that links places. One place can belong to several stops and threads. Set booked only on the traveler's word or a confirmation.
+
+Look up the coordinates of every stop and place, lodging included, because a record without them cannot appear on a map. Use a map tool, or a page about the place, such as its official site or Wikipedia. Do not estimate them. If you find none, save the record anyway, and tell the traveler once which places have no pin.
 
 ## In Notion
 
@@ -53,7 +55,6 @@ Follow references/notion-setup.md, which has the exact steps for the databases, 
 - Use only the fields in the setup. If an older trip lacks a field or a view, add it with the name given there, and do not add others.
 - Keep the text for travelers in About, and the price and rating in Price and Rating, such as "$42 a night before taxes, March 1 to 3" and "4.5 from 10 reviews, Tripadvisor". Notes are private.
 - Make each journal entry its own page, with a title, a date, and the traveler's words in the body. If they share photos, put their favorite, or the first, in the Photo field, so that it becomes the entry's cover. Put the rest in the body.
-- Save a visit's start time in its Date field, with the destination's offset from UTC. See references/notion-setup.md.
 - If a tool cannot set something, such as pin colors, tell the traveler how to do it by hand.
 - Before running a script, write a temporary copy of the records in the file format, with lowercase values and separate arrive and depart dates. Discard it afterward.
 

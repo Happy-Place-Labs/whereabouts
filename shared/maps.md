@@ -3,7 +3,7 @@
 Maps have three jobs. Use a real map for each. Do not draw a schematic instead, except for the region map in a brief, which uses real boundary data, and stops or a route drawn on top of it.
 
 1. Understand: found maps, images, and videos of terrain, water, and history, credited and linked.
-2. Plan: an interactive map with routes and times. Use Notion map views to browse places, and Mapbox to test routes. Without Notion, or if they prefer one map for everything, use Mapbox for both: show the saved places for a stop with a color per category, let them narrow by status, thread, or effort, find more nearby, then draw the route on the same map. A map in the conversation is not saved, so write every place they keep or drop to the records, and redraw from the records next time.
+2. Plan: an interactive map with routes and times. Use Notion map views to browse places, and Mapbox to test routes. Without Notion, or if they prefer one map for everything, use Mapbox for both, with a color for each category. A map in the conversation is not saved, so write every place they keep or drop to the records, and redraw from the records next time.
 3. Get around: places in Google Maps or Apple Maps on their phone.
 
 ## Show the stops
@@ -12,7 +12,6 @@ When you pitch stops, show them all on one map in the conversation, so that the 
 
 - With Mapbox, or another tool that draws maps in the conversation, use it. Label each stop with its name, color it by region, and add a legend of the regions. Use the region colors from the brief's map if you have them. Do not number the stops or join them with lines, because there is no route yet.
 - Without one, mark the stops on the region map from the brief, placed from their coordinates.
-- Without a map tool, take coordinates from a page about the place, such as its official site or Wikipedia. Do not estimate them. Save the place without coordinates if you find none, and tell the traveler once that some places have no pin yet.
 - If this app cannot show a map, link to the map view in Notion if there is one, or to each stop in Google Maps.
 
 ## Show a route

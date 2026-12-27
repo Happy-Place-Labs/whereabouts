@@ -2,7 +2,7 @@
 
 Exact steps for building a trip in Notion. Use them as written, because small changes to the wording can fail. Replace anything in {braces}. The field names and values are explained in trip-repository.md.
 
-Three things differ from the files. Values in Notion start with a capital letter, such as Food and Planned. A stop's arrive and depart dates are one field, Dates, whose start is the day they arrive and whose end is the day they leave. A visit's date and start time are also one field, Date.
+A few things differ from the files. Values in Notion start with a capital letter, such as Food and Planned. A stop's arrive and depart dates are one field, Dates, whose start is the day they arrive and whose end is the day they leave. A visit's date and start time are also one field, Date. A thread's encounter goes in "Where to find it", and its relation goes in "Being a good guest". Fill in both.
 
 When a visit has a time, always save it with the destination's offset from UTC on that day, such as `2027-05-04T09:00:00+08:00` in Bali. Without an offset, Notion assumes the reader's current time zone, and the time will be wrong when they arrive. Notion shows times in the reader's own time zone, so before they leave home, the times in the database look shifted, and can fall on the day before or after. Tell the traveler this once, and write the local time of each fixed plan in the itinerary's text.
 
@@ -69,7 +69,7 @@ Then add these as tabs. Each row is a separate view. Add a view when its records
 | Media | By stop | list | SHOW "Title", "Kind", "When", "Link"; GROUP BY "Stops" HIDE EMPTY; FILTER "Status" != "Skipped" |
 | Journal | Gallery | gallery | SHOW "Title", "Date", "Stops"; COVER "Photo" ASPECT cover; CARD SIZE medium; WRAP PROPERTIES true; SORT BY "Date" ASC; FILTER "Photo" IS NOT EMPTY |
 
-Save each location's name, address, latitude, and longitude, because a record without them does not appear on a map.
+Fill in every part of a location: its name, address, latitude, and longitude.
 
 Notion's reply leaves out a map view's filter even when it was saved. Query the view to see what it shows.
 

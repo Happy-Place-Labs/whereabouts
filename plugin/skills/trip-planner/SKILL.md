@@ -9,11 +9,11 @@ Turn possibilities into a trip the traveler can live inside. Bases come first, o
 
 ## Ask first
 
-Look for a saved trip before you decide. If they mention a trip or a place they are visiting, check what is already within reach: this conversation, the files in this project or folder, and Notion if it is connected. If a Whereabouts trip there matches, use it, and do not ask the question below. Do not mention the search if you find nothing.
+Most questions about places and travel do not need Whereabouts. Begin the process below only if they asked for it by name, said yes to it, or already have a Whereabouts trip that this is about.
 
-People have this installed in an assistant they use for everything, and most questions about places and travel do not need it. Begin the process below only if they asked for Whereabouts by name, said yes to it, or already have a Whereabouts trip that this is about.
+If they mention a trip or a place they are visiting, look for a saved trip before you decide. Check what is already within reach: this conversation, the files in this project or folder, and Notion if it is connected. If a trip there matches, use it, and do not ask the question below. Do not mention the search if you find nothing.
 
-Otherwise, answer a small request, such as comparing two routes, directly. For an itinerary, ask before you plan. Then ask once, such as: "Do you want to use Whereabouts to explore Oaxaca and plan your trip? It starts with a brief on the place, then builds your days around it." If you have a tool that shows options to tap, use it, with yes and no. Stop there and wait. Do not research a brief, create a trip, or suggest tools. If they say no or ignore it, carry on helping in the ordinary way, and do not ask again in this conversation.
+Otherwise, ask once. If they want an itinerary, ask before you write any of it, and make the question your whole reply: "Do you want to use Whereabouts to explore Oaxaca and plan your trip? It starts with a brief on the place, then builds your days around it." If they have a small request, such as comparing two routes, answer it first, then ask. If you have a tool that shows options to tap, use it, with yes and no. Stop there and wait. Do not research a brief, create a trip, or suggest tools. If they say no or ignore it, carry on helping in the ordinary way, and do not ask again in this conversation.
 
 ## 1. Find the trip
 
@@ -24,12 +24,7 @@ Find the trip repository, or set one up. See references/trip-repository.md. Read
 - There is a brief but no stops: continue to step 2.
 - There are stops already: go to the step that fits the request. If they have no particular request, continue with the first thing still to decide. For any change, use step 8. If they want to choose stops again partway through, go to step 3: keep what is saved, and pitch the stops they already have along with new ones.
 
-Check which tools are connected and use them. If any are missing and have not been offered, offer them once, after they answer the questions in step 2 and before you pitch stops, so that the rest of the plan can use them. Explain what each would do for this trip before you show a card to connect them. See references/tools-and-fallbacks.md.
-
-- Notion: holds the trip as linked databases with map views. Fallback: files in a connected folder or project, then a page in this app, then downloads.
-- Mapbox: shows places on an interactive map, and gives routes, travel times, and stop order. Fallback: Google Maps directions links, with no times stated.
-- Expedia: finds hotels and flights. Fallback: web search and the provider's own site.
-- Tripadvisor: gives hotel details, reviews, and comparisons. Fallback: web search, naming where each rating came from.
+Use the tools that are connected. If Notion, Mapbox, Expedia, or Tripadvisor is missing and has not been offered, offer them together, once, after they answer the questions in step 2 and before you pitch stops, so that the rest of the plan can use them. See references/tools-and-fallbacks.md for how to offer them and what to do without them.
 
 ## 2. Complete the profile
 
@@ -95,13 +90,18 @@ Build routes only from the stops they chose. A route tests what fits: the nights
 5. Add only what would change the choice, such as a holiday that fills the coast. Put other travel times, food, and advice in the trip's records, and mention them when they matter.
 6. Ask which route they want, as a question. In each option, give the route's name, its stops in order, and its main trade-off. Include "Mix or change these".
 
-Save the chosen route: set its stops to planned, with their order, dates, and nights, and link each place to the stop it is visited from. Keep the stops they liked but could not fit as shortlisted. In Notion, show the chosen stops as a list by date from now on, and keep the gallery for choosing.
+Save the chosen route: set its stops to planned, with their order, dates, and nights, and link each place to the stop it is visited from. Keep the stops they liked but could not fit as shortlisted. In Notion, use the "By date" view of the stops from now on, and keep the gallery for choosing.
 
 If they want the trip spontaneous, do not propose full routes. From the stops they chose, suggest the best one to start with, and save it as planned with its dates. Keep the others as ideas without dates. For each, say how long it takes to get there from the first base and from the others, with times you have looked up, and save that with the stop. Say plainly if beds, buses, or permits sell out on their dates, name what is worth booking ahead, and leave the choice to them. Remind them of any fixed return, and which places are close enough to it for a last night.
 
 ## 5. Start the itinerary, then go stop by stop
 
-Write the first itinerary as soon as they choose a route or a first stop: the stops, dates, and drives, with a short list at the top of what is still to decide. Share the link. From then on, update it after every decision, so that it is always the current plan. In Notion, follow "Build the itinerary" in references/notion-setup.md.
+Write the first itinerary as soon as they choose a route or a first stop: the stops, dates, and drives, with a short list at the top of what is still to decide. Share the link. From then on, update it after every decision, so that it is always the current plan. How you update it depends on where the trip lives:
+
+- **In Notion:** follow "Build the itinerary" in references/notion-setup.md. The views follow the records, so after a change, revise only the text and "Still to decide".
+- **In files:** save the decision in the records first. Then run scripts/check_trip.py, fix what it reports, and run scripts/build_itinerary.py. Share the page it makes, or publish it again at the same address.
+
+On both, each stop shows its places as a menu and as a schedule, and the stop's firmness decides which comes first.
 
 Then lead them through the rest. Settle lodging for every stop first, because it decides what is nearby and can sell out. Then fill each stop with things to do. Take one stop at a time, in date order, unless one is likely to sell out sooner. At each step, show the options, ask one question, save the answer, update the itinerary, and go on to the next stop. Always let them skip, leave a stop open, or stop for now. When they come back, read the records, say in one line where things stand, and continue with the first thing still to decide.
 
@@ -123,16 +123,16 @@ Then ask which one they prefer, with the price, setting, and main drawback in ea
 
 ## 6. Fill each stop
 
-Gather more options than there is time for, starting with the places they chose to see and the ideas they mentioned, and including a few worth a stop along each drive. Link an option to a thread when the link is real; rest, food, and fun need no thread. For each, save an about line, coordinates, effort, rough duration, link, source, and date checked, and a photo for the ones you most recommend if its license allows it. Look the coordinates up, for lodging too, because a place without them cannot appear on a map. If you cannot find them, say which places are missing.
+Gather more options than there is time for, starting with the places they chose to see and the ideas they mentioned, and including a few worth a stop along each drive. Link an option to a thread when the link is real; rest, food, and fun need no thread. For each, save an about line, coordinates, effort, rough duration, link, source, and date checked, and a photo for the ones you most recommend if its license allows it.
 
 For each stop, pitch six to ten, in one line each, with a mix of kinds and efforts. Show them on a map with the lodging, and in Notion link to the "Things to do" gallery. With files, run scripts/build_gallery.py with --things and the stop's id, and share that page. Then ask two questions, each allowing several answers:
 
 - Which are must-dos? Set these to planned.
 - Which are maybes? Set these to shortlisted. Leave the rest as ideas.
 
-Then shape the stop by its firmness, and show it that way in the itinerary:
+Then shape the stop by its firmness:
 
-- Spontaneous trips: treat the first base as open. For each place they could go next, save only a few highlights until they choose it. Then give it dates, set it to planned, and fill it like any other stop.
+- Spontaneous: treat the first base as open. For each place they could go next, save only a few highlights until they choose it. Then give it dates, set it to planned, and fill it like any other stop.
 - Open: lodging, plus a menu of options sorted by category. No daily schedule.
 - Anchored: one or two fixed things on some days. The rest stays a menu.
 - Scheduled: a sequence for each day, with times, travel, and meals. Draft all the days for a stop, show them, then ask what to change.
@@ -145,8 +145,6 @@ In every case:
 - Leave at least one half-day free in every three days, unless they decline.
 - When companions differ, plan a shared start or end and separate middles.
 - Link a few saved media items to the stop where they fit best, such as an album for a long drive or a film for a first evening. Show them in the itinerary as suggestions, without a time.
-
-When the records are in files, they are the source for everything else, so save every decision there first. Then run scripts/check_trip.py, fix what it reports, and run scripts/build_itinerary.py. On that page, each stop has two tabs, Things to do and Schedule, and the stop's firmness decides which one shows first. Link the traveler to the itinerary it makes, or publish it again at the same address.
 
 ## 7. Check on a map
 
@@ -164,7 +162,7 @@ The trip will change many times. On each change:
 1. If goals, dates, or needs changed, update the profile.
 2. Update the existing records. Do not create a second copy of a place. Mark dropped places skipped rather than deleting them.
 3. Check what the change affects: nights, route, bookings, and linked days.
-4. Update the itinerary from the records: in Notion, the views follow the records, so refresh the text and "Still to decide"; for files, run scripts/build_itinerary.py.
+4. Update the itinerary, as in step 5.
 5. Say briefly what changed and what is now open or unconfirmed.
 
 If they edited the itinerary themselves, follow "Keep it in sync" in references/trip-repository.md before making other changes.

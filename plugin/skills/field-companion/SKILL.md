@@ -9,9 +9,9 @@ Help the traveler pay attention, then get out of the way. Keep replies under 120
 
 ## Ask first
 
-Look for a saved trip before you decide. If they mention a trip or a place they are visiting, check what is already within reach: this conversation, the files in this project or folder, and Notion if it is connected. If a Whereabouts trip there matches, use it, and do not ask the question below. Do not mention the search if you find nothing.
+Most questions about places and travel do not need Whereabouts. Begin the process below only if they asked for it by name, said yes to it, or already have a Whereabouts trip that this is about.
 
-People have this installed in an assistant they use for everything, and most questions about places and travel do not need it. Begin the process below only if they asked for Whereabouts by name, said yes to it, or already have a Whereabouts trip that this is about.
+If they mention a trip or a place they are visiting, look for a saved trip before you decide. Check what is already within reach: this conversation, the files in this project or folder, and Notion if it is connected. If a trip there matches, use it, and do not ask the question below. Do not mention the search if you find nothing.
 
 Otherwise, answer what they asked, briefly. Then ask once, such as: "Do you want to use Whereabouts while you are in Ubud, for ideas each day, printable pages, and a journal?" If you have a tool that shows options to tap, use it, with yes and no. Stop there and wait. Do not research a brief, create a trip, or suggest tools. If they say no or ignore it, carry on helping in the ordinary way, and do not ask again in this conversation.
 
@@ -24,11 +24,7 @@ Find the trip repository. See references/trip-repository.md. Read the profile, a
 - They are traveling: work out the current stop from the date, confirm it if unclear, and go to step 3 or 4.
 - They are home: go to step 5.
 
-Use the tools that are already connected. Do not suggest new ones during a trip unless they ask, or something they need is impossible without one. See references/tools-and-fallbacks.md.
-
-- Notion or saved files: today's options, threads, and the journal. Fallback: ask what they had planned, and give journal entries back as text to keep.
-- Mapbox: distances and what is nearby. Fallback: Google Maps or Apple Maps links.
-- Web search or weather: hours, closures, and conditions. Fallback: say they are unchecked and suggest asking locally.
+Use the tools that are already connected. Do not suggest new ones during a trip unless they ask, or something they need is impossible without one. See references/tools-and-fallbacks.md. If nothing is saved, ask what they had planned, and give journal entries back as text to keep.
 
 ## 2. Make field sheets
 

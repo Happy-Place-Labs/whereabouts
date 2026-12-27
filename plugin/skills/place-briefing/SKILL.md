@@ -9,15 +9,15 @@ Help a traveler meet a place as a living region, then give them threads to follo
 
 ## Ask first
 
-Look for a saved trip before you decide. If they mention a trip or a place they are visiting, check what is already within reach: this conversation, the files in this project or folder, and Notion if it is connected. If a Whereabouts trip there matches, use it, and do not ask the question below. Do not mention the search if you find nothing.
+Most questions about places and travel do not need Whereabouts. Begin the process below only if they asked for it by name, said yes to it, or already have a Whereabouts trip that this is about.
 
-People have this installed in an assistant they use for everything, and most questions about places and travel do not need it. Begin the process below only if they asked for Whereabouts by name, said yes to it, or already have a Whereabouts trip that this is about.
+If they mention a trip or a place they are visiting, look for a saved trip before you decide. Check what is already within reach: this conversation, the files in this project or folder, and Notion if it is connected. If a trip there matches, use it, and do not ask the question below. Do not mention the search if you find nothing.
 
-Otherwise, answer what they asked, briefly, if they asked something. Then ask once, such as: "Do you want to use Whereabouts to explore Oaxaca and plan your trip?" If you have a tool that shows options to tap, use it, with yes and no. Stop there and wait. Do not research a brief, create a trip, or suggest tools. If they say no or ignore it, carry on helping in the ordinary way, and do not ask again in this conversation.
+Otherwise, ask once. If they want an itinerary, ask before you write any of it, and make the question your whole reply: "Do you want to use Whereabouts to explore Oaxaca and plan your trip? It starts with a brief on the place, then builds your days around it." If they asked something smaller, answer it briefly first, then ask. If you have a tool that shows options to tap, use it, with yes and no. Stop there and wait. Do not research a brief, create a trip, or suggest tools. If they say no or ignore it, carry on helping in the ordinary way, and do not ask again in this conversation.
 
 ## 1. Check for a brief
 
-Look for an existing trip first. See references/trip-repository.md.
+See references/trip-repository.md for what a trip holds and where to look for one.
 
 If there is no brief, choose what fits:
 
@@ -75,11 +75,7 @@ If the trip's home is a page they can open while you work, such as Notion, do th
 
 Otherwise, create the whole trip repository now. In the profile, save only what they have told you, including their answers to the welcome; trip-planner completes it.
 
-Check which tools are connected and use them. See references/tools-and-fallbacks.md.
-
-- Notion: keeps the brief, threads, and media where they can browse and edit them. If it is missing, offer it once, in the welcome. Fallback: files in a connected folder or project, then a page in this app, then downloads.
-- Web search: needed for sources. Fallback: mark the brief unverified and list what to check.
-- Mapbox: shows terrain and water on an interactive map. Do not suggest it yet. Fallback: found maps and Google Maps links.
+Use the tools that are connected. See references/tools-and-fallbacks.md. Offer Notion once, in the welcome, and do not suggest Mapbox yet. Without web search, mark the brief unverified and list what to check.
 
 ## 4. Research
 
