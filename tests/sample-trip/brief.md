@@ -70,13 +70,17 @@ The ash and rain that fed the forest also feed crops. Farmers turned the wet slo
 
 ## Social history
 
-People honored their ancestors and the mountains here long before Bali was Hindu. Austronesian seafarers brought rice growing [several thousand years ago](https://en.wikipedia.org/wiki/History_of_Bali). [Hindu and Buddhist ideas](https://en.wikipedia.org/wiki/Balinese_Hinduism) came later and joined the older beliefs.
+People honored ancestors and mountains here long before Bali was Hindu. Austronesian seafarers brought rice growing [several thousand years ago](https://en.wikipedia.org/wiki/History_of_Bali). [Hindu and Buddhist ideas](https://en.wikipedia.org/wiki/Balinese_Hinduism) came later and joined older beliefs.
 
 As rice growing spread, farmers dug canals to bring water from the highlands. No family could manage a canal alone, so over a thousand years ago they began forming [*subak*](https://en.wikipedia.org/wiki/Subak_(irrigation)), groups of farmers who share water from one source. Members agree on whose fields flood when, repair the canals, and make offerings at a small temple where the water reaches their land.
 
+![A dark stone altar wrapped in orange cloth, with a yellow parasol, standing in ripening rice](https://commons.wikimedia.org/wiki/Special:FilePath/Batukaru1.JPG?width=1200)
+
+*An altar in ripening rice, near Mount Batukaru. [Photo by Arabsalam](https://commons.wikimedia.org/wiki/File:Batukaru1.JPG), CC BY-SA 3.0.*
+
 In 1343 the Majapahit empire of Java [conquered Bali](https://en.wikipedia.org/wiki/History_of_Bali), bringing its courts, literature, and ideas of rank. Java later became mostly Muslim, while Bali stayed Hindu. In Trunyan, on Lake Batur, villagers kept older customs and [call themselves Bali Mula](https://en.wikipedia.org/wiki/Bali_Aga), or original Balinese.
 
-The Dutch colonized the north in the 1840s and the south by 1908, where royal families [chose death over surrender](https://en.wikipedia.org/wiki/History_of_Bali). Dutch rule ended the power of the kings and sold the island to tourists as a paradise. In 1965 and 1966, after independence, an army-led purge of suspected communists killed [about one in twenty people in Bali](https://en.wikipedia.org/wiki/Bali). [Many families still stay silent](https://www.asia-pacific-solidarity.net/news/2025-12-22/bali-holiday-vibe-masks-memories-of-massacre.html).
+The Dutch colonized the north in the 1840s and the south by 1908, where royal families [chose death over surrender](https://en.wikipedia.org/wiki/History_of_Bali). Dutch rule ended the power of the kings and sold the island to tourists as paradise. In 1965 and 1966, after independence, an army-led purge of suspected communists killed [about one in twenty people in Bali](https://en.wikipedia.org/wiki/Bali). [Many families still stay silent](https://www.asia-pacific-solidarity.net/news/2025-12-22/bali-holiday-vibe-masks-memories-of-massacre.html).
 
 The dictatorship that followed built mass tourism. In 1971 Balinese leaders argued that [tourism should serve Bali, and not Bali tourism](https://www.espacestemps.net/articles/bali-the-discourse-of-cultural-tourism/), bringing income without wearing away religion and culture. Tourism now provides [about two-thirds of the island's income](https://rri.co.id/en/tourism/2456343/bali-contributes-over-half-of-indonesias-tourism-income), and most arguments are about who profits and what gets built.
 
