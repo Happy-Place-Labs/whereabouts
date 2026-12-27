@@ -1,6 +1,6 @@
 ---
 name: place-briefing
-description: Researches a destination through a bioregional lens (land, water, ecology, peoples, infrastructure, threats) and writes a sourced brief with threads to explore and a media list. Use when someone wants to understand a place before or during a visit, says they are going somewhere, or starts planning a trip, even if they ask no question. It is the first step of every new trip. When the trip already has a brief, use only for follow-up questions about the place or to deepen, correct, or extend the brief. Do not use for a one-off hotel or flight lookup.
+description: Researches a destination through a bioregional lens (land, water, ecology, peoples, infrastructure, threats) and writes a sourced brief with threads to explore and a media list. Use when someone wants to understand a place before or during a visit, says they are going somewhere, starts planning a trip, or asks whose land a place is, where its water comes from, or what lives there, even if they do not name the place or ask a question. It is the first step of every new trip. When the trip already has a brief, use only for follow-up questions about the place or to deepen, correct, or extend the brief. Do not use for a one-off hotel or flight lookup.
 ---
 
 # Place briefing

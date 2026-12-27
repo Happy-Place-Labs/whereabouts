@@ -46,11 +46,12 @@ A place is anything that can be a pin. A stop is where they sleep. A thread is a
 
 ## In Notion
 
-- Create one trip page with four pages, Itinerary, Profile, Brief, and Journal, and four databases, Places, Stops, Threads, and Media.
-- Relate Places to Stops and Threads, and Media to Threads, Places, and Stops. Allow many on both sides.
+- Create one trip page with three pages, Itinerary, Profile, and Brief, and five databases, Places, Stops, Threads, Media, and Journal.
+- Relate Places to Stops and Threads, and relate Media and Journal to Stops, Places, and Threads. Allow many on both sides.
+- Make each journal entry its own page, with a title, a date, and the traveler's words in the body.
 - Keep a visit's date and its start time apart: a date property without a time, and "Start time" as text. Notion converts times to the reader's time zone, so a 9:00 visit would show the wrong hour abroad.
 - Use a place property for location, select properties for the values above, and names in plain words, such as "To confirm".
-- Add views of Places: an overview map, a map filtered to each stop, a list by status, and a list of items to confirm.
+- Add views of Places: an overview map, a map filtered to each stop, a list by stop, a list by status, and a list of items to confirm. Add a list by stop to Media too.
 - On the Itinerary page, give each stop a section with short text and its filtered map and list. Link place names to their records.
 - After creating a filtered view, open or query it to check that it shows only that stop's places.
 - If a tool cannot set something, such as pin colors, tell the traveler how to do it by hand.

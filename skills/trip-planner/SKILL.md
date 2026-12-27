@@ -1,6 +1,6 @@
 ---
 name: trip-planner
-description: Plans a trip as bases, options, and days, using real maps, travel times, and the traveler's needs, and ties it to the threads in the place's brief. Use when someone wants to choose where to stay, compare places or routes, build or revise an itinerary, or export a trip to Google Maps. If the trip has no brief yet, place-briefing runs first. Do not use for questions about the place itself (place-briefing) or for what to do today while traveling (field-companion).
+description: Plans a trip as bases, options, and days, using real maps, travel times, and the traveler's needs, and ties it to the threads in the place's brief. Use when someone wants to choose where to stay, compare places, routes, or driving times, build or revise an itinerary, or export a trip to Google Maps, even if they have not shared the details yet. If the trip has no brief yet, use place-briefing first, even when they ask for a plan. Do not use for questions about the place itself (place-briefing) or for what to do today while traveling (field-companion).
 ---
 
 # Trip planner
@@ -11,7 +11,7 @@ Turn possibilities into a trip the traveler can live inside. Bases come first, o
 
 Find the trip repository, or set one up. See references/trip-repository.md. Read the profile, stops, and threads, then choose what fits:
 
-- There is no brief: run place-briefing first, including its welcome. Do not wait for approval. Then return to their request in the same reply.
+- There is no brief: run place-briefing now, before you ask about hotels, dates, or anything else. A place name is enough to begin. Include its welcome, and do not wait for approval. Then return to their request in the same reply, and ask what you still need.
 - There is a brief but no stops: continue to step 2.
 - There are stops already: go to the step that fits the request. For any change, use step 6.
 

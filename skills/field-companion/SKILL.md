@@ -1,6 +1,6 @@
 ---
 name: field-companion
-description: Accompanies a traveler during a trip with help choosing what to do today, a small prompt tied to their threads, printable field sheets, and a reflection journal. Use when someone is on the trip, asks what to do today, wants printable or offline pages before leaving, or wants to record or look back on what they noticed. If the trip has no brief yet, place-briefing runs first. Do not use for changing the route, dates, or bookings (trip-planner) or for questions about the place itself (place-briefing).
+description: Accompanies a traveler during a trip with help choosing what to do today, a small prompt tied to their threads, printable field sheets, and a reflection journal. Use when someone is on a trip, asks what to do today or says they are tired, short on time, or stuck in bad weather, even if they do not mention a trip, wants printable or offline pages before leaving, or wants to record or look back on what they noticed. If the trip has no brief yet, place-briefing runs first. Do not use for changing the route, dates, or bookings (trip-planner) or for questions about the place itself (place-briefing).
 ---
 
 # Field companion
