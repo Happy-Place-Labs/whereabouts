@@ -25,7 +25,7 @@ Each trip has one home. Everything else is a copy.
 
 places: id, name, category, lat, lng, address, status, stop_ids, thread_ids, date, start_time, day_order, duration_min, effort, to_confirm, link, source, checked_on, notes
 stops: id, order, name, arrive, depart, lat, lng, lodging_id, firmness, purpose, status, notes
-threads: id, title, question, lenses, origin, status, encounter, relation, sources
+threads: id, title, about, question, lenses, origin, status, encounter, relation, sources
 media: id, title, creator, year, kind, angle, thread_ids, place_ids, stop_ids, why, when, status, link, checked_on
 
 ## Values
@@ -51,6 +51,13 @@ A place is anything that can be a pin. A stop is where they sleep. A thread is a
 - Make each journal entry its own page, with a title, a date, and the traveler's words in the body.
 - Keep a visit's date and its start time apart: a date property without a time, and "Start time" as text. Notion converts times to the reader's time zone, so a 9:00 visit would show the wrong hour abroad.
 - Use a place property for location, select properties for the values above, and names in plain words, such as "To confirm".
+- Set the columns of each default table view, because Notion otherwise puts them in alphabetical order. Show these, in this order, wrap the text, and hide the rest, which are for you:
+  - Threads: Title, About, Question, Where to find it, Being a good guest, Status, Places, Media
+  - Media: Title, Kind, Why, When, Link, Creator, Threads, Status
+  - Places: Name, Category, Stops, Status, Notes, Date, Start time, Link, Threads, To confirm
+  - Stops: Name, Arrive, Depart, Purpose, Lodging, Status
+  - Journal: Title, Date, Stops, Places, Threads
+- In Threads, name the encounter field "Where to find it" and the relation field "Being a good guest".
 - Add views of Places: an overview map, a map filtered to each stop, a list by stop, a list by status, and a list of items to confirm. Add a list by stop to Media too.
 - On the Itinerary page, give each stop a section with short text and its filtered map and list. Link place names to their records.
 - After creating a filtered view, open or query it to check that it shows only that stop's places.

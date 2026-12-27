@@ -62,7 +62,7 @@ There is one kind of brief: 2,000 to 2,700 words, five to eight threads, and 8 t
 
 If the trip's home is a page they can open while you work, such as Notion, do these in order:
 
-1. Create only the trip page and the brief, with the brief's headings and a line at the top saying that it is being written.
+1. Settle on the home first: find the tools for it, and check that you can edit a page there after you create it. Then create only the trip page and the brief, once, with the brief's headings and a line at the top saying that it is being written.
 2. Stop using tools and send them a message with the link, before any research. Without it, they cannot know there is anything to watch. Example: "Your brief is here: [Oaxaca brief](link). Open it now to read each section as I write it. The text comes first, then threads, books and films, pictures, and a map."
 3. Create the rest of the trip repository after the text of the brief is saved.
 
@@ -111,19 +111,25 @@ Use the headings in assets/trip-template/brief.md, in this order:
 
 ## 6. Draw out threads
 
-A good thread crosses at least two lenses and can be followed in more than one place. For each, give:
+A thread is an idea that runs through the region and shows up in different places and forms. It is not one sight, product, animal, or outing. Something enjoyable is the way in, and the idea is what connects it to the rest.
 
+For example, a cochineal workshop is a place to visit. "Color from the land" is a thread: insect red in a weaver's yarn, clay in a potter's yard, and painted walls in a city street. Before you keep a thread, name at least three different kinds of place where someone could meet it, in two or more regions, across two or more lenses. If you cannot, widen the idea or save it as a place instead.
+
+For each, give:
+
+- Title: a few plain words that say what the thread is about to someone who has read nothing else
+- About: two or three sentences that explain the idea, why it matters here, and where it shows up. Explain every local name. It must make sense without the brief.
 - Question: one they can carry, not one a search would settle, and one that makes them want to go and look
 - Encounter: places or people where it comes alive
 - Right relation: who to pay, learn from, or ask, and what to leave alone
 
 Check the set as a whole before offering it. Read only the titles and questions: they should make someone excited to go.
 
-- Start most threads from something alive and enjoyable there now, such as a food, a craft, music, a celebration, an animal, a night sky, or a walk. Vary them.
+- Give most threads a way in that is alive and enjoyable there now, such as a food, a craft, music, a celebration, an animal, a night sky, or a walk. Vary them.
 - Include one on town or city life.
 - Include one on a threat and the response to it, and one on being a guest, or a single thread that does both. Keep the rest from turning on loss, harm, or what the traveler owes. Right relation covers care in every thread.
 
-The brief shows each thread's question and one place to begin. Save the encounter and right relation with the thread, in full sentences.
+The brief gives each thread one sentence on what it is about, its question, and one place to begin. Save the encounter and right relation with the thread, in full sentences.
 
 Save them all as proposed. When the traveler chooses some in step 8, mark those active.
 
@@ -141,11 +147,14 @@ List works that make the place come alive before or during the trip. This is wha
 
 ## 8. Share it
 
-Save the brief in the trip's home: a Notion page, a document or page in this app, or a file. Do not paste it into the conversation, even in part. Then reply in under 120 words:
+Save the brief in the trip's home: a Notion page, a document or page in this app, or a file. Do not paste it into the conversation, even in part. Then reply in under 300 words, for someone who has not opened it yet:
 
 - Link to it, or attach it.
 - Tell them one thing about the place that might make them want to open it.
-- Name the threads, a few words each, and ask which ones draw them.
+- Introduce the threads, and say what they are: "Here are some threads I found across the region. Each is an idea you can follow from place to place."
+- List them all. Give each its title in bold, then one sentence on what it is and where they would meet it. Do not shorten them to a word or two, or use a name you have not explained.
+- Ask which ones they feel drawn to learn more about or explore on the trip.
+- If something important is missing or unchecked, say so in one sentence.
 - Offer two ways on: go deeper on a section or thread, or start planning. Leave questions about goals, dates, needs, and budget to trip-planner, which asks them once they choose to plan.
 
 If there is nowhere to save it, say so and ask before showing it in the conversation. If they asked for an itinerary, link to the brief in one line and continue with trip-planner in the same reply, using its threads.

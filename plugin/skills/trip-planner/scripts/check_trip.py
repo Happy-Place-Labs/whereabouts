@@ -15,7 +15,7 @@ COLUMNS = {
     "places": "id name category lat lng address status stop_ids thread_ids date start_time "
               "day_order duration_min effort to_confirm link source checked_on notes",
     "stops": "id order name arrive depart lat lng lodging_id firmness purpose status notes",
-    "threads": "id title question lenses origin status encounter relation sources",
+    "threads": "id title about question lenses origin status encounter relation sources",
     "media": "id title creator year kind angle thread_ids place_ids stop_ids why when status "
              "link checked_on",
 }
