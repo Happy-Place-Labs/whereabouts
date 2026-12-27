@@ -3,8 +3,8 @@
 
     python3 tools/build_zip.py
 
-Only the manifests, icon, README, license, and skills go in. The root plugin.json is
-made here: OpenAI reads the listing text from it.
+Everything in plugin/ goes in. The plugin.json at the top of the zip is made here:
+OpenAI reads the listing text from it.
 """
 import json
 import re
@@ -15,7 +15,8 @@ from pathlib import Path
 import sync_shared
 
 ROOT = Path(__file__).resolve().parent.parent
-MANIFEST = ".claude-plugin/plugin.json"
+PLUGIN = "plugin"
+MANIFEST = f"{PLUGIN}/.claude-plugin/plugin.json"
 ICON = "assets/icon.png"
 IGNORED = {"__pycache__", ".DS_Store"}
 MAX_FILE = 256 * 1024
@@ -43,12 +44,8 @@ LISTING = {
 
 
 def contents(root):
-    files = [root / MANIFEST, root / "README.md", root / "LICENSE"]
-    if (root / ICON).exists():
-        files.append(root / ICON)
-    files += sorted(p for p in (root / "skills").rglob("*")
-                    if p.is_file() and not IGNORED & set(p.parts) and p.suffix != ".pyc")
-    return files
+    return sorted(p for p in (root / PLUGIN).rglob("*")
+                  if p.is_file() and not IGNORED & set(p.parts) and p.suffix != ".pyc")
 
 
 def openai_manifest(root):
@@ -75,7 +72,7 @@ def problems(root):
         found.append("listing: shortDescription is over 30 characters")
     if len(LISTING["defaultPrompt"]) > 3 or any(len(p) > 128 for p in LISTING["defaultPrompt"]):
         found.append("listing: use up to three prompts of 128 characters or fewer")
-    for skill in sorted(p for p in (root / "skills").iterdir() if p.is_dir()):
+    for skill in sorted(p for p in (root / PLUGIN / "skills").iterdir() if p.is_dir()):
         path = skill / "SKILL.md"
         text = path.read_text(encoding="utf-8") if path.exists() else ""
         if not re.search(rf"\A---\nname: {re.escape(skill.name)}\ndescription: \S", text):
@@ -94,7 +91,7 @@ def build(root=ROOT, out=None):
     out.parent.mkdir(parents=True, exist_ok=True)
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as archive:
         entries = [("plugin.json", (json.dumps(openai_manifest(root), indent=2) + "\n").encode())]
-        entries += [(p.relative_to(root).as_posix(), p.read_bytes()) for p in contents(root)]
+        entries += [(p.relative_to(root / PLUGIN).as_posix(), p.read_bytes()) for p in contents(root)]
         for name, data in entries:
             # A fixed date keeps the zip identical when nothing has changed.
             info = zipfile.ZipInfo(name, (2026, 1, 1, 0, 0, 0))
@@ -110,7 +107,7 @@ def main():
         print(f"error: {problem}")
     if found:
         return 1
-    if not (ROOT / ICON).exists():
+    if not (ROOT / PLUGIN / ICON).exists():
         print(f"warning: no {ICON} yet, and both directories need an icon")
     print(f"wrote {build().relative_to(ROOT)}")
     return 0

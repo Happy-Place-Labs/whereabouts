@@ -3,8 +3,8 @@
 ## Before either directory
 
 - [ ] The default branch holds the release, and its checks pass.
-- [ ] `version` in `.claude-plugin/plugin.json` is new.
-- [x] `assets/icon.png` is a square PNG between 512 and 2048 px, under 2 MB.
+- [ ] `version` in `plugin/.claude-plugin/plugin.json` is new.
+- [x] `plugin/assets/icon.png` is a square PNG between 512 and 2048 px, under 2 MB.
 - [ ] `python3 tools/build_zip.py` finishes without errors or warnings.
 - [ ] Trigger and behavior tests pass in both apps.
 - [ ] The KML files import into Google My Maps, and the pins land in the right places on a phone.
@@ -13,8 +13,9 @@
 ## Claude
 
 - [x] The repository is public.
+- [ ] The organization is Verified, because the plugin includes scripts. Request it at https://claude.ai/directory/manage after proving `happyplace.co`.
 - [ ] The submitter has a paid plan (an Owner, on Team or Enterprise), and their connected GitHub account can push to the repository.
-- [ ] At https://claude.ai/directory/manage, choose Submit new, then Plugin bundle. Enter `Happy-Place-Labs/whereabouts` and select Validate.
+- [ ] At https://claude.ai/directory/manage, choose Submit new, then Plugin bundle. Enter `Happy-Place-Labs/whereabouts` with the plugin path `plugin`, and select Validate.
 - [ ] Answer the data handling questions from "What it does with your data" in the README.
 - [ ] For later releases, raise `version` and push to the tracked branch.
 

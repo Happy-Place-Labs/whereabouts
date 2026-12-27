@@ -17,5 +17,5 @@ jobs:
           python-version: ${{ matrix.python-version }}
       - run: python3 tools/sync_shared.py --check
       - run: python3 -m unittest discover -s tests
-      - run: python3 skills/trip-planner/scripts/check_trip.py tests/sample-trip
+      - run: python3 plugin/skills/trip-planner/scripts/check_trip.py tests/sample-trip
       - run: python3 tools/build_zip.py

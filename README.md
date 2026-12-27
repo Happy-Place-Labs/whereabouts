@@ -42,16 +42,7 @@ For anything else, [open an issue](https://github.com/Happy-Place-Labs/whereabou
 
 ## Development
 
-Edit shared files only in `shared/`, then copy them into the skills:
-
-```sh
-python3 tools/sync_shared.py
-python3 -m unittest discover -s tests
-claude plugin validate .
-python3 tools/build_zip.py
-```
-
-See [the submission checklist](docs/submission.md) before a release.
+See [the development notes](https://github.com/Happy-Place-Labs/whereabouts/blob/main/docs/development.md).
 
 ## License
 

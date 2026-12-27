@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Copy files from shared/ into each skill. shared/ is the only place to edit them.
+"""Copy shared files into plugin/. Edit them in shared/ and at the root, never in plugin/.
 
     python3 tools/sync_shared.py          write the copies
     python3 tools/sync_shared.py --check  exit 1 if any copy differs
@@ -23,9 +23,13 @@ TARGETS = {
 }
 
 
+# copied from the root, because directories read only plugin/
+ROOT_FILES = ("README.md", "LICENSE")
+
+
 def expected(root):
     """Return {destination: source} for every copy that should exist."""
-    copies = {}
+    copies = {root / "plugin" / name: root / name for name in ROOT_FILES}
     for name, (folder, skills) in TARGETS.items():
         source = root / "shared" / name
         if not source.exists():
@@ -33,14 +37,14 @@ def expected(root):
         files = sorted(p for p in source.rglob("*") if p.is_file()) if source.is_dir() else [source]
         for skill in skills:
             for path in files:
-                copies[root / "skills" / skill / folder / path.relative_to(root / "shared")] = path
+                copies[root / "plugin" / "skills" / skill / folder / path.relative_to(root / "shared")] = path
     return copies
 
 
 def stale(root, copies):
     """Files left in a synced folder that no longer have a source."""
     managed = {
-        root / "skills" / skill / folder
+        root / "plugin" / "skills" / skill / folder
         for folder, skills in TARGETS.values()
         for skill in skills
     }

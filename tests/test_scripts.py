@@ -9,7 +9,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(ROOT / "skills" / "trip-planner" / "scripts"))
+sys.path.insert(0, str(ROOT / "plugin" / "skills" / "trip-planner" / "scripts"))
 import build_itinerary  # noqa: E402
 import check_trip  # noqa: E402
 import export_kml  # noqa: E402
