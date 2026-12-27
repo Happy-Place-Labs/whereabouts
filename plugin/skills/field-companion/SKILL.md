@@ -52,7 +52,7 @@ If you do not know their energy and time, ask. Then offer:
 - up to three saved options that fit their energy, the hour, the weather, and the distance
 - one thing to notice, tied to a thread and possible without a screen
 
-Include a map link for each place. Check hours, weather, and hazards, or say they are unchecked. Rest is a complete answer. For a quiet evening or a travel day, you may suggest one item from the media list instead, starting with those linked to this stop.
+Let them choose by tapping, if you have a tool that shows questions, with what it is, how far, and how long in each option. Include a map link for each place. Check hours, weather, and hazards, or say they are unchecked. Rest is a complete answer. For a quiet evening or a travel day, you may suggest one item from the media list instead, starting with those linked to this stop.
 
 If they are deciding where to go next, compare the stops saved as ideas by distance, weather, and mood, and check that there is somewhere to stay. When they choose, continue with trip-planner to add it.
 

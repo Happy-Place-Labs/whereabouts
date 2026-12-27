@@ -47,7 +47,15 @@ In the same message, ask in words how many nights they have, if you do not know,
 
 ## 3. Choose bases
 
-Propose two or three routes. For each, give the nights per stop, the reason for each stop, and the hardest travel day, with travel times you have looked up. Prefer fewer moves unless told otherwise. Save the chosen route as stops. If you draft days before they choose, say which route you used, and keep its stops shortlisted until they agree.
+Propose two or three routes that differ in a way they would notice. Prefer fewer moves unless told otherwise. They do not know these places yet, so show the routes and do not put them in a table:
+
+1. Say in one sentence which route you would pick, and why.
+2. Show a map of each route in the conversation, with its stops numbered in order and the nights at each. See "Show a route" in references/maps.md.
+3. Under each map, give the route a plain name and one line for each stop: its name, nights, and what it is in a few words, such as "San José del Pacífico, 2 nights: a village in the cloud forest, halfway to the coast". Then give the hardest travel day, with a time you have looked up, and the main trade-off in one sentence.
+4. Add only what would change the choice, such as a holiday that fills the coast. Put other travel times, food, and advice in the trip's records, and mention them when they matter.
+5. Ask which route they want, as a question. In each option, give the route's name, its stops in order, and its main trade-off. Include "Mix or change these".
+
+Save the chosen route as stops. If you draft days before they choose, say which route you used, and keep its stops shortlisted until they agree.
 
 If they want the trip spontaneous, or to decide as they go, do not propose full routes. Choose one good first base with them and save it as a stop with its dates. Then save two to four places they could go next as stops with the status idea and no dates. In each one's purpose, say what it is like, who it suits, and how long it takes to get there from the first base and the others, with times you have looked up. Say plainly if beds, buses, or permits sell out on their dates, name what is worth booking ahead, and leave the choice to them. Remind them of any fixed return, and which places are close enough to it for a last night.
 
@@ -58,6 +66,7 @@ Then shortlist up to five places to stay per stop, or for the first base only if
 - Show where each rating or review came from.
 - Do not let a booking site's ranking stand in for a recommendation.
 - Mark each need as unconfirmed until the property confirms it.
+- Ask which place they prefer for each stop, as a question, with the price range, setting, and main drawback in each option.
 
 ## 4. Fill each stop
 
@@ -102,7 +111,7 @@ If they edited the itinerary themselves, follow "Keep it in sync" in references/
 
 ## 7. Export
 
-Offer a Google Maps export when the bases settle, and again before departure.
+Offer a Google Maps export, as a question, when the bases settle, and again before departure.
 
 1. If the records are not in files, write a temporary copy in the file format.
 2. Run scripts/check_trip.py, and fix any errors in the original records.

@@ -1,10 +1,19 @@
 # Maps
 
-Maps have three jobs. Use a real map for each. Do not draw a schematic instead, except for the region map in a brief, which uses real boundary data.
+Maps have three jobs. Use a real map for each. Do not draw a schematic instead, except for the region map in a brief, which uses real boundary data, and a route drawn on top of it.
 
 1. Understand: found maps, images, and videos of terrain, water, and history, credited and linked.
 2. Plan: an interactive map with routes and times. Use Notion map views to browse places, and Mapbox to test routes. Without Notion, or if they prefer one map for everything, use Mapbox for both: show the saved places for a stop with a color per category, let them narrow by status, thread, or effort, find more nearby, then draw the route on the same map. A map in the conversation is not saved, so write every place they keep or drop to the records, and redraw from the records next time.
 3. Get around: places in Google Maps or Apple Maps on their phone.
+
+## Show a route
+
+Show a route as a picture whenever you suggest or change one.
+
+- With Mapbox, or another tool that draws maps in the conversation, use it. Show one map for each route, with the driving route drawn, a numbered marker for each stop, and a legend with each stop's name and nights. Look up the time for each leg on its own, because a request for the whole route may return only the total.
+- Without one, draw it yourself. Start from the region map in the brief, which already has a real outline and the same names. Place each stop from its coordinates, number the stops in order, write the nights beside each, and join them with a line. Label only the stops and one or two landmarks. Use the same scale and view for every route, so they can be compared.
+- Say in the caption that the lines show the order of stops, not the roads, unless a map tool drew the roads.
+- If this app cannot show an image or drawing in the conversation, write the route as one line: "Oaxaca City (6 nights) → San José del Pacífico (2) → Mazunte (6)".
 
 ## Links
 

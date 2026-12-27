@@ -13,6 +13,14 @@ Reading long messages and typing answers is work. Make each question easy to ans
 - If a list is longer than the tool allows, such as seven threads, split it across two questions, which count as one. Do not drop any.
 - Ask in words, not options, when the answer is personal or open, such as health needs or a place they have dreamed of.
 
+## Which decisions to ask this way
+
+Whenever you need them to decide something, ask it as a question they can tap and skip, at the end of the message. This covers the rounds below and every later choice, such as a route, a place to stay, what to do today, or whether to export a map. Never leave a decision in the middle or at the end of a long paragraph.
+
+- Say which option you would pick and why, when you have a view.
+- Do not make up decisions. If there is an obvious next step, take it and say so. If something can wait, leave it for later.
+- Ask about one stage at a time.
+
 ## Rounds
 
 Each round comes when the answers become useful. Do not run two rounds together.
