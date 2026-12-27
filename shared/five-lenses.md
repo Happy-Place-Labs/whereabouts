@@ -11,12 +11,12 @@ Use these regions to situate every place named later.
 ## Biophysical history
 What geological and ecological processes shaped this place? What is the climate like?
 Begin with the larger formation the place belongs to, such as an island chain, a mountain range, or a river basin, and how that formed. Then turn to the place itself.
-Connect the land to the climate. Explain briefly how latitude, sea, wind, and mountains create the seasons and the wet and dry sides, and what that will feel like during the visit. Do not only list the weather.
-Look for: how the land formed, in order, and the shape that left; volcanoes, glaciers, soils, coasts; the watershed from source to mouth; the seasons, and what they will be like during the visit.
+Connect the land to the climate. Explain briefly how latitude, sea, wind, and mountains create the seasons and the wet and dry sides, and how each part of the year feels. Do not only list the weather. Then say briefly when people prefer to come, and why.
+Look for: how the land formed, in order, and the shape that left; volcanoes, glaciers, soils, coasts; the watershed from source to mouth; the seasons, and what each one offers a visitor.
 
 ## Ecology
 What are the keystone species? Primary plant associations? Examples of edible plants?
-Look for: the plant communities of each region, with named native species; what is protected, where, and how well; what has been lost; and what is farmed, gathered, or sold in markets. Cover both the cultivated and the conserved land. Say what is happening in the season of the visit.
+Look for: the plant communities of each region, with named native species; what is protected, where, and how well; what has been lost; and what is farmed, gathered, or sold in markets. Cover both the cultivated and the conserved land. Say how the fields, forests, and markets change through the year.
 Never suggest foraging or eating a wild plant without a qualified local guide.
 
 ## Social history
@@ -35,5 +35,5 @@ Look for: water, farmland and forest loss, flooding and fire, waste and pollutio
 How has tourism shaped this place? Who earns from it, who bears its costs, and what do residents say about it? What do hosts ask of visitors?
 Look for: official rules, fees, and permits; the customs of homes, streets, and sacred places, with the reason for each; photography; community-run and locally owned options; places and times to stay away.
 
-## Lenses to explore on the trip
+## Lenses to explore
 The reader has not heard of lenses. Explain that each section was a way of looking at the same land, and that a place comes alive where two or more meet. Give one example from this place, following one thing, such as a river, a crop, or a road, through several sections. Then introduce the threads as questions they can carry with them.

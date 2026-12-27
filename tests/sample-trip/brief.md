@@ -1,6 +1,6 @@
 # Bali: a brief
 
-Written for a visit in early May 2027. Researched 27 December 2026.
+Researched 27 December 2026.
 
 ## What makes this place itself
 
@@ -43,7 +43,9 @@ The mountains give and take. Ash makes the soil fertile. But Batur is what remai
 
 The deep channel to the east divides the living world too. When ice ages lowered the sea, Asian animals could walk as far as Bali, but not to Lombok. This is part of the [Wallace Line](https://en.wikipedia.org/wiki/Wallace_Line), where the wildlife of Asia begins to give way to that of Australia.
 
-Bali is so close to the equator that it stays warm all year, so its seasons come from the wind. From about October to April, [monsoon winds](https://en.wikipedia.org/wiki/Climate_of_Indonesia) blow from the northwest, heavy with water from warm seas, and bring the rain. Then the wind turns and brings drier air from Australia. The volcanoes decide where much of the rain falls. They push damp air upward, where it cools into cloud, so the highlands can be misty and wet while the low coasts beyond them are parched. In early May the wind has just turned. The fields are still green, the days are warm, and the caldera rim is cool after dark, so bring a warm layer.
+Bali is so close to the equator that it stays warm all year, so its seasons come from the wind. From about October to April, [monsoon winds](https://en.wikipedia.org/wiki/Climate_of_Indonesia) blow from the northwest, heavy with water from warm seas, and bring the rain. Then the wind turns and brings drier air from Australia. The volcanoes decide where much of the rain falls. They push damp air upward, where it cools into cloud, so the highlands can be misty and wet while the low coasts beyond them are parched.
+
+Each part of the year shows you a different island. The rainy months bring full rivers, afternoon downpours, and fewer visitors. As the rain eases, from April to June, the land is still green and the skies are clearing, which is why [many people like this time best](https://www.roughguides.com/indonesia/best-time-to-visit-bali/). July and August are dry, breezy, and the most crowded. By September the crowds thin, and the dry coasts have turned brown.
 
 **Where to witness**
 
@@ -60,7 +62,7 @@ Native forest remains in the high, steep, and dry places. The wet slopes around 
 
 *Savanna in West Bali National Park in late May. It shows how dry the island can be once you leave the southern slopes. [Photo by Ni Nyoman Ira Santi Wedari](https://commons.wikimedia.org/wiki/File:Bukit_Savana.jpg), CC BY-SA 4.0.*
 
-I can look into what will be in the fields and markets the week you visit, if you would like.
+What fills the fields and markets changes through the year. Once you have dates in mind, I can look into what will be growing.
 
 **Where to witness**
 
@@ -144,7 +146,7 @@ Tourism pays for many Balinese livelihoods. It also raises the price of land, fi
 - **With water and waste**, take short showers and carry a bottle to refill. Single-use plastic bags, straws, and bottles are against the visitor rules.
 - **On a motorbike**, you need a proper license and a helmet. Without them, your insurance may not cover an accident.
 
-## Lenses to explore on your trip
+## Lenses to explore
 
 Each section above is a lens, a way of looking at the same island. A place becomes most interesting where two or three of them meet. Take a single rice terrace north of Ubud. Its soil is volcanic ash, its water began as rain on a highland forest, and its canal is managed by farmers who give thanks at a shrine beside it. The field next door may be about to become a villa with a pool.
 

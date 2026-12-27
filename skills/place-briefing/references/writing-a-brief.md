@@ -11,7 +11,7 @@ A brief is an orientation that sparks curiosity, not an encyclopedia. Tell each 
 3. **Explain unfamiliar words where they first appear.** Give the local word, then what it means in the same sentence.
 4. **Be specific.** Use names, dates, and species. Replace "many plants" with the plants.
 5. **Give scale through the senses.** Say what someone could see, hear, or feel, or how long it takes to cross: "so close that you can see it across the water", not "three kilometres away". Keep a measurement only when the number itself matters, such as how fast a shore is wearing back, and avoid several in a row.
-6. **Say what it means for them.** "The rains usually end in April, so in May the paths are drier" is more useful than "Seasons matter".
+6. **Say what it means for them.** "The rains ease from April, so the paths dry out while the fields are still green" is more useful than "Seasons matter".
 7. **Draw distinctions within the place.** Compare coast and highlands, wet side and dry side, city and village, or one community and another. Few things are true of a whole region.
 8. **State ordinary facts plainly.** Look up season, climate, and customs, and include them. If something is unsettled, say what is known and offer to look further. Save warnings for safety, access, and claims that sources dispute. Do not describe your research process.
 9. **Keep subjects apart.** Give each threat its own paragraph. Join two topics only when you explain how one leads to the other.

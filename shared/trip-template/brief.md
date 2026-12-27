@@ -16,4 +16,4 @@
 
 ## Being a good guest
 
-## Lenses to explore on your trip
+## Lenses to explore

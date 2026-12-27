@@ -26,7 +26,7 @@ Check which tools are connected and use them. Suggest missing ones once, in a si
 
 Ask a few questions at a time, and skip what is already answered. For a narrow request, such as comparing two routes, ask only what it needs.
 
-- Dates, and arrival and departure points
+- Dates, and arrival and departure points. Look up the weather, crowds, closures, and ceremonies for those dates in each region, because the brief describes the whole year
 - Who is going, and where their energy or interests differ
 - Food, health, access, and budget needs that would rule a place out
 - How many moves feel right

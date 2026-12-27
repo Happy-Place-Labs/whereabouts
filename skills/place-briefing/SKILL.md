@@ -58,12 +58,12 @@ Read references/five-lenses.md. Work at the scale of the watershed or landform, 
 - Record a source for each claim, and the date checked for anything that changes.
 - Name peoples specifically, and in the present tense where they are present. Where accounts conflict, say so and say whose account it is.
 - Open the pages you rely on. A search summary is a lead, not a source.
-- Look up the season of the visit in each region: weather, water, what is growing, and what is open.
+- Look up how the year turns in each region: weather, water, what is growing, what is open, and when it is crowded.
 - Find a map of the whole place that shows its landforms, boundary data for a region map, and images or a video that help explain a point.
 
 ## 5. Write the brief
 
-Write about the place, not the route. The brief usually comes before any bases are chosen, and it should still hold if the route changes. Use the season if you know it, and choose places to witness from across the regions. Leave out bases, detours, and travel days, even if you know them. Those belong in the itinerary.
+Write about the place, not the route. The brief usually comes before any bases are chosen, and it should still hold if the route or the dates change. Describe the whole year, not the month they plan to come. Choose places to witness from across the regions. Leave out dates, bases, detours, and travel days, even if you know them. Those belong in the itinerary. If they ask what their own dates will be like, answer in the conversation.
 
 Read references/writing-a-brief.md before you write, and check your draft against it before you share it.
 
@@ -73,7 +73,7 @@ Use the headings in assets/trip-template/brief.md, in this order:
 2. Orienting yourself: where the place sits, its main bioregions, and where each lies, with a terrain map and a region map you draw.
 3. The five lenses, one section each. Tell each as a story, compare the regions, and compare city with village. End each with "Where to witness". In threats, say who is responding and how it is going.
 4. Being a good guest: how tourism affects this place, what hosts ask and why, and what the traveler can do.
-5. Lenses to explore on your trip: what a lens is, one example of several meeting here, and the threads.
+5. Lenses to explore: what a lens is, one example of several meeting here, and the threads.
 
 Weave maps, images, and links into the text where they explain a point. Do not add separate sections for them.
 
