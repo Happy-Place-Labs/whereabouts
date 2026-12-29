@@ -21,7 +21,8 @@ If you mention a trip without naming Whereabouts, it asks once whether you want 
 ## What it does with your data
 
 - **Writes a trip repository** (your profile, the brief, records, and a journal) to storage you choose: Notion, a folder or project, a page in the app you are using, or files you download. The profile can include private needs such as food or health requirements.
-- **Runs three local scripts** that check the trip records, build a readable itinerary, and export a map file. They use only the Python standard library, read and write files in your trip folder, and make no network requests.
+- **Runs local scripts** that check the trip records, build pages to read and choose from, and export a map file. They use only the Python standard library, read and write files in your trip folder, and make no network requests.
+- **Runs one script that downloads map data** to draw a place's regions. It asks Amazon's public elevation tiles and OpenStreetMap for the area on the map, and sends nothing else about you or your trip. It keeps a temporary copy of the map data on the computer it runs on.
 - **Sends queries to the tools you have connected**, such as web search, maps, and travel search. Those services handle the queries under their own terms.
 
 ## Skills

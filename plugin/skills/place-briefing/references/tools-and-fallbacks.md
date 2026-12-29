@@ -45,8 +45,8 @@ Web search
 - If missing: say what is unverified and give a list to check
 
 Running scripts
-- Adds: checked records, a built itinerary, and KML files
-- If missing: do the checks yourself, and write the itinerary and KML by hand
+- Adds: checked records, a built itinerary, KML files, and a region map over real terrain
+- If missing: do the checks yourself, write the itinerary and KML by hand, and draw the flat region map
 
 Another connected tool that does the same job is just as good. Prefer what they already use.
 

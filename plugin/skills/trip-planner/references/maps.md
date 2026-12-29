@@ -11,7 +11,7 @@ Maps have three jobs. Use a real map for each. Do not draw a schematic instead, 
 When you pitch stops, show them all on one map in the conversation, so that the traveler can see where each one is and how far apart they are.
 
 - With Mapbox, or another tool that draws maps in the conversation, use it. Label each stop with its name, color it by region, and add a legend of the regions. Use the region colors from the brief's map if you have them. Do not number the stops or join them with lines, because there is no route yet.
-- Without one, mark the stops on the region map from the brief, placed from their coordinates.
+- Without one, mark the stops on the region map from the brief, placed from their coordinates. If you drew it with scripts/draw_map.py, run that again with the stops as places.
 - Without a map tool, take coordinates from a page about the place, such as its official site or Wikipedia. Do not estimate them. Save the place without coordinates if you find none, and tell the traveler once that some places have no pin yet.
 - If this app cannot show a map, link to the map view in Notion if there is one, or to each stop in Google Maps.
 
@@ -20,7 +20,7 @@ When you pitch stops, show them all on one map in the conversation, so that the 
 Show a route as a picture whenever you suggest or change one.
 
 - With Mapbox, or another tool that draws maps in the conversation, use it. Show one map for each route, with the driving route drawn, a numbered marker for each stop, and a legend with each stop's name and nights. Look up the time for each leg on its own, because a request for the whole route may return only the total.
-- Without one, draw it yourself. Start from the region map in the brief, which already has a real outline and the same names. Place each stop from its coordinates, number the stops in order, write the nights beside each, and join them with a line. Label only the stops and one or two landmarks. Use the same scale and view for every route, so they can be compared.
+- Without one, draw it yourself. If the brief's map came from scripts/draw_map.py, run it again with the stops and the route. See references/region-map.md. Otherwise, start from the region map in the brief, which already has a real outline and the same names. Place each stop from its coordinates, number the stops in order, write the nights beside each, and join them with a line. Label only the stops and one or two landmarks. Use the same scale and view for every route, so they can be compared.
 - Say in the caption that the lines show the order of stops, not the roads, unless a map tool drew the roads.
 - If this app cannot show an image or drawing in the conversation, write the route as one line: "Oaxaca City (6 nights) → San José del Pacífico (2) → Mazunte (6)".
 

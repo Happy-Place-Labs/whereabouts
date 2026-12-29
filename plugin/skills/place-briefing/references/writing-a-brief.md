@@ -39,7 +39,7 @@ A brief is an orientation that sparks curiosity, not an encyclopedia. Write it f
 Place each one beside the point it explains. Read references/images.md first. It says which images will load, how to keep a copy, and how to credit them.
 
 - **Terrain map.** Open the orientation section with a map that shows the whole place and its landforms, and tell the reader what to notice.
-- **Region map.** Draw this one yourself, and place it just before the list of regions. Take the coastline or boundary from real map data, such as OpenStreetMap, and credit it. Never draw an outline from memory. If you cannot get real data, use a found map. Give each region its own color, and label the regions, landforms, towns, peaks, and lakes you name most, using the same names as the text. Draw the region edges from the terrain, and say in the caption that they are approximate. Fix any labels that overlap.
+- **Region map.** Draw this one yourself, and place it just before the list of regions. Follow references/region-map.md, which has a script that draws your regions over real terrain, and a flat map for when it cannot run. Use the same names as the text. The caption gives the credit, and says that the edges are approximate.
 - **Images.** Add three to six where seeing helps: a landform, a building, a plant, or an object. A short video can show a process or a craft.
 - **Captions and credit.** Say what they are looking at and why it matters, then give the credit.
 

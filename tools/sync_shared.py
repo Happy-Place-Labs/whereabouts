@@ -21,6 +21,8 @@ TARGETS = {
     "asking-questions.md": ("references", ("place-briefing", "trip-planner")),
     "images.md": ("references", ("place-briefing", "trip-planner")),
     "maps.md": ("references", ("trip-planner",)),
+    "region-map.md": ("references", ("place-briefing", "trip-planner")),
+    "draw_map.py": ("scripts", ("place-briefing", "trip-planner")),
     "trip-template": ("assets", ALL),
     "field-sheet.html": ("assets", ("field-companion",)),
 }
@@ -50,6 +52,7 @@ def stale(root, copies):
         root / "plugin" / "skills" / skill / folder
         for folder, skills in TARGETS.values()
         for skill in skills
+        if folder != "scripts"  # a skill's own scripts live there too
     }
     return sorted(
         p for d in managed if d.exists() for p in d.rglob("*")

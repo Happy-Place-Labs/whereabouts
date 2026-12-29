@@ -104,7 +104,7 @@ Build it in passes, and save each one as soon as it is ready, so there is always
 1. The text, one section at a time. Research a section, write it, and save it before you research the next. Save the first within a few searches.
 2. The threads from step 6, then the media from step 7.
 3. The terrain map and images. Find a map of the whole place that shows its landforms, and images or a video that help explain a point.
-4. The region map you draw, from boundary data. Then remove the line that says the brief is being written.
+4. The region map you draw. See references/region-map.md. Then remove the line that says the brief is being written.
 
 If you can run helpers in parallel, start three once the text and threads are saved, not before: one to find the terrain map and images, one to draw the region map, and one to find works for the media list. Give each the region names, the threads, the relevant instructions, and what to return. They return their work to you, and only you edit the brief. If you cannot, do the passes in order.
 
@@ -158,7 +158,7 @@ Save the brief in the trip's home: a Notion page, a document or page in this app
 
 1. Link to the brief, or attach it.
 2. Say what makes this place itself, in two or three sentences drawn from the opening of the brief. Include something that makes them want to go.
-3. Show the region map in the conversation, if this app can display an image or a drawing there. Use the one you drew for the brief. If it cannot, leave it out and do not mention it.
+3. Show the region map in the conversation, if this app can display an image or a drawing there. Use the one you drew for the brief, shown as a file and never pasted in as text. If it cannot, leave it out and do not mention it.
 4. Say what threads are: "I found some threads across the region. Each is an idea you can follow from place to place."
 5. If something important is missing or unchecked, say so in one sentence.
 
