@@ -45,6 +45,20 @@ Do not open the SVG as text or paste it into a message, because the picture insi
 
 Put the credit in the caption as well: "Elevation from [Mapzen Terrain Tiles](https://github.com/tilezen/joerd/blob/master/docs/attribution.md). Coastline © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Region edges are approximate." Leave out the coastline if the map is inland, or if the script says it did not arrive.
 
+## Put it in Notion
+
+Upload a PNG to Notion, not the SVG, because an SVG can snap back to its own size when someone resizes it. Keep the SVG as the original.
+
+1. Render the SVG at twice the `width` and `height` in its `<svg>` tag. Use a tool you already have, such as `rsvg-convert -z 2 map.svg -o map.png`, or a headless browser:
+
+       chrome --headless --hide-scrollbars --force-device-scale-factor=2 --window-size={width},{height} --screenshot=map.png file:///{full path}/map.svg
+
+   Do not use ImageMagick's own SVG reader, which can fail on the labels.
+2. Look at the PNG before you upload it. Check that no label or edge is cut off.
+3. If Notion will not take a file that large, render it again at the SVG's own size.
+
+If nothing here can make a PNG, upload the SVG.
+
 ## The flat map
 
-Write an SVG yourself. Take the coastline or boundary from real map data, such as OpenStreetMap, and credit it. Never draw an outline from memory. If you cannot get real data, use a found map. Give each region its own color, and label the regions, landforms, towns, peaks, and lakes you name most. Draw the region edges from the terrain, and say in the caption that they are approximate. Fix any labels that overlap.
+Write an SVG yourself. Give the `<svg>` tag a `width` and `height` as well as a `viewBox`, so that pages such as Notion know its size. Take the coastline or boundary from real map data, such as OpenStreetMap, and credit it. Never draw an outline from memory. If you cannot get real data, use a found map. Give each region its own color, and label the regions, landforms, towns, peaks, and lakes you name most. Draw the region edges from the terrain, and say in the caption that they are approximate. Fix any labels that overlap.

@@ -72,7 +72,8 @@ class DrawMapTest(unittest.TestCase):
 
     def test_draws_regions_on_the_right_ground(self):
         svg, notes, preview = self.draw()
-        ET.fromstring(svg)
+        root = ET.fromstring(svg)
+        self.assertEqual(["0", "0", root.get("width"), root.get("height")], root.get("viewBox").split())
         self.assertIn("West", svg)
         self.assertNotIn("<Hills>", svg)
         self.assertIn("OpenStreetMap", svg)

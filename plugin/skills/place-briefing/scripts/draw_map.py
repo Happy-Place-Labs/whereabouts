@@ -651,7 +651,7 @@ def draw(spec):
                  f'<path d="{d}" fill="none" stroke="#c4501b" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>')
     title = escape(spec.get("title") or "Map of the regions")
     names = escape(", ".join(r["name"] for r in spec["regions"]))
-    svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {view.w} {view.h}" role="img" aria-labelledby="t d">'
+    svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{view.w}" height="{view.h}" viewBox="0 0 {view.w} {view.h}" role="img" aria-labelledby="t d">'
            f'<title id="t">{title}</title><desc id="d">Shaded relief map showing {names}.</desc><style>{STYLE}</style>'
            f'<image width="{view.w}" height="{view.h}" href="data:image/png;base64,{picture}"/>'
            f'{route}{"".join(labels.back)}{"".join(labels.front)}'
