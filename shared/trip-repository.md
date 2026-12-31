@@ -19,6 +19,7 @@ Each trip has one home. Everything else is a copy.
 - Trip profile: purpose, dates and arrival, people, needs (private), budget (private), pace and firmness, threads and route, open questions, decisions.
 - Brief: an orientation, the five lenses, and the threads, with sources linked in the text and the date checked.
 - Records: places, stops, threads, media.
+- Budget: the totals by stop and category. Built from the records and the settings in the profile.
 - Journal: dated entries in the traveler's own words.
 
 ## Fields
@@ -48,8 +49,8 @@ A place is anything that can be a pin, or anything with a cost, such as a flight
 
 Follow references/notion-setup.md, which has the exact steps for the databases, views, photos, and itinerary.
 
-- Create one trip page with three pages, Brief, Itinerary, and Trip profile, and five databases, Threads, Stops, Places, Media, and Journal.
-- Arrange the trip page once everything is in it, because Notion lists items in the order they were made. Put one line of introduction at the top, then the three pages in the order above, a divider, and the five databases in the order above. When you move an item, keep its exact link or tag from the page, and never remove or recreate one to reorder it.
+- Create one trip page with three pages, Brief, Itinerary, and Trip profile, a fourth, Budget, once planning starts, and five databases, Threads, Stops, Places, Media, and Journal.
+- Arrange the trip page once everything is in it, because Notion lists items in the order they were made. Put one line of introduction at the top, then the pages in the order above, with Budget after Itinerary, a divider, and the five databases in the order above. When you move an item, keep its exact link or tag from the page, and never remove or recreate one to reorder it.
 - Use only the fields in the setup. If an older trip lacks a field or a view, add it with the name given there, and do not add others.
 - Keep the text for travelers in About, the amounts in Cost, Cost low, and Cost high, how they were worked out in Cost notes, and the rating in Rating, such as "4.5 from 10 reviews, Tripadvisor". For example, Cost 126 with Cost notes "$42 a night before taxes, March 1 to 3". Notes are private.
 - Make each journal entry its own page, with a title, a date, and the traveler's words in the body. If they share photos, put their favorite, or the first, in the Photo field, so that it becomes the entry's cover. Put the rest in the body.

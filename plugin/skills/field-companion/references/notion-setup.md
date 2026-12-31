@@ -68,9 +68,6 @@ Then add these as tabs. Each row is a separate view. Add a view when its records
 | Places | Map | map | MAP BY "Location"; SHOW "Name", "Category"; FILTER "Status" != "Skipped" |
 | Places | Lodging | table | SHOW "Name", "About", "Cost", "Cost notes", "Rating", "Link", "Status"; WRAP CELLS true; GROUP BY "Stops" HIDE EMPTY; FILTER "Category" = "Lodging" AND "Status" != "Skipped" |
 | Places | Lodging map | map | MAP BY "Location"; SHOW "Name", "Cost", "Rating"; FILTER "Category" = "Lodging" AND "Status" != "Skipped" |
-| Stops | Budget | table | SHOW "Name", "Dates", "Cost"; SORT BY "Dates" ASC; FILTER "Status" IN ("Planned", "Booked", "Done") |
-| Places | Budget | table | SHOW "Name", "Cost", "Status", "Stops", "Cost low", "Cost high", "Cost notes"; WRAP CELLS true; GROUP BY "Category" HIDE EMPTY; FILTER "Status" IN ("Planned", "Booked", "Done") |
-| Places | Trip total | chart | CHART number AGGREGATE sum ON "Counted cost" |
 | Places | Things to do | gallery | SHOW "Name", "About", "Effort", "Status"; COVER "Photo" ASPECT cover; CARD SIZE medium; WRAP PROPERTIES true; GROUP BY "Stops" HIDE EMPTY; FILTER "Category" != "Lodging" AND "Status" != "Skipped" |
 | Places | Day by day | list | SHOW "Name", "Date", "Stops", "Status"; GROUP BY "Day" HIDE EMPTY; SORT BY "Date" ASC; FILTER "Date" IS NOT EMPTY AND "Status" != "Skipped" |
 | Places | By stop | list | SHOW "Name", "Category", "Status"; GROUP BY "Stops" HIDE EMPTY |
@@ -78,8 +75,6 @@ Then add these as tabs. Each row is a separate view. Add a view when its records
 | Places | To confirm | table | SHOW "Name", "To confirm", "Date", "Link", "Status"; WRAP CELLS true; FILTER "To confirm" IS NOT EMPTY AND "Status" != "Skipped" |
 | Media | By stop | list | SHOW "Title", "Kind", "When", "Link"; GROUP BY "Stops" HIDE EMPTY; FILTER "Status" != "Skipped" |
 | Journal | Gallery | gallery | SHOW "Title", "Date", "Stops"; COVER "Photo" ASPECT cover; CARD SIZE medium; WRAP PROPERTIES true; SORT BY "Date" ASC; FILTER "Photo" IS NOT EMPTY |
-
-"Trip total" leaves out the daily allowance. Some Notion plans limit charts, so if it cannot be added, carry on without it. The full summary is the text under Budget in the Trip profile, as references/costs.md describes.
 
 If an older trip has a "Price" field, it holds cost notes. Ask before adding the cost fields or renaming it.
 
@@ -163,3 +158,28 @@ Update the stop's Firmness and its text. The places stay the same. To put the ot
 If they start giving dates to most places at an open stop, offer once to put the schedule first.
 
 Notion treats removing a block from a page as a deletion. If one is left over, ask before you remove it. Never allow Notion to delete content without a yes.
+
+## 5. Build the Budget page
+
+Make a page called "Budget" under the trip page when planning starts, and place it after Itinerary. Add it to an older trip the first time you record a cost there, after asking about its fields as step 2 describes.
+
+Put these on it, in order:
+
+1. One line: "Private to you. Estimates, not quotes." and the date.
+2. The summary, one item to a line: estimated total and its range, target and whether it is firm, what is left or how far over, booked or done, still to book or pay, the daily allowance and its number of nights, how many items have no cost yet, and the exchange rate with its source and date. Leave out what does not apply.
+3. A heading, "Planned and booked costs", and the total chart.
+4. A heading, "By stop", and a table of Stops.
+5. A heading, "By category", and a table of Places.
+
+| Block | Database | Type | Settings |
+|---|---|---|---|
+| Total | Places | chart | CHART number AGGREGATE sum ON "Counted cost" |
+| By stop | Stops | table | SHOW "Name", "Dates", "Cost"; SORT BY "Dates" ASC; FILTER "Status" IN ("Planned", "Booked", "Done") |
+| By category | Places | table | SHOW "Name", "Cost", "Status", "Stops", "Cost low", "Cost high", "Cost notes"; WRAP CELLS true; GROUP BY "Category" HIDE EMPTY; FILTER "Status" IN ("Planned", "Booked", "Done") |
+
+Create each block as in "Place them on the page" above, with the Budget page as the parent and the data source title hidden. Then write the text and move each tag under its heading in one edit.
+
+The chart leaves out the daily allowance, so say that beside it. Some Notion plans limit charts. If it cannot be added, leave out its heading and carry on, because the summary has the total.
+
+The blocks follow the records. The summary does not, so rewrite it after any change that affects cost. To get its figures, write a temporary copy of the records and profile in the file format and run scripts/build_budget.py. "By stop" leaves out costs that belong to no stop, such as flights, which "By category" shows.
+

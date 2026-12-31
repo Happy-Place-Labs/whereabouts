@@ -150,7 +150,7 @@ When the records are in files, they are the source for everything else, so save 
 
 ### Keep the budget current
 
-After each choice that changes the cost, update the budget as references/costs.md says. With files, run scripts/build_budget.py and share budget.html. In Notion, refresh the summary in the Trip profile. Tell them the total and what is left when they have a target, or when they ask.
+After each choice that changes the cost, update the budget as references/costs.md says. With files, run scripts/build_budget.py and share budget.html. In Notion, refresh the summary on the Budget page. Tell them the total and what is left when they have a target, or when they ask.
 
 ## 7. Check on a map
 

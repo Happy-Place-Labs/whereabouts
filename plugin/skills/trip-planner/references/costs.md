@@ -44,7 +44,7 @@ Show prices in their currency, with the local price beside it where it helps. Lo
 The total counts places that are planned, booked, or done, plus the daily allowance. Always say how many of those have no cost yet, because the total is short by that much. With a target, say what is left or how far over, and when only the high end goes over. If the plan goes over, say so as soon as it does, and offer one or two changes that would fix it.
 
 - In files, run scripts/build_budget.py, which writes budget.html.
-- In Notion, keep a short summary under Budget in the Trip profile: target, total and its range, booked, what is left, and what has no cost yet. Update it when plans change. To get the figures, write a temporary copy of the records and profile in the file format and run scripts/build_budget.py. The "Budget" views show costs by stop and by category.
+- In Notion, use the Budget page: a summary, and costs by stop and by category. See "Build the Budget page" in references/notion-setup.md, and rewrite its summary when plans change. The Trip profile holds only the settings.
 
 If you cannot run scripts, add the figures up carefully and show the sum.
 
