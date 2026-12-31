@@ -10,13 +10,13 @@ from datetime import date, timedelta
 from pathlib import Path
 
 # added after the first release, so older trips may not have them
-OPTIONAL = {"about", "price", "rating", "region", "getting_there", "image", "image_credit"}
+OPTIONAL = {"about", "cost", "cost_low", "cost_high", "cost_notes", "rating", "region", "getting_there", "image", "image_credit"}
 DOCS = ("trip.md", "brief.md", "journal.md")
 
 COLUMNS = {
     "places": "id name category lat lng address status stop_ids thread_ids date start_time "
               "day_order duration_min effort to_confirm link source checked_on notes "
-              "about price rating image image_credit",
+              "about cost cost_low cost_high cost_notes rating image image_credit",
     "stops": "id order name arrive depart lat lng lodging_id firmness purpose status notes "
              "region getting_there image image_credit",
     "threads": "id title about question lenses origin status encounter relation sources",
@@ -65,6 +65,8 @@ LINKS = {
 
 DATES = {"places": ("date", "checked_on"), "stops": ("arrive", "depart"), "media": ("checked_on",)}
 SLUG = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*")
+COST_COLUMNS = ("cost", "cost_low", "cost_high")
+AMOUNT = re.compile(r"\d+(\.\d+)?")
 
 
 def split(cell):
@@ -78,6 +80,39 @@ def parse_date(text):
         return date.fromisoformat(text)
     except ValueError:
         return None
+
+
+def amount(text):
+    """A cost as a number, or None if it is blank or not a plain number."""
+    return float(text) if AMOUNT.fullmatch(text or "") else None
+
+
+def money(value, currency=""):
+    number = f"{value:,.0f}" if value == round(value) else f"{value:,.2f}"
+    return f"{currency} {number}".strip()
+
+
+def cost_text(place, currency=""):
+    """The estimate, with its range if it has one. Empty if there is no estimate."""
+    cost = amount(place["cost"])
+    if cost is None:
+        return ""
+    if cost == 0:
+        return "Free"
+    low, high = (amount(place[c]) for c in ("cost_low", "cost_high"))
+    low, high = cost if low is None else low, cost if high is None else high
+    spread = f" (likely {money(low)} to {money(high)})" if low != high else ""
+    return money(cost, currency) + spread
+
+
+def budget_settings(folder):
+    """The "Name: value" lines under Budget in trip.md, with lowercase names."""
+    path = Path(folder) / "trip.md"
+    profile = path.read_text(encoding="utf-8", errors="replace") if path.is_file() else ""
+    match = re.search(r"^## Budget[ \t]*\n(.*?)(?=^## |\Z)", profile, re.M | re.S)
+    lines = match.group(1).splitlines() if match else []
+    pairs = (line.lstrip("-* ").partition(":") for line in lines)
+    return {name.strip().lower(): value.strip() for name, colon, value in pairs if colon and value.strip()}
 
 
 def load(folder):
@@ -103,8 +138,10 @@ def load(folder):
                 for number, row in enumerate(reader, start=2):
                     if None in row:
                         errors.append(f"{path.name} row {number}: more cells than columns")
-                    tables[table].append(
-                        {c: (row.get(c) or "").strip() for c in columns} | {"_row": number})
+                    record = {c: (row.get(c) or "").strip() for c in columns} | {"_row": number}
+                    if table == "places":  # older trips kept this text in "price"
+                        record["cost_notes"] = record["cost_notes"] or (row.get("price") or "").strip()
+                    tables[table].append(record)
         except (UnicodeDecodeError, csv.Error) as problem:
             errors.append(f"{path.name}: cannot read: {problem}")
     return tables, errors
@@ -143,7 +180,9 @@ def check(folder):
                     errors.append(f"{where}: {column} '{row[column]}' is not a YYYY-MM-DD date")
             if "lat" in row:
                 errors.extend(check_point(where, row))
-                if not (row["lat"] and row["lng"]):
+                # a flight or a levy has a cost but no pin
+                pinless = row.get("category") in ("transport", "other") and row.get("cost")
+                if not (row["lat"] and row["lng"]) and not pinless:
                     warnings.append(f"{where}: no coordinates")
             if table in ("places", "stops") and row["image"] and not row["image_credit"]:
                 warnings.append(f"{where}: image has no credit")
@@ -154,9 +193,13 @@ def check(folder):
                 for column in ("day_order", "duration_min"):
                     if row[column] and not re.fullmatch(r"\d+", row[column]):
                         errors.append(f"{where}: {column} '{row[column]}' is not a whole number")
+                errors.extend(check_cost(where, row))
+                if any(row[c] for c in COST_COLUMNS[1:]) and not row["cost"]:
+                    warnings.append(f"{where}: has a cost range but no cost, so it is not counted")
                 if row["date"] and not row["checked_on"]:
                     warnings.append(f"{where}: has a date but no checked_on")
 
+    check_budget(folder, tables["places"], errors, warnings)
     check_stops(tables["stops"], errors, warnings)
     check_places_in_stops(tables, warnings)
 
@@ -181,6 +224,25 @@ def check_point(where, row):
             continue
         if not -limit <= value <= limit:  # also rejects nan and inf
             yield f"{where}: {column} {row[column]} is out of range"
+
+
+def check_cost(where, row):
+    for column in COST_COLUMNS:
+        if row[column] and amount(row[column]) is None:
+            yield f"{where}: {column} '{row[column]}' is not a plain number"
+    low, cost, high = (amount(row[c]) for c in ("cost_low", "cost", "cost_high"))
+    ordered = [value for value in (low, cost, high) if value is not None]
+    if ordered != sorted(ordered):
+        yield f"{where}: cost_low, cost, and cost_high are out of order"
+
+
+def check_budget(folder, places, errors, warnings):
+    settings = budget_settings(folder)
+    for name in ("target", "daily allowance"):
+        if name in settings and amount(settings[name]) is None:
+            errors.append(f"trip.md: budget {name} '{settings[name]}' is not a plain number")
+    if "currency" not in settings and (settings or any(p["cost"] for p in places)):
+        warnings.append("trip.md: there are costs or a budget but no currency under Budget")
 
 
 def check_stops(stops, errors, warnings):

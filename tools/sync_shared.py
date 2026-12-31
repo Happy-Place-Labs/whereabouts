@@ -21,6 +21,7 @@ TARGETS = {
     "asking-questions.md": ("references", ("place-briefing", "trip-planner")),
     "images.md": ("references", ("place-briefing", "trip-planner")),
     "maps.md": ("references", ("trip-planner",)),
+    "costs.md": ("references", ("trip-planner", "field-companion")),
     "region-map.md": ("references", ("place-briefing", "trip-planner")),
     "draw_map.py": ("scripts", ("place-briefing", "trip-planner")),
     "trip-template": ("assets", ALL),

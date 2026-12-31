@@ -8,6 +8,8 @@
 
 ## Needs (private)
 
+## Budget
+
 ## Pace and firmness
 
 ## Threads and route

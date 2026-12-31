@@ -18,6 +18,13 @@ Two adults.
 
 One is vegetarian.
 
+## Budget
+
+Currency: USD
+Target: 900
+Limit: flexible
+Daily allowance: 60
+
 ## Pace and firmness
 
 Three bases. Ubud anchored, Batur scheduled, Candidasa open.

@@ -14,7 +14,7 @@ from pathlib import Path
 from urllib.parse import quote
 
 import check_trip
-from check_trip import parse_date, split
+from check_trip import cost_text, parse_date, split
 
 CSS = """
 body{font:16px/1.5 system-ui,sans-serif;max-width:44rem;margin:0 auto;padding:1rem;color:#1d1d1d}
@@ -86,7 +86,7 @@ def route_link(places):
     return link(url, "Route for the day")
 
 
-def place_body(place, private, dated=False):
+def place_body(place, private, dated=False, currency=""):
     details = [place["effort"], f"{place['duration_min']} min" if place["duration_min"] else "",
                place["status"] if place["status"] in ("booked", "done") else "",
                f"checked {place['checked_on']}" if place["checked_on"] else ""]
@@ -98,7 +98,7 @@ def place_body(place, private, dated=False):
     meta = " · ".join(filter(None, [text(" · ".join(filter(None, details))), map_links(place)]))
     if place["about"]:
         lines.append(f"<div>{text(place['about'])}</div>")
-    cost = " · ".join(filter(None, [place["price"], place["rating"]]))
+    cost = " · ".join(filter(None, [cost_text(place, currency), place["cost_notes"], place["rating"]]))
     if cost:
         lines.append(f'<div class="meta">{text(cost)}</div>')
     if meta:
@@ -112,8 +112,8 @@ def place_body(place, private, dated=False):
     return "".join(lines)
 
 
-def place_item(place, private):
-    return f"<li>{place_body(place, private)}</li>"
+def place_item(place, private, currency=""):
+    return f"<li>{place_body(place, private, currency=currency)}</li>"
 
 
 def day_order(place):
@@ -129,7 +129,7 @@ def must_do_first(place):
     return place["status"] not in ("planned", "booked", "done")
 
 
-def menu_view(places, private):
+def menu_view(places, private, currency=""):
     """Everything at the stop, sorted by category."""
     order = check_trip.CATEGORIES
     rows = sorted(places, key=lambda p: (
@@ -137,21 +137,21 @@ def menu_view(places, private):
         not p["date"], day_order(p), must_do_first(p)))
     return "<table class=\"menu\"><tr><th>Category</th><th>Place</th></tr>" + "".join(
         f"<tr><td>{text(p['category'].capitalize())}</td>"
-        f"<td>{place_body(p, private, dated=True)}</td></tr>" for p in rows) + "</table>"
+        f"<td>{place_body(p, private, dated=True, currency=currency)}</td></tr>" for p in rows) + "</table>"
 
 
-def schedule_view(places, lodging, private):
+def schedule_view(places, lodging, private, currency=""):
     """Dated places by day and time, then the ones without a date."""
     dated = sorted((p for p in places if p["date"]), key=day_order)
     out = []
     for day in sorted({p["date"] for p in dated}):
         todays = [p for p in dated if p["date"] == day]
-        out.append(section(day_label(day), [place_item(p, private) for p in todays], "h4"))
+        out.append(section(day_label(day), [place_item(p, private, currency) for p in todays], "h4"))
         route = route_link(([lodging] if lodging else []) + todays)
         if route:
             out.append(f"<p>{route}</p>")
     undated = sorted((p for p in places if not p["date"]), key=must_do_first)
-    out.append(section("No date yet", [place_item(p, private) for p in undated], "h4"))
+    out.append(section("No date yet", [place_item(p, private, currency) for p in undated], "h4"))
     return "".join(out)
 
 
@@ -176,7 +176,7 @@ def next_stop(stop):
     return f"<li>{''.join(lines)}</li>"
 
 
-def stop_section(stop, tables, private):
+def stop_section(stop, tables, private, currency=""):
     places = {p["id"]: p for p in tables["places"]}
     here = [p for p in tables["places"]
             if stop["id"] in split(p["stop_ids"]) and p["status"] != "skipped"
@@ -191,10 +191,10 @@ def stop_section(stop, tables, private):
         out.append(f"<p>{text(stop['purpose'])}</p>")
     lodging = places.get(stop["lodging_id"])
     if lodging:
-        out.append(section("Lodging", [place_item(lodging, private)]))
+        out.append(section("Lodging", [place_item(lodging, private, currency)]))
     else:
         out.append("<p><strong>Lodging:</strong> not chosen yet.</p>")
-        out.append(section("Places to stay to choose from", [place_item(p, private) for p in rooms]))
+        out.append(section("Places to stay to choose from", [place_item(p, private, currency) for p in rooms]))
 
     thread_ids = {t for p in here for t in split(p["thread_ids"])}
     out.append(section("Threads here", [
@@ -207,8 +207,8 @@ def stop_section(stop, tables, private):
         if stop["id"] in split(m["stop_ids"]) and m["status"] != "skipped"])
     out.append(media)
     if here:
-        views = [("Things to do", menu_view(here, private)),
-                 ("Schedule", schedule_view(here, lodging, private))]
+        views = [("Things to do", menu_view(here, private, currency)),
+                 ("Schedule", schedule_view(here, lodging, private, currency))]
         if stop["firmness"] in ("anchored", "scheduled"):
             views.reverse()
         out.append(tabs(stop["id"], views))
@@ -268,7 +268,8 @@ def build(folder, private=False, today=None):
     count = sum(1 for p in tables["places"] if p["to_confirm"] and p["status"] != "skipped")
     if count and not private:
         body.append(f"<p>{count} item(s) still to confirm.</p>")
-    body += [stop_section(s, tables, private) for s in stops]
+    currency = check_trip.budget_settings(folder).get("currency", "")
+    body += [stop_section(s, tables, private, currency) for s in stops]
     body.append(section("Where next?", [next_stop(s) for s in later], "h2"))
 
     headings = ["Open questions"] + (["Needs (private)"] if private else [])

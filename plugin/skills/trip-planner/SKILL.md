@@ -41,7 +41,7 @@ Begin with the third round of questions:
 - How energetic? Relaxed, balanced, or full days. If people in the group differ, let them say so.
 - How often are you happy to move? Stay put, with day trips; move once or twice; move every few nights; or decide as I go. The number of bases follows from this and the stops they choose.
 
-In the same message, ask in words how many nights they have, if you do not know, and whether there is anything about food, health, access, or budget to plan around. Then pitch stops. Ask about the rest below only when the answer would change what you do next:
+In the same message, ask in words how many nights they have, if you do not know, and whether there is anything about food, health, or access to plan around. Ask about budget and currency in its own sentence, and say it is fine to skip it; see references/costs.md. Then pitch stops. Ask about the rest below only when the answer would change what you do next:
 
 - Dates, and arrival and departure points. Look up the weather, crowds, closures, and ceremonies for those dates in each region, because the brief describes the whole year
 - Who is going, and where their energy or interests differ
@@ -111,19 +111,19 @@ Then lead them through the rest. Settle lodging for every stop first, because it
 
 For the stop you are on, find three to five that suit the profile and are free on their dates. If the trip is spontaneous, do this for the first stop only.
 
-- Save each as a place with the category lodging and the status shortlisted. Fill in its stop, coordinates, price, rating, link, and an about line: the setting, who it suits, and the main drawback.
-- Give the price per night, with the currency, what it leaves out, and the dates. Check whether a tool's price is for one night or the whole stay. Tripadvisor gives the whole stay, before taxes.
+- Save each as a place with the category lodging and the status shortlisted. Fill in its stop, coordinates, cost, cost notes, rating, link, and an about line: the setting, who it suits, and the main drawback.
+- Follow references/costs.md. The cost is the total for their dates in their currency, and the cost notes give the nightly price, what it leaves out, other room types, and the dates. Check whether a tool's price is for one night or the whole stay. Tripadvisor gives the whole stay, before taxes.
 - Give the number of reviews with every rating, and where it came from. A rating from a handful of reviews says little, so say that. Do not let a booking site's ranking stand in for a recommendation.
 - Mark each need as unconfirmed until the property confirms it.
 - Small places may not be on booking sites. Look for community cabins and family guesthouses too, and say how to contact them. If you find fewer than three, show what you found.
 
 Show them together, on a map and as a list. A hotel tool's own cards usually show photos, prices, and a map, so use those in the conversation. In Notion, link to the "Lodging" and "Lodging map" views. With files, if you have no hotel cards to show, run scripts/build_gallery.py with --lodging and the stop's id, and share the page it makes. Do not save photos from booking or review sites unless their terms clearly allow it. Link to the listing instead.
 
-Then ask which one they prefer, with the price, setting, and main drawback in each option. Include "Show me others" and "Leave this open". Set the one they choose to planned, link it as the stop's lodging, and tell them how to book and how soon. Keep the others shortlisted until it is booked, as backups, and set any they reject to skipped.
+Then ask which one they prefer, with the total for their dates, setting, and main drawback in each option. Include "Show me others" and "Leave this open". Set the one they choose to planned, link it as the stop's lodging, and tell them how to book and how soon. Keep the others shortlisted until it is booked, as backups, and set any they reject to skipped.
 
 ## 6. Fill each stop
 
-Gather more options than there is time for, starting with the places they chose to see and the ideas they mentioned, and including a few worth a stop along each drive. Link an option to a thread when the link is real; rest, food, and fun need no thread. For each, save an about line, coordinates, effort, rough duration, link, source, and date checked, and a photo for the ones you most recommend if its license allows it. Look the coordinates up, for lodging too, because a place without them cannot appear on a map. If you cannot find them, say which places are missing.
+Gather more options than there is time for, starting with the places they chose to see and the ideas they mentioned, and including a few worth a stop along each drive. Link an option to a thread when the link is real; rest, food, and fun need no thread. For each, save an about line, coordinates, effort, rough duration, cost and cost notes, link, source, and date checked, and a photo for the ones you most recommend if its license allows it. Look the coordinates up, for lodging too, because a place without them cannot appear on a map. If you cannot find them, say which places are missing.
 
 For each stop, pitch six to ten, in one line each, with a mix of kinds and efforts. Show them on a map with the lodging, and in Notion link to the "Things to do" gallery. With files, run scripts/build_gallery.py with --things and the stop's id, and share that page. Then ask two questions, each allowing several answers:
 
@@ -147,6 +147,10 @@ In every case:
 - Link a few saved media items to the stop where they fit best, such as an album for a long drive or a film for a first evening. Show them in the itinerary as suggestions, without a time.
 
 When the records are in files, they are the source for everything else, so save every decision there first. Then run scripts/check_trip.py, fix what it reports, and run scripts/build_itinerary.py. On that page, each stop has two tabs, Things to do and Schedule, and the stop's firmness decides which one shows first. Link the traveler to the itinerary it makes, or publish it again at the same address.
+
+### Keep the budget current
+
+After each choice that changes the cost, update the budget as references/costs.md says. With files, run scripts/build_budget.py and share budget.html. In Notion, refresh the summary in the Trip profile. Tell them the total and what is left when they have a target, or when they ask.
 
 ## 7. Check on a map
 

@@ -16,14 +16,14 @@ Each trip has one home. Everything else is a copy.
 ## What it holds
 
 - Itinerary: what the traveler reads. Built from the records.
-- Trip profile: purpose, dates and arrival, people, needs (private), pace and firmness, threads and route, open questions, decisions.
+- Trip profile: purpose, dates and arrival, people, needs (private), budget (private), pace and firmness, threads and route, open questions, decisions.
 - Brief: an orientation, the five lenses, and the threads, with sources linked in the text and the date checked.
 - Records: places, stops, threads, media.
 - Journal: dated entries in the traveler's own words.
 
 ## Fields
 
-places: id, name, category, lat, lng, address, status, stop_ids, thread_ids, date, start_time, day_order, duration_min, effort, to_confirm, link, source, checked_on, notes, about, price, rating, image, image_credit
+places: id, name, category, lat, lng, address, status, stop_ids, thread_ids, date, start_time, day_order, duration_min, effort, to_confirm, link, source, checked_on, notes, about, cost, cost_low, cost_high, cost_notes, rating, image, image_credit
 stops: id, order, name, arrive, depart, lat, lng, lodging_id, firmness, purpose, status, notes, region, getting_there, image, image_credit
 threads: id, title, about, question, lenses, origin, status, encounter, relation, sources
 media: id, title, creator, year, kind, angle, thread_ids, place_ids, stop_ids, why, when, status, link, checked_on
@@ -42,7 +42,7 @@ media angle: factual, creative, mythic
 media when: before, during, after
 media status: suggested, saved, started, finished, skipped
 
-A place is anything that can be a pin. A stop is where they sleep. A stop with the status idea and no dates is somewhere they might go next, and getting_there says how long it takes from where they are. An image is a web address or a file in the trip folder, and image_credit names its maker and license. A thread is a theme that links places. One place can belong to several stops and threads. Set booked only on the traveler's word or a confirmation.
+A place is anything that can be a pin, or anything with a cost, such as a flight or a car hire. cost, cost_low, and cost_high are plain numbers in the traveler's currency, for the whole group. cost is the best estimate, 0 means free, and blank means not known. cost_notes says how it was worked out. A stop's cost is the total of its places that are planned, booked, or done, and is never typed in. Older trips may have a price field, which holds cost notes. A stop is where they sleep. A stop with the status idea and no dates is somewhere they might go next, and getting_there says how long it takes from where they are. An image is a web address or a file in the trip folder, and image_credit names its maker and license. A thread is a theme that links places. One place can belong to several stops and threads. Set booked only on the traveler's word or a confirmation.
 
 ## In Notion
 
@@ -51,7 +51,7 @@ Follow references/notion-setup.md, which has the exact steps for the databases, 
 - Create one trip page with three pages, Brief, Itinerary, and Trip profile, and five databases, Threads, Stops, Places, Media, and Journal.
 - Arrange the trip page once everything is in it, because Notion lists items in the order they were made. Put one line of introduction at the top, then the three pages in the order above, a divider, and the five databases in the order above. When you move an item, keep its exact link or tag from the page, and never remove or recreate one to reorder it.
 - Use only the fields in the setup. If an older trip lacks a field or a view, add it with the name given there, and do not add others.
-- Keep the text for travelers in About, and the price and rating in Price and Rating, such as "$42 a night before taxes, March 1 to 3" and "4.5 from 10 reviews, Tripadvisor". Notes are private.
+- Keep the text for travelers in About, the amounts in Cost, Cost low, and Cost high, how they were worked out in Cost notes, and the rating in Rating, such as "4.5 from 10 reviews, Tripadvisor". For example, Cost 126 with Cost notes "$42 a night before taxes, March 1 to 3". Notes are private.
 - Make each journal entry its own page, with a title, a date, and the traveler's words in the body. If they share photos, put their favorite, or the first, in the Photo field, so that it becomes the entry's cover. Put the rest in the body.
 - Save a visit's start time in its Date field, with the destination's offset from UTC. See references/notion-setup.md.
 - If a tool cannot set something, such as pin colors, tell the traveler how to do it by hand.
@@ -69,4 +69,4 @@ Give each trip its own folder, named for the place, and copy assets/trip-templat
 
 ## Private
 
-Needs, notes, items to confirm, and the journal are private. Leave them out of maps and shared copies unless the traveler asks for them.
+Needs, the budget and its totals, notes, items to confirm, and the journal are private. Leave them out of maps and shared copies unless the traveler asks for them.

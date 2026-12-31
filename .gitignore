@@ -3,3 +3,4 @@ __pycache__/
 dist/
 tests/sample-trip/exports/
 tests/sample-trip/itinerary.html
+tests/sample-trip/budget.html

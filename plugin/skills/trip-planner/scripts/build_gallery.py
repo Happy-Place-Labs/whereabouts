@@ -54,7 +54,8 @@ def stop_card(folder, stop):
 
 
 def place_card(folder, place):
-    details = [place["price"], place["rating"], place["effort"],
+    currency = check_trip.budget_settings(folder).get("currency", "")
+    details = [check_trip.cost_text(place, currency), place["cost_notes"], place["rating"], place["effort"],
                f"{place['duration_min']} min" if place["duration_min"] else ""]
     details = " · ".join(filter(None, details))
     lines = [f'<p>{text(place["about"])}</p>' if place["about"] else "",

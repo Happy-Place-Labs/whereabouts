@@ -22,7 +22,7 @@ Create the trip page, then the databases in this order, because each one links t
 
 **Places**
 
-    CREATE TABLE ("Name" TITLE, "About" RICH_TEXT, "Category" SELECT('Lodging':blue,'Nature':green,'Recreation':yellow,'Culture':orange,'Food':red,'Learning':purple,'Wellness':pink,'Shopping':brown,'Entertainment':pink,'Event':yellow,'Transport':gray,'Other':default), "Status" SELECT('Idea':gray,'Shortlisted':blue,'Planned':yellow,'Booked':green,'Done':purple,'Skipped':red), "Effort" SELECT('Easy':green,'Moderate':yellow,'Strenuous':red), "Stops" RELATION('{Stops id}', DUAL 'Places'), "Threads" RELATION('{Threads id}', DUAL 'Places'), "Date" DATE, "Day order" NUMBER, "Minutes" NUMBER, "Location" PLACE, "Price" RICH_TEXT, "Rating" RICH_TEXT, "Link" URL, "Source" RICH_TEXT, "Checked on" DATE, "To confirm" RICH_TEXT, "Notes" RICH_TEXT, "Photo" FILES, "Photo credit" RICH_TEXT)
+    CREATE TABLE ("Name" TITLE, "About" RICH_TEXT, "Category" SELECT('Lodging':blue,'Nature':green,'Recreation':yellow,'Culture':orange,'Food':red,'Learning':purple,'Wellness':pink,'Shopping':brown,'Entertainment':pink,'Event':yellow,'Transport':gray,'Other':default), "Status" SELECT('Idea':gray,'Shortlisted':blue,'Planned':yellow,'Booked':green,'Done':purple,'Skipped':red), "Effort" SELECT('Easy':green,'Moderate':yellow,'Strenuous':red), "Stops" RELATION('{Stops id}', DUAL 'Places'), "Threads" RELATION('{Threads id}', DUAL 'Places'), "Date" DATE, "Day order" NUMBER, "Minutes" NUMBER, "Location" PLACE, "Cost" NUMBER, "Cost low" NUMBER, "Cost high" NUMBER, "Cost notes" RICH_TEXT, "Rating" RICH_TEXT, "Link" URL, "Source" RICH_TEXT, "Checked on" DATE, "To confirm" RICH_TEXT, "Notes" RICH_TEXT, "Photo" FILES, "Photo credit" RICH_TEXT)
 
 **Media**
 
@@ -36,6 +36,13 @@ Then add two fields by updating the data sources:
 
     Stops:  ADD COLUMN "Lodging" RELATION('{Places id}')
     Places: ADD COLUMN "Day" FORMULA('if(empty(prop("Date")), "", formatDate(prop("Date"), "YYYY-MM-DD, dddd"))')
+
+Then add the cost fields that depend on these, first Places and then Stops:
+
+    Places: ADD COLUMN "Counted cost" FORMULA('if(prop("Status") == "Planned" or prop("Status") == "Booked" or prop("Status") == "Done", prop("Cost"), 0)')
+    Stops:  ADD COLUMN "Cost" ROLLUP('Places', 'Counted cost', 'sum')
+
+"Counted cost" keeps options they have not chosen out of totals. If their currency is one Notion can format, such as dollar or euro, set it on the number fields, as in NUMBER FORMAT 'euro'. Link a place that has a cost to one stop only, or to none, such as a flight, so that it is not counted twice.
 
 "Day" is only for grouping a schedule by day. Do not group by "Date": Notion sorts dates into relative groups, such as next month.
 
@@ -59,8 +66,11 @@ Then add these as tabs. Each row is a separate view. Add a view when its records
 | Stops | Map | map | MAP BY "Location"; SHOW "Name", "Region", "Purpose"; FILTER "Status" != "Skipped" |
 | Stops | By date | table | SHOW "Name", "Dates", "Lodging", "Getting there", "Status"; WRAP CELLS true; SORT BY "Dates" ASC; FILTER "Status" IN ("Planned", "Booked", "Done") |
 | Places | Map | map | MAP BY "Location"; SHOW "Name", "Category"; FILTER "Status" != "Skipped" |
-| Places | Lodging | table | SHOW "Name", "About", "Price", "Rating", "Link", "Status"; WRAP CELLS true; GROUP BY "Stops" HIDE EMPTY; FILTER "Category" = "Lodging" AND "Status" != "Skipped" |
-| Places | Lodging map | map | MAP BY "Location"; SHOW "Name", "Price", "Rating"; FILTER "Category" = "Lodging" AND "Status" != "Skipped" |
+| Places | Lodging | table | SHOW "Name", "About", "Cost", "Cost notes", "Rating", "Link", "Status"; WRAP CELLS true; GROUP BY "Stops" HIDE EMPTY; FILTER "Category" = "Lodging" AND "Status" != "Skipped" |
+| Places | Lodging map | map | MAP BY "Location"; SHOW "Name", "Cost", "Rating"; FILTER "Category" = "Lodging" AND "Status" != "Skipped" |
+| Stops | Budget | table | SHOW "Name", "Dates", "Cost"; SORT BY "Dates" ASC; FILTER "Status" IN ("Planned", "Booked", "Done") |
+| Places | Budget | table | SHOW "Name", "Cost", "Status", "Stops", "Cost low", "Cost high", "Cost notes"; WRAP CELLS true; GROUP BY "Category" HIDE EMPTY; FILTER "Status" IN ("Planned", "Booked", "Done") |
+| Places | Trip total | chart | CHART number AGGREGATE sum ON "Counted cost" |
 | Places | Things to do | gallery | SHOW "Name", "About", "Effort", "Status"; COVER "Photo" ASPECT cover; CARD SIZE medium; WRAP PROPERTIES true; GROUP BY "Stops" HIDE EMPTY; FILTER "Category" != "Lodging" AND "Status" != "Skipped" |
 | Places | Day by day | list | SHOW "Name", "Date", "Stops", "Status"; GROUP BY "Day" HIDE EMPTY; SORT BY "Date" ASC; FILTER "Date" IS NOT EMPTY AND "Status" != "Skipped" |
 | Places | By stop | list | SHOW "Name", "Category", "Status"; GROUP BY "Stops" HIDE EMPTY |
@@ -68,6 +78,10 @@ Then add these as tabs. Each row is a separate view. Add a view when its records
 | Places | To confirm | table | SHOW "Name", "To confirm", "Date", "Link", "Status"; WRAP CELLS true; FILTER "To confirm" IS NOT EMPTY AND "Status" != "Skipped" |
 | Media | By stop | list | SHOW "Title", "Kind", "When", "Link"; GROUP BY "Stops" HIDE EMPTY; FILTER "Status" != "Skipped" |
 | Journal | Gallery | gallery | SHOW "Title", "Date", "Stops"; COVER "Photo" ASPECT cover; CARD SIZE medium; WRAP PROPERTIES true; SORT BY "Date" ASC; FILTER "Photo" IS NOT EMPTY |
+
+"Trip total" leaves out the daily allowance. Some Notion plans limit charts, so if it cannot be added, carry on without it. The full summary is the text under Budget in the Trip profile, as references/costs.md describes.
+
+If an older trip has a "Price" field, it holds cost notes. Ask before adding the cost fields or renaming it.
 
 Save each location's name, address, latitude, and longitude, because a record without them does not appear on a map.
 

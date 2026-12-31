@@ -58,6 +58,8 @@ Let them choose by tapping, if you have a tool that shows questions, with what i
 
 If they are deciding where to go next, compare the stops saved as ideas by distance, weather, and mood, and check that there is somewhere to stay. When they choose, continue with trip-planner to add it.
 
+Give a cost in their currency when it helps them choose, and follow references/costs.md when you save one. If they mention what something cost, offer to record it.
+
 When they tell you they did or skipped something, update that place's status. If they did it, set its date to that day too, so that it stays in order with the rest of the plan.
 
 ## 4. Keep the journal

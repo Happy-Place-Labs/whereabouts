@@ -10,6 +10,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "plugin" / "skills" / "trip-planner" / "scripts"))
+import build_budget  # noqa: E402
 import build_gallery  # noqa: E402
 import build_itinerary  # noqa: E402
 import check_trip  # noqa: E402
@@ -26,7 +27,7 @@ class TripCase(unittest.TestCase):
         self.addCleanup(temp.cleanup)
         self.trip = Path(temp.name) / "trip"
         shutil.copytree(ROOT / "tests" / "sample-trip", self.trip,
-                        ignore=shutil.ignore_patterns("exports", "itinerary.html"))
+                        ignore=shutil.ignore_patterns("exports", "itinerary.html", "budget.html"))
 
     def change(self, table, row_id, **values):
         path = self.trip / f"{table}.csv"
@@ -99,6 +100,70 @@ class CheckTest(TripCase):
             self.assertEqual(check_trip.main([str(self.trip)]), 0)
             (self.trip / "trip.md").unlink()
             self.assertEqual(check_trip.main([str(self.trip)]), 1)
+
+
+class BudgetTest(TripCase):
+    def page(self):
+        return build_budget.build(self.trip).read_text(encoding="utf-8")
+
+    def test_totals(self):
+        totals = build_budget.summarize(self.trip)
+        # lodging 90 + 80 + 150, and 7 nights at 60
+        self.assertEqual((totals["total"], totals["low"], totals["high"]), (740, 730, 760))
+        self.assertEqual(totals["allowance"], 420)
+        self.assertEqual(totals["stops"]["ubud"], 90)
+        self.assertEqual(totals["unpriced"], 4)
+        page = self.page()
+        self.assertIn("USD 740", page)
+        self.assertIn("USD 160 left", page)
+
+    def test_only_chosen_places_count(self):
+        self.change("places", "sample-lodging-ubud", status="shortlisted")
+        self.assertEqual(build_budget.summarize(self.trip)["total"], 650)
+        self.change("places", "sample-lodging-ubud", status="booked")
+        totals = build_budget.summarize(self.trip)
+        self.assertEqual((totals["total"], totals["booked"]), (740, 90))
+
+    def test_over_budget(self):
+        self.change("places", "tirta-empul", cost="200")
+        self.assertIn("USD 40 over", self.page())
+        self.change("places", "tirta-empul", cost="150")
+        self.assertIn("the high end goes over", self.page())
+
+    def test_places_outside_shown_stops(self):
+        self.change("places", "tirta-empul", cost="500", stop_ids="")
+        totals = build_budget.summarize(self.trip)
+        self.assertEqual(totals["stops"][""], 500)
+        self.change("places", "tirta-empul", stop_ids="ubud;candidasa")
+        self.assertEqual(build_budget.summarize(self.trip)["total"], 1240)
+
+    def test_no_budget(self):
+        (self.trip / "trip.md").write_text("# Trip\n", encoding="utf-8")
+        page = self.page()
+        self.assertNotIn("Target", page)
+        self.assertNotIn(" left", page)
+        self.assertIn("no currency", self.warnings())
+
+    def test_checks(self):
+        self.change("places", "tirta-empul", cost="$5")
+        self.assertIn("not a plain number", self.errors())
+        self.change("places", "tirta-empul", cost="5", cost_low="9")
+        self.assertIn("out of order", self.errors())
+        self.change("places", "tirta-empul", cost="", cost_low="9")
+        self.assertIn("not counted", self.warnings())
+
+    def test_older_trips_with_price(self):
+        path = self.trip / "places.csv"
+        path.write_text("id,name,category,lat,lng,address,status,stop_ids,thread_ids,date,start_time,"
+                        "day_order,duration_min,effort,to_confirm,link,source,checked_on,notes,price\n"
+                        "inn,Inn,lodging,,,,planned,ubud,,,,,,,,,,,,$42 a night\n", encoding="utf-8")
+        self.assertEqual(check_trip.load(self.trip)[0]["places"][0]["cost_notes"], "$42 a night")
+
+    def test_itinerary_shows_costs_but_no_totals(self):
+        page = build_itinerary.build(self.trip).read_text(encoding="utf-8")
+        self.assertIn("USD 80 (likely 70 to 100)", page)
+        self.assertNotIn("USD 740", page)
+        self.assertNotIn("900", page)
 
 
 class ExportTest(TripCase):
@@ -201,7 +266,7 @@ class ItineraryTest(TripCase):
     def test_open_decisions_and_lodging_options(self):
         self.change("stops", "ubud", status="planned", lodging_id="")
         self.change("places", "sample-lodging-ubud", about="Beside a rice field",
-                    price="$42 a night", rating="4.5 from 10 reviews")
+                    cost_notes="$42 a night", rating="4.5 from 10 reviews")
         page = self.page()
         self.assertIn("<li>Where to stay in Ubud</li>", page)
         self.assertNotIn("What to do in Ubud", page)
@@ -224,7 +289,7 @@ class ItineraryTest(TripCase):
         self.assertNotIn("<h3>Candidasa", page)
 
     def test_gallery_of_places(self):
-        self.change("places", "sample-lodging-ubud", about="Beside a rice field", price="$42 a night")
+        self.change("places", "sample-lodging-ubud", about="Beside a rice field", cost_notes="$42 a night")
         rooms = build_gallery.build(self.trip, lodging="ubud")
         things = build_gallery.build(self.trip, things="ubud")
         self.assertEqual((rooms.name, things.name), ("lodging-ubud.html", "things-to-do-ubud.html"))

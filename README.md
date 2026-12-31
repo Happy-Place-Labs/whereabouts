@@ -2,7 +2,7 @@
 
 Get to know a place before you plan your days there. Whereabouts is a travel guide and trip planner that starts with the land itself: its geology and water, its plants and animals, and its peoples and history.
 
-From there, it helps you find a few threads to follow, then builds your trip around them. Choose where to stay, map your routes, and keep your itinerary as open or as planned as you like. You’ll also get books, films, and music to bring the place alive, printable field sheets, and a journal for what you notice.
+From there, it helps you find a few threads to follow, then builds your trip around them. Choose where to stay, see what it will cost in your own currency, map your routes, and keep your itinerary as open or as planned as you like. You’ll also get books, films, and music to bring the place alive, printable field sheets, and a journal for what you notice.
 
 Works on its own in your chat, and with other optional plugins: Notion, Mapbox, Expedia, and Tripadvisor.
 
@@ -30,7 +30,7 @@ If you mention a trip without naming Whereabouts, it asks once whether you want 
 | Skill | Use it to |
 | --- | --- |
 | `place-briefing` | understand a place and find threads to follow |
-| `trip-planner` | choose bases, build an itinerary, and export it to Google Maps |
+| `trip-planner` | choose bases, build an itinerary, keep to a budget, and export it to Google Maps |
 | `field-companion` | decide what to do today, print field sheets, and keep a journal |
 
 ## Help
